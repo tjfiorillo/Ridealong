@@ -38,9 +38,9 @@ $('pick').onchange=e=>{const t=town(e.target.value);if(t){cur=null;setTown(t,fal
 $('player').addEventListener('timeupdate',hl);$('skip').onclick=next;$('player').addEventListener('ended',next);
 const seekBy=n=>{const p=$('player');if(!p.src)return;const d=isFinite(p.duration)?p.duration:1e9;p.currentTime=Math.max(0,Math.min(d,p.currentTime+n))};
 $('back10').onclick=()=>seekBy(-10);$('fwd10').onclick=()=>seekBy(10);
-if('mediaSession' in navigator){const ms=navigator.mediaSession;ms.setActionHandler('nexttrack',next);
+if('mediaSession' in navigator){const ms=navigator.mediaSession;
  const sa=(a,f)=>{try{ms.setActionHandler(a,f)}catch(e){}};
- sa('seekbackward',d=>seekBy(-((d&&d.seekOffset)||10)));sa('seekforward',d=>seekBy((d&&d.seekOffset)||10));sa('previoustrack',()=>seekBy(-10))}
+ sa('seekbackward',d=>seekBy(-((d&&d.seekOffset)||10)));sa('seekforward',d=>seekBy((d&&d.seekOffset)||10));sa('previoustrack',()=>seekBy(-10));sa('nexttrack',()=>seekBy(10))}
 document.addEventListener('click',e=>{const b=e.target.closest('button.pl');if(!b)return;const id=b.dataset.id;
  for(const t of D.towns){const s=t.stories.find(x=>x.id===id);if(s){if(s.sensitive&&!confirm(s.sensitive+' Play it anyway?'))return;if(!cur||cur.key!==t.key){cur=t;$('pick').value=t.key}play(s,t,true);break}}});
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;
