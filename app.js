@@ -15,16 +15,19 @@ function buildQueue(t){queue=t.stories.filter(s=>!s.sensitive&&!played.has(s.id)
 const plb=s=>s.sensitive?`<button class="pl" data-id="${s.id}">Play (heavier story)</button><div class="small"><b>${esc(s.sensitive)}</b> Not part of auto-play.</div>`:`<button class="pl" data-id="${s.id}">Play</button>`;
 function renderQueue(t){$('queueSec').hidden=!t;if(!t)return;$('qTown').textContent=t.name;
  const hv=t.stories.filter(s=>s.sensitive&&!(playing&&playing.id===s.id));
- $('queue').innerHTML=(queue.length?queue.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join(''):'<li>You have heard every story here. Pick another town or reset below.</li>')+hv.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join('')}
+ const hd=t.stories.filter(s=>!s.sensitive&&played.has(s.id)&&!queue.includes(s)&&!(playing&&playing.id===s.id));
+ $('heard').innerHTML=hd.length?'<details><summary>Heard already ('+hd.length+'), tap to replay</summary><ul>'+hd.map(s=>`<li>${esc(s.title)} ${plb(s)}</li>`).join('')+'</ul></details>':'';
+ $('queue').innerHTML=(queue.length?queue.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join(''):'<li>You have heard every story here. Stories will replay now, or tap one below.</li>')+hv.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join('')}
 function play(s,t,manual){if(s.sensitive&&!manual)return;playing=s;const p=$('player');p.src='audio/'+s.id+'.m4a';p.play().catch(()=>{});
- $('now').hidden=false;$('nowTown').textContent=t.name;$('nowTitle').textContent=s.title;setBlurb(s);
+ const again=played.has(s.id);$('now').hidden=false;$('nowTown').textContent=t.name+(again?' (replay)':'');$('nowTitle').textContent=s.title;setBlurb(s);
  $('nowCredit').innerHTML=(s.sensitive?'<b>'+esc(s.sensitive)+'</b> ':'')+(s.flag?esc(s.flag)+' ':'')+'Sources: '+s.sources.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(', ')+(s.music?`. Music: <a href="${esc(s.music[1])}" target="_blank" rel="noopener">${esc(s.music[0])}</a>`:'');
  if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:t.name+', NJ',album:'Ridealong'})}
  mark(s.id);if(cur&&cur.key===t.key)buildQueue(t)}
-function next(){if(!cur)return;buildQueue(cur);if(queue.length)play(queue[0],cur)}
+function replayNext(t){const l=t.stories.filter(s=>!s.sensitive);if(!l.length)return;const i=playing?l.findIndex(s=>s.id===playing.id):-1;play(l[(i+1)%l.length],t)}
+function next(){if(!cur)return;buildQueue(cur);if(queue.length)play(queue[0],cur);else replayNext(cur)}
 function setTown(t,auto){if(cur&&cur.key===t.key)return;cur=t;$('pick').value=t.key;
  $('status').textContent=(auto?'You are in ':'Town: ')+t.name+'.';$('saveCur').hidden=false;$('saveCur').textContent='Save '+t.name+' offline';$('saveCur').dataset.k=t.key;buildQueue(t);
- if($('player').paused||$('player').ended||!playing){if(queue.length)play(queue[0],t)}}
+ if($('player').paused||$('player').ended||!playing){if(queue.length)play(queue[0],t);else replayNext(t)}}
 function onPos(pos){const {latitude:la,longitude:lo,accuracy:ac}=pos.coords;
  const ds=D.towns.map(t=>[t,km(la,lo,t.lat,t.lon)]).sort((a,b)=>a[1]-b[1]);const [t,d]=ds[0];
  ds.slice(0,3).forEach(x=>{if(x[1]<15000&&navigator.onLine&&!x[0]._pf){x[0]._pf=1;saveIds(x[0].stories.map(s=>s.id),x[0].name)}});if(d<=Math.max(t.r,ac)){setTown(t,true)}else{$('status').textContent=`Between towns. Nearest: ${t.name}, ${(d/1609).toFixed(1)} miles. (accuracy ${Math.round(ac)} m)`}}
