@@ -1,3 +1,4 @@
+function au(id){let b='';for(const t of D.towns)for(const x of t.stories)if(x.id===id){b=x.blurb;break}let h=0;for(let i=0;i<b.length;i++)h=(h*31+b.charCodeAt(i))|0;return 'audio/'+id+'.m4a?v='+(h>>>0).toString(36)}
 const $=id=>document.getElementById(id);let D,cur=null,playing=null,queue=[],watch=null,wake=null,lastSw=0;
 const played=new Set(JSON.parse(localStorage.getItem('ra_played')||'[]'));
 const km=(a,b,c,d)=>{const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)*r/2),y=(c-a)*r;return 6371000*Math.sqrt(x*x+y*y)};
@@ -18,7 +19,7 @@ function renderQueue(t){$('queueSec').hidden=!t;if(!t)return;$('qTown').textCont
  const hd=t.stories.filter(s=>!s.sensitive&&played.has(s.id)&&!queue.includes(s)&&!(playing&&playing.id===s.id));
  $('heard').innerHTML=hd.length?'<details><summary>Heard already ('+hd.length+'), tap to replay</summary><ul>'+hd.map(s=>`<li>${esc(s.title)} ${plb(s)}</li>`).join('')+'</ul></details>':'';
  $('queue').innerHTML=(queue.length?queue.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join(''):'<li>You have heard every story here. Stories will replay now, or tap one below.</li>')+hv.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join('')}
-function play(s,t,manual){if(s.sensitive&&!manual)return;playing=s;const p=$('player');p.src='audio/'+s.id+'.m4a';p.play().catch(()=>{});
+function play(s,t,manual){if(s.sensitive&&!manual)return;playing=s;const p=$('player');p.src=au(s.id);p.play().catch(()=>{});
  const again=played.has(s.id);$('now').hidden=false;$('nowTown').textContent=t.name+(again?' (replay)':'');$('nowTitle').textContent=s.title;setBlurb(s);
  $('nowCredit').innerHTML=(s.sensitive?'<b>'+esc(s.sensitive)+'</b> ':'')+(s.flag?esc(s.flag)+' ':'')+'Sources: '+s.sources.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(', ')+(s.music?`. Music: <a href="${esc(s.music[1])}" target="_blank" rel="noopener">${esc(s.music[0])}</a>`:'');
  if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:t.name+', NJ',album:'Ridealong'})}
@@ -52,7 +53,7 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update());let rl=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(rl&&!window.__rl){window.__rl=1;location.reload()}rl=true})}
 
 async function saveIds(ids,label){const c=await caches.open('ra-audio');let n=0;$('dlstat').textContent=label+': 0/'+ids.length;
- for(const id of ids){const u='audio/'+id+'.m4a';try{if(!(await c.match(u))){const r=await fetch(u);if(r.ok)await c.put(u,r)}}catch(e){}n++;$('dlstat').textContent=label+': '+n+'/'+ids.length}
+ for(const id of ids){const u=au(id);try{if(!(await c.match(u))){const r=await fetch(u);if(r.ok)await c.put(u,r)}}catch(e){}n++;$('dlstat').textContent=label+': '+n+'/'+ids.length}
  $('dlstat').textContent=label+': saved '+n+' stories';try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}}
 $('dlall').onclick=()=>D&&saveIds(D.towns.flatMap(t=>t.stories.map(s=>s.id)),'All stories');
 document.addEventListener('click',e=>{const b=e.target.closest('button.sv,#saveCur');if(!b||!D)return;const t=town(b.dataset.k);if(t)saveIds(t.stories.map(s=>s.id),t.name)});
