@@ -31,7 +31,7 @@ function next(){if(!cur)return;buildQueue(cur);if(queue.length)play(queue[0],cur
 function setTown(t,auto){if(cur&&cur.key===t.key)return;cur=t;$('pick').value=t.key;
  $('status').textContent=(auto?'You are in ':'Town: ')+t.name+'.'+(auto&&playing&&!$('player').paused&&!$('player').ended?' Its stories start after this one.':'');$('saveCur').hidden=false;$('saveCur').textContent='Save '+t.name+' offline';$('saveCur').dataset.k=t.key;buildQueue(t);
  if($('player').paused||$('player').ended||!playing){if(queue.length)play(queue[0],t);else replayNext(t)}}
-let B=null,cand=null,candN=0;
+let B=null,cand=null,candN=0,candT=0,lastPoll=0;
 function ringsOf(o){if(o.P)return o.P;o.P=o.r.map(r=>{const n=r.length/2,xs=new Float64Array(n),ys=new Float64Array(n);let x=0,y=0;for(let i=0;i<n;i++){x+=r[2*i];y+=r[2*i+1];xs[i]=x/1e5;ys[i]=y/1e5}return [xs,ys]});return o.P}
 function inside(o,lo,la){const [x0,y0,x1,y1]=o.b;if(lo*1e5<x0||lo*1e5>x1||la*1e5<y0||la*1e5>y1)return false;let c=false;for(const [xs,ys] of ringsOf(o)){const n=xs.length;for(let i=0,j=n-1;i<n;j=i++){if((ys[i]>la)!==(ys[j]>la)&&lo<(xs[j]-xs[i])*(la-ys[i])/(ys[j]-ys[i])+xs[i])c=!c}}return c}
 function locate(la,lo){if(!B)return null;let hit=null;for(const o of B){if(inside(o,lo,la)){if(!hit||(o.b[2]-o.b[0])<(hit.b[2]-hit.b[0]))hit=o}}return hit}
@@ -41,8 +41,8 @@ function onPos(pos){const {latitude:la,longitude:lo,accuracy:ac}=pos.coords;last
  const m=locate(la,lo);
  if(m){const lt=m.k&&town(m.k);
   if(lt){if(cur&&cur.key===lt.key){cand=null;candN=0;guard();return}
-   if(cand===lt.key)candN++;else{cand=lt.key;candN=1}
-   if(!cur||candN>=2){cand=null;candN=0;setTown(lt,true);guard()}return}
+   if(cand===lt.key)candN++;else{cand=lt.key;candN=1;candT=Date.now()}
+   if(!cur||candN>=2||Date.now()-candT>=6000){cand=null;candN=0;setTown(lt,true);guard()}return}
   $('status').textContent='In '+m.n.replace(/ (township|borough|city|town|village)$/i,'')+', no stories here yet.'+(cur?' Keeping '+cur.name+' stories going.':'');
   if(!cur){const [t,d]=ds[0];if(d<8000)setTown(t,true)}guard();return}
  let [t,d]=ds[0];
@@ -52,7 +52,7 @@ async function keepAwake(){try{if('wakeLock' in navigator)wake=await navigator.w
 $('start').onclick=()=>{if(!navigator.geolocation){$('status').textContent='This browser has no location. Pick a town instead.';return}
  $('status').textContent='Asking for location...';keepAwake();$('player').play().catch(()=>{});$('player').pause();
  if(watch!==null)navigator.geolocation.clearWatch(watch);
- startWatch();lastFix=Date.now();if(!window.__wd)window.__wd=setInterval(()=>{if(watch===null)return;if(Date.now()-lastFix>90000){lastFix=Date.now();startWatch()}guard()},5000);$('start').textContent='Drive mode on'};
+ startWatch();lastFix=Date.now();if(!window.__wd)window.__wd=setInterval(()=>{if(watch===null)return;if(Date.now()-lastFix>90000){lastFix=Date.now();startWatch()}if(Date.now()-lastFix>9000&&Date.now()-lastPoll>9000&&navigator.geolocation){lastPoll=Date.now();navigator.geolocation.getCurrentPosition(onPos,()=>{},{enableHighAccuracy:true,maximumAge:0,timeout:8000})}guard()},5000);$('start').textContent='Drive mode on'};
 function startWatch(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=navigator.geolocation.watchPosition(onPos,e=>{$('status').textContent='Location blocked ('+e.message+'). Pick a town below, or allow location for this site in Settings.'},{enableHighAccuracy:true,maximumAge:5000})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&watch!==null){keepAwake();guard()}});
 $('pick').onchange=e=>{const t=town(e.target.value);if(t){cur=null;setTown(t,false)}};
