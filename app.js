@@ -12,19 +12,21 @@ function hl(){const p=$('player');if(!sents.length||!p.duration)return;const tot
 const rd=s=>`<details class="rd"><summary>Read</summary><p>${esc(s.blurb)}</p></details>`;
 const srcs=s=>s.sources.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(', ');
 function town(k){return D.towns.find(t=>t.key===k)}
-function buildQueue(t){queue=t.stories.filter(s=>!s.sensitive&&!played.has(s.id)&&(!playing||playing.id!==s.id));renderQueue(t)}
-const plb=s=>s.sensitive?`<button class="pl" data-id="${s.id}">Play (heavier story)</button><div class="small"><b>${esc(s.sensitive)}</b> Not part of auto-play.</div>`:`<button class="pl" data-id="${s.id}">Play</button>`;
+let heavyOn=false;try{heavyOn=localStorage.getItem('ra_heavy')==='1'}catch(e){}
+const okS=s=>heavyOn||!s.sensitive;
+function buildQueue(t){queue=t.stories.filter(s=>okS(s)&&!played.has(s.id)&&(!playing||playing.id!==s.id));renderQueue(t)}
+const plb=s=>s.sensitive?`<button class="pl" data-id="${s.id}">Play (heavier story)</button><div class="small"><b>${esc(s.sensitive)}</b> ${heavyOn?'':' Not part of auto-play.'}</div>`:`<button class="pl" data-id="${s.id}">Play</button>`;
 function renderQueue(t){$('queueSec').hidden=!t;if(!t)return;$('qTown').textContent=t.name;
- const hv=t.stories.filter(s=>s.sensitive&&!(playing&&playing.id===s.id));
- const hd=t.stories.filter(s=>!s.sensitive&&played.has(s.id)&&!queue.includes(s)&&!(playing&&playing.id===s.id));
+ const hv=t.stories.filter(s=>s.sensitive&&!heavyOn&&!(playing&&playing.id===s.id));
+ const hd=t.stories.filter(s=>okS(s)&&played.has(s.id)&&!queue.includes(s)&&!(playing&&playing.id===s.id));
  $('heard').innerHTML=hd.length?'<details><summary>Heard already ('+hd.length+'), tap to replay</summary><ul>'+hd.map(s=>`<li>${esc(s.title)} ${plb(s)}</li>`).join('')+'</ul></details>':'';
  $('queue').innerHTML=(queue.length?queue.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join(''):'<li>You have heard every story here. Stories will replay now, or tap one below.</li>')+hv.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join('')}
-function play(s,t,manual){if(s.sensitive&&!manual)return;playing=s;const p=$('player');p.src=au(s.id);userPaused=false;$('status').textContent=$('status').textContent.replace(' Its stories start after this one.','');p.play().then(()=>{needPlay=false}).catch(()=>{needPlay=true;$('status').textContent='Tap play on the player to start the next story.'});
+function play(s,t,manual){if(s.sensitive&&!manual&&!heavyOn)return;playing=s;const p=$('player');p.src=au(s.id);userPaused=false;$('status').textContent=$('status').textContent.replace(' Its stories start after this one.','');p.play().then(()=>{needPlay=false}).catch(()=>{needPlay=true;$('status').textContent='Tap play on the player to start the next story.'});
  const again=played.has(s.id);$('now').hidden=false;$('nowTown').textContent=t.name+(again?' (replay)':'');$('nowTitle').textContent=s.title;setBlurb(s);
  $('nowCredit').innerHTML=(s.sensitive?'<b>'+esc(s.sensitive)+'</b> ':'')+(s.flag?esc(s.flag)+' ':'')+'Sources: '+s.sources.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(', ')+(s.music?`. Music: <a href="${esc(s.music[1])}" target="_blank" rel="noopener">${esc(s.music[0])}</a>`:'');
  if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:t.name+', NJ',album:'Ridealong'})}
  mark(s.id);if(cur&&cur.key===t.key)buildQueue(t)}
-function replayNext(t){const l=t.stories.filter(s=>!s.sensitive);if(!l.length)return;const i=playing?l.findIndex(s=>s.id===playing.id):-1;play(l[(i+1)%l.length],t)}
+function replayNext(t){const l=t.stories.filter(okS);if(!l.length)return;const i=playing?l.findIndex(s=>s.id===playing.id):-1;play(l[(i+1)%l.length],t)}
 function next(){if(!cur)return;buildQueue(cur);if(queue.length)play(queue[0],cur);else replayNext(cur)}
 function setTown(t,auto){if(cur&&cur.key===t.key)return;cur=t;$('pick').value=t.key;
  $('status').textContent=(auto?'You are in ':'Town: ')+t.name+'.'+(auto&&playing&&!$('player').paused&&!$('player').ended?' Its stories start after this one.':'');$('saveCur').hidden=false;$('saveCur').textContent='Save '+t.name+' offline';$('saveCur').dataset.k=t.key;buildQueue(t);
@@ -72,3 +74,5 @@ async function saveIds(ids,label){const c=await caches.open('ra-audio');let n=0,
  $('dlstat').textContent=label+': saved '+(n-fail)+' of '+n+' stories';try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}return fail}
 $('dlall').onclick=()=>D&&saveIds(D.towns.flatMap(t=>t.stories.map(s=>s.id)),'All stories');
 document.addEventListener('click',e=>{const b=e.target.closest('button.sv,#saveCur');if(!b||!D)return;const t=town(b.dataset.k);if(t)saveIds(t.stories.map(s=>s.id),t.name)});
+
+;(function(){const c=document.getElementById('heavyTog');if(!c)return;c.checked=heavyOn;c.addEventListener('change',()=>{heavyOn=c.checked;try{localStorage.setItem('ra_heavy',heavyOn?'1':'0')}catch(e){}document.getElementById('heavyNote').textContent=heavyOn?'On: heavier stories play with the rest. Each starts with a listener discretion warning.':'Off: heavier stories are skipped. You can still tap one to play it.';if(cur){buildQueue(cur);if(heavyOn&&(!playing||$('player').ended)&&queue.length)play(queue[0],cur)}});document.getElementById('heavyNote').textContent=heavyOn?'On: heavier stories play with the rest. Each starts with a listener discretion warning.':'Off: heavier stories are skipped. You can still tap one to play it.'})();
