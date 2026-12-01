@@ -1,5 +1,5 @@
 function au(id){let b='';for(const t of D.towns)for(const x of t.stories)if(x.id===id){b=x.blurb;break}let h=0;for(let i=0;i<b.length;i++)h=(h*31+b.charCodeAt(i))|0;return 'audio/'+id+'.m4a?v='+(h>>>0).toString(36)}
-const $=id=>document.getElementById(id);let D,cur=null,playing=null,queue=[],watch=null,wake=null,lastSw=0,userPaused=false,needPlay=false,lastFix=0,errRun=0;
+const $=id=>document.getElementById(id);let D,cur=null,playing=null,queue=[],watch=null,wake=null,lastSw=0,userPaused=false,needPlay=false,lastFix=0,errRun=0,welcomeKey=null,welcoming=false,checking=false;
 const played=new Set(JSON.parse(localStorage.getItem('ra_played')||'[]'));
 const km=(a,b,c,d)=>{const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)*r/2),y=(c-a)*r;return 6371000*Math.sqrt(x*x+y*y)};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -27,27 +27,29 @@ function play(s,t,manual){if(s.sensitive&&!manual&&!heavyOn)return;playing=s;con
  if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:t.name+', NJ',album:'Ridealong'})}
  mark(s.id);if(cur&&cur.key===t.key)buildQueue(t)}
 function replayNext(t){const l=t.stories.filter(okS);if(!l.length)return;const i=playing?l.findIndex(s=>s.id===playing.id):-1;play(l[(i+1)%l.length],t)}
-function next(){if(!cur)return;buildQueue(cur);if(queue.length)play(queue[0],cur);else replayNext(cur)}
-function setTown(t,auto){if(cur&&cur.key===t.key)return;cur=t;$('pick').value=t.key;
+function playWelcome(t){welcoming=true;const p=$('player');p.src='welcome/'+t.key+'.m4a';userPaused=false;$('status').textContent='Welcome to '+t.name.replace(/, NJ$/,'')+'.';p.play().then(()=>{needPlay=false}).catch(()=>{if(welcoming){welcoming=false;next()}})}
+function afterStory(){if(watch===null||!navigator.geolocation){next();return}checking=true;let done=false;const fin=()=>{if(done)return;done=true;checking=false;next()};setTimeout(fin,7000);navigator.geolocation.getCurrentPosition(p=>{if(done)return;try{onPos(p,true)}catch(e){}fin()},()=>fin(),{enableHighAccuracy:true,maximumAge:0,timeout:6000})}
+function next(){if(!cur)return;if(welcomeKey&&welcomeKey===cur.key){welcomeKey=null;playWelcome(cur);return}buildQueue(cur);if(queue.length)play(queue[0],cur);else replayNext(cur)}
+function setTown(t,auto){if(cur&&cur.key===t.key)return;cur=t;if(auto)welcomeKey=t.key;$('pick').value=t.key;
  $('status').textContent=(auto?'You are in ':'Town: ')+t.name+'.'+(auto&&playing&&!$('player').paused&&!$('player').ended?' Its stories start after this one.':'');$('saveCur').hidden=false;$('saveCur').textContent='Save '+t.name+' offline';$('saveCur').dataset.k=t.key;buildQueue(t);
- if($('player').paused||$('player').ended||!playing){if(queue.length)play(queue[0],t);else replayNext(t)}}
+ if($('player').paused||$('player').ended||!playing){if(welcomeKey&&auto)next();else if(queue.length)play(queue[0],t);else replayNext(t)}}
 let B=null,cand=null,candN=0,candT=0,lastPoll=0;
 function ringsOf(o){if(o.P)return o.P;o.P=o.r.map(r=>{const n=r.length/2,xs=new Float64Array(n),ys=new Float64Array(n);let x=0,y=0;for(let i=0;i<n;i++){x+=r[2*i];y+=r[2*i+1];xs[i]=x/1e5;ys[i]=y/1e5}return [xs,ys]});return o.P}
 function inside(o,lo,la){const [x0,y0,x1,y1]=o.b;if(lo*1e5<x0||lo*1e5>x1||la*1e5<y0||la*1e5>y1)return false;let c=false;for(const [xs,ys] of ringsOf(o)){const n=xs.length;for(let i=0,j=n-1;i<n;j=i++){if((ys[i]>la)!==(ys[j]>la)&&lo<(xs[j]-xs[i])*(la-ys[i])/(ys[j]-ys[i])+xs[i])c=!c}}return c}
 function locate(la,lo){if(!B)return null;let hit=null;for(const o of B){if(inside(o,lo,la)){if(!hit||(o.b[2]-o.b[0])<(hit.b[2]-hit.b[0]))hit=o}}return hit}
-function onPos(pos){const {latitude:la,longitude:lo,accuracy:ac}=pos.coords;lastFix=Date.now();
+function onPos(pos,force){const {latitude:la,longitude:lo,accuracy:ac}=pos.coords;lastFix=Date.now();
  const ds=D.towns.map(t=>[t,km(la,lo,t.lat,t.lon)]).sort((a,b)=>a[1]-b[1]);
- ds.slice(0,3).forEach(x=>{if(x[1]<15000&&navigator.onLine&&!x[0]._pf&&Date.now()-(x[0]._pt||0)>60000){x[0]._pt=Date.now();saveIds(x[0].stories.map(s=>s.id),x[0].name).then(f=>{if(!f)x[0]._pf=1})}});
+ ds.slice(0,3).forEach(x=>{if(!x[0]._wf&&navigator.onLine&&x[1]<15000){x[0]._wf=1;fetch('welcome/'+x[0].key+'.m4a').catch(()=>{})}if(x[1]<15000&&navigator.onLine&&!x[0]._pf&&Date.now()-(x[0]._pt||0)>60000){x[0]._pt=Date.now();saveIds(x[0].stories.map(s=>s.id),x[0].name).then(f=>{if(!f)x[0]._pf=1})}});
  const m=locate(la,lo);
  if(m){const lt=m.k&&town(m.k);
   if(lt){if(cur&&cur.key===lt.key){cand=null;candN=0;guard();return}
    if(cand===lt.key)candN++;else{cand=lt.key;candN=1;candT=Date.now()}
-   if(!cur||candN>=2||Date.now()-candT>=6000){cand=null;candN=0;setTown(lt,true);guard()}return}
+   if(!cur||force||candN>=2||Date.now()-candT>=6000){cand=null;candN=0;setTown(lt,true);guard()}return}
   $('status').textContent='In '+m.n.replace(/ (township|borough|city|town|village)$/i,'')+', no stories here yet.'+(cur?' Keeping '+cur.name+' stories going.':'');
   if(!cur){const [t,d]=ds[0];if(d<8000)setTown(t,true)}guard();return}
  let [t,d]=ds[0];
  if(d<=Math.max(t.r,ac)){setTown(t,true);guard()}else{$('status').textContent=`Between towns. Nearest: ${t.name}, ${(d/1609).toFixed(1)} miles. (accuracy ${Math.round(ac)} m)`}}
-function guard(){if(watch===null||!cur||userPaused)return;const p=$('player');if(!playing||p.ended||(p.paused&&!needPlay)){next()}else if(needPlay&&p.paused){p.play().then(()=>{needPlay=false}).catch(()=>{})}}
+function guard(){if(watch===null||!cur||userPaused||checking||welcoming)return;const p=$('player');if(!playing||p.ended||(p.paused&&!needPlay)){next()}else if(needPlay&&p.paused){p.play().then(()=>{needPlay=false}).catch(()=>{})}}
 async function keepAwake(){try{if('wakeLock' in navigator)wake=await navigator.wakeLock.request('screen')}catch(e){}}
 $('start').onclick=()=>{if(!navigator.geolocation){$('status').textContent='This browser has no location. Pick a town instead.';return}
  $('status').textContent='Asking for location...';keepAwake();$('player').play().catch(()=>{});$('player').pause();
@@ -56,7 +58,7 @@ $('start').onclick=()=>{if(!navigator.geolocation){$('status').textContent='This
 function startWatch(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=navigator.geolocation.watchPosition(onPos,e=>{$('status').textContent='Location blocked ('+e.message+'). Pick a town below, or allow location for this site in Settings.'},{enableHighAccuracy:true,maximumAge:5000})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&watch!==null){keepAwake();guard()}});
 $('pick').onchange=e=>{const t=town(e.target.value);if(t){cur=null;setTown(t,false)}};
-$('player').addEventListener('timeupdate',hl);$('skip').onclick=next;$('player').addEventListener('ended',()=>{errRun=0;next()});$('player').addEventListener('pause',()=>{const p=$('player');if(!p.ended&&!needPlay&&document.visibilityState==='visible')userPaused=true});$('player').addEventListener('play',()=>{userPaused=false});$('player').addEventListener('error',()=>{if(++errRun<=3)setTimeout(next,1200);else $('status').textContent='Could not load this story. Check your connection.'});
+$('player').addEventListener('timeupdate',hl);$('skip').onclick=next;$('player').addEventListener('ended',()=>{errRun=0;if(welcoming){welcoming=false;next();return}afterStory()});$('player').addEventListener('pause',()=>{const p=$('player');if(!p.ended&&!needPlay&&document.visibilityState==='visible')userPaused=true});$('player').addEventListener('play',()=>{userPaused=false});$('player').addEventListener('error',()=>{if(welcoming){welcoming=false;next();return}if(++errRun<=3)setTimeout(next,1200);else $('status').textContent='Could not load this story. Check your connection.'});
 const seekBy=n=>{const p=$('player');if(!p.src)return;const d=isFinite(p.duration)?p.duration:1e9;p.currentTime=Math.max(0,Math.min(d,p.currentTime+n))};
 $('back10').onclick=()=>seekBy(-10);$('fwd10').onclick=()=>seekBy(10);
 if('mediaSession' in navigator){const ms=navigator.mediaSession;
