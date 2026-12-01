@@ -14,7 +14,7 @@ const srcs=s=>s.sources.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noop
 function town(k){return D.towns.find(t=>t.key===k)}
 let heavyOn=false;try{heavyOn=localStorage.getItem('ra_heavy')==='1'}catch(e){}
 const okS=s=>heavyOn||!s.sensitive;
-function buildQueue(t){queue=t.stories.filter(s=>okS(s)&&!played.has(s.id)&&(!playing||playing.id!==s.id));renderQueue(t)}
+function buildQueue(t){queue=t.stories.filter(s=>okS(s)&&!played.has(s.id)&&(!s.after||played.has(s.after))&&(!playing||playing.id!==s.id));renderQueue(t)}
 const plb=s=>s.sensitive?`<button class="pl" data-id="${s.id}">Play (heavier story)</button><div class="small"><b>${esc(s.sensitive)}</b> ${heavyOn?'':' Not part of auto-play.'}</div>`:`<button class="pl" data-id="${s.id}">Play</button>`;
 function renderQueue(t){$('queueSec').hidden=!t;if(!t)return;$('qTown').textContent=t.name;
  const hv=t.stories.filter(s=>s.sensitive&&!heavyOn&&!(playing&&playing.id===s.id));
@@ -65,7 +65,7 @@ if('mediaSession' in navigator){const ms=navigator.mediaSession;
  const sa=(a,f)=>{try{ms.setActionHandler(a,f)}catch(e){}};
  sa('seekbackward',d=>seekBy(-((d&&d.seekOffset)||10)));sa('seekforward',d=>seekBy((d&&d.seekOffset)||10));sa('previoustrack',()=>seekBy(-10));sa('nexttrack',()=>seekBy(10))}
 document.addEventListener('click',e=>{const b=e.target.closest('button.pl');if(!b)return;const id=b.dataset.id;
- for(const t of D.towns){const s=t.stories.find(x=>x.id===id);if(s){if(s.sensitive&&!confirm(s.sensitive+' Play it anyway?'))return;if(!cur||cur.key!==t.key){cur=t;$('pick').value=t.key}play(s,t,true);break}}});
+ for(const t of D.towns){const s=t.stories.find(x=>x.id===id);if(s){let s1=s;if(s.after&&!played.has(s.after)){const f=t.stories.find(x=>x.id===s.after);if(f)s1=f}if(s1.sensitive&&!confirm(s1.sensitive+' Play it anyway?'))return;if(!cur||cur.key!==t.key){cur=t;$('pick').value=t.key}play(s1,t,true);if(s1!==s)$('status').textContent='Part one plays first, then part two.';break}}});
 fetch('bounds.json').then(r=>r.json()).then(b=>{B=b}).catch(()=>{});fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;
  $('pick').innerHTML+=[...D.towns].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<option value="${t.key}">${esc(t.name)}</option>`).join('');
  $('towns').innerHTML=[...D.towns].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<details><summary>${esc(t.name)} (${t.stories.length})</summary><button class="pl sv" data-k="${t.key}">Save this town offline</button><ul>${t.stories.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join('')}</ul></details>`).join('')});
