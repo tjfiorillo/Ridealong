@@ -28,7 +28,7 @@ function play(s,t,manual){if(s.sensitive&&!manual&&!heavyOn)return;playing=s;con
  mark(s.id);if(cur&&cur.key===t.key)buildQueue(t)}
 function replayNext(t){const l=t.stories.filter(okS);if(!l.length)return;const i=playing?l.findIndex(s=>s.id===playing.id):-1;play(l[(i+1)%l.length],t)}
 function playWelcome(t){welcoming=true;const p=$('player');p.src='welcome/'+t.key+'.m4a';userPaused=false;$('status').textContent='Welcome to '+t.name.replace(/, NJ$/,'')+'.';p.play().then(()=>{needPlay=false}).catch(()=>{if(welcoming){welcoming=false;next()}})}
-function afterStory(){if(watch===null||!navigator.geolocation){next();return}checking=true;let done=false;const fin=()=>{if(done)return;done=true;checking=false;next()};setTimeout(fin,7000);navigator.geolocation.getCurrentPosition(p=>{if(done)return;try{onPos(p,true)}catch(e){}fin()},()=>fin(),{enableHighAccuracy:true,maximumAge:0,timeout:6000})}
+function afterStory(){if(document.hidden||watch===null||!navigator.geolocation){next();return}checking=true;let done=false;const fin=()=>{if(done)return;done=true;checking=false;next()};setTimeout(fin,7000);navigator.geolocation.getCurrentPosition(p=>{if(done)return;try{onPos(p,true)}catch(e){}fin()},()=>fin(),{enableHighAccuracy:true,maximumAge:0,timeout:6000})}
 function next(){if(!cur)return;if(welcomeKey&&welcomeKey===cur.key){welcomeKey=null;playWelcome(cur);return}buildQueue(cur);if(queue.length)play(queue[0],cur);else replayNext(cur)}
 function setTown(t,auto){if(cur&&cur.key===t.key)return;cur=t;if(auto)welcomeKey=t.key;$('pick').value=t.key;
  $('status').textContent=(auto?'You are in ':'Town: ')+t.name+'.'+(auto&&playing&&!$('player').paused&&!$('player').ended?' Its stories start after this one.':'');$('saveCur').hidden=false;$('saveCur').textContent='Save '+t.name+' offline';$('saveCur').dataset.k=t.key;buildQueue(t);
@@ -63,7 +63,7 @@ const seekBy=n=>{const p=$('player');if(!p.src)return;const d=isFinite(p.duratio
 $('back10').onclick=()=>seekBy(-10);$('fwd10').onclick=()=>seekBy(10);
 if('mediaSession' in navigator){const ms=navigator.mediaSession;
  const sa=(a,f)=>{try{ms.setActionHandler(a,f)}catch(e){}};
- sa('seekbackward',d=>seekBy(-((d&&d.seekOffset)||10)));sa('seekforward',d=>seekBy((d&&d.seekOffset)||10));sa('previoustrack',()=>seekBy(-10));sa('nexttrack',()=>seekBy(10))}
+ sa('seekbackward',d=>seekBy(-((d&&d.seekOffset)||10)));sa('seekforward',d=>seekBy((d&&d.seekOffset)||10));sa('previoustrack',()=>seekBy(-10));sa('nexttrack',()=>{if(cur)next()});sa('play',()=>{$('player').play().catch(()=>{})});sa('pause',()=>{$('player').pause()});sa('stop',()=>{$('player').pause()});sa('seekto',d=>{const p=$('player');if(d&&isFinite(d.seekTime))p.currentTime=d.seekTime});const ps=()=>{try{ms.playbackState=$('player').paused?'paused':'playing'}catch(e){}};['play','pause','ended','playing'].forEach(ev=>$('player').addEventListener(ev,ps))}
 document.addEventListener('click',e=>{const b=e.target.closest('button.pl');if(!b)return;const id=b.dataset.id;
  for(const t of D.towns){const s=t.stories.find(x=>x.id===id);if(s){let s1=s;if(s.after&&!played.has(s.after)){const f=t.stories.find(x=>x.id===s.after);if(f)s1=f}if(s1.sensitive&&!confirm(s1.sensitive+' Play it anyway?'))return;if(!cur||cur.key!==t.key){cur=t;$('pick').value=t.key}play(s1,t,true);if(s1!==s)$('status').textContent='Part one plays first, then part two.';break}}});
 fetch('bounds.json').then(r=>r.json()).then(b=>{B=b}).catch(()=>{});fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;
