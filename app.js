@@ -1,3 +1,4 @@
+let myPos=null;
 function au(id){let b='';for(const t of D.towns)for(const x of t.stories)if(x.id===id){b=x.blurb;break}let h=0;for(let i=0;i<b.length;i++)h=(h*31+b.charCodeAt(i))|0;return 'audio/'+id+'.m4a?v='+(h>>>0).toString(36)}
 const $=id=>document.getElementById(id);let D,cur=null,playing=null,queue=[],watch=null,wake=null,lastSw=0,userPaused=false,needPlay=false,lastFix=0,errRun=0,welcomeKey=null,welcoming=false,checking=false;
 const played=new Set(JSON.parse(localStorage.getItem('ra_played')||'[]'));
@@ -14,7 +15,7 @@ const srcs=s=>s.sources.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noop
 function town(k){return D.towns.find(t=>t.key===k)}
 let heavyOn=false;try{heavyOn=localStorage.getItem('ra_heavy')==='1'}catch(e){}
 const okS=s=>heavyOn||!s.sensitive;
-function buildQueue(t){queue=t.stories.filter(s=>okS(s)&&!played.has(s.id)&&(!s.after||played.has(s.after))&&(!playing||playing.id!==s.id));renderQueue(t)}
+function buildQueue(t){queue=t.stories.filter(s=>okS(s)&&!played.has(s.id)&&(!s.after||played.has(s.after))&&(!playing||playing.id!==s.id));if(myPos){const rk=s=>{if(!s.ll)return [1,0];const d=km(myPos[0],myPos[1],s.ll[0],s.ll[1]);return d<=3000?[0,d]:[2,d]};queue=queue.map((s,i)=>[s,rk(s),i]).sort((a,b)=>a[1][0]-b[1][0]||(a[1][0]===1?a[2]-b[2]:a[1][1]-b[1][1])).map(x=>x[0])}renderQueue(t)}
 const plb=s=>s.sensitive?`<button class="pl" data-id="${s.id}">Play (heavier story)</button><div class="small"><b>${esc(s.sensitive)}</b> ${heavyOn?'':' Not part of auto-play.'}</div>`:`<button class="pl" data-id="${s.id}">Play</button>`;
 function renderQueue(t){$('queueSec').hidden=!t;if(!t)return;$('qTown').textContent=t.name;
  const hv=t.stories.filter(s=>s.sensitive&&!heavyOn&&!(playing&&playing.id===s.id));
@@ -37,7 +38,7 @@ let B=null,cand=null,candN=0,candT=0,lastPoll=0;
 function ringsOf(o){if(o.P)return o.P;o.P=o.r.map(r=>{const n=r.length/2,xs=new Float64Array(n),ys=new Float64Array(n);let x=0,y=0;for(let i=0;i<n;i++){x+=r[2*i];y+=r[2*i+1];xs[i]=x/1e5;ys[i]=y/1e5}return [xs,ys]});return o.P}
 function inside(o,lo,la){const [x0,y0,x1,y1]=o.b;if(lo*1e5<x0||lo*1e5>x1||la*1e5<y0||la*1e5>y1)return false;let c=false;for(const [xs,ys] of ringsOf(o)){const n=xs.length;for(let i=0,j=n-1;i<n;j=i++){if((ys[i]>la)!==(ys[j]>la)&&lo<(xs[j]-xs[i])*(la-ys[i])/(ys[j]-ys[i])+xs[i])c=!c}}return c}
 function locate(la,lo){if(!B)return null;let hit=null;for(const o of B){if(inside(o,lo,la)){if(!hit||(o.b[2]-o.b[0])<(hit.b[2]-hit.b[0]))hit=o}}return hit}
-function onPos(pos,force){const {latitude:la,longitude:lo,accuracy:ac}=pos.coords;lastFix=Date.now();
+function onPos(pos,force){const {latitude:la,longitude:lo,accuracy:ac}=pos.coords;lastFix=Date.now();myPos=[la,lo];
  const ds=D.towns.map(t=>[t,km(la,lo,t.lat,t.lon)]).sort((a,b)=>a[1]-b[1]);
  ds.slice(0,3).forEach(x=>{if(!x[0]._wf&&navigator.onLine&&x[1]<15000){x[0]._wf=1;fetch('welcome/'+x[0].key+'.m4a').catch(()=>{})}if(x[1]<15000&&navigator.onLine&&!x[0]._pf&&Date.now()-(x[0]._pt||0)>60000){x[0]._pt=Date.now();saveIds(x[0].stories.map(s=>s.id),x[0].name).then(f=>{if(!f)x[0]._pf=1})}});
  const m=locate(la,lo);
