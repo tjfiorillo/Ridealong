@@ -70279,6 +70279,35 @@
    "r": 3000,
    "stories": [
     {
+     "id": "MCH2",
+     "title": "The Freshman Who Took the State",
+     "theme": "Sports",
+     "blurb": "A freshman at Manchester Township High School is New Jersey's all-around gymnastics champion. In November, Jada Powell won the all-around title at the state individual championships at Brick Memorial, with a score of thirty-eight point two two five, ahead of seasoned upperclassmen from programs across the state. Her school district called it an extraordinary accomplishment. Weeks earlier, at the Shore Conference championships, the Jersey Shore Online says Powell became the first gymnast in the high school's history to win a conference title, taking first place on the floor exercise. A state all-around champion and a school first, all in the first marking period of high school. N J dot com, the Jersey Shore Online, and the Manchester Township School District tell the story.",
+     "sources": [
+      [
+       "NJ.com high school sports, November 2026",
+       "https://www.nj.com/highschoolsports/2026/11/manchester-township-freshman-shines-at-njsiaa-state-individual-championships.html"
+      ],
+      [
+       "Jersey Shore Online, November 2026",
+       "https://jerseyshoreonline.com/manchester-township/fall-athletic-season-proves-a-winning-time-for-students/"
+      ],
+      [
+       "Manchester Township School District announcement",
+       "https://www.manchestertwp.org/article/3257203"
+      ]
+     ],
+     "flag": "Three sources. The first-conference-title claim is the Jersey Shore Online's reporting, attributed in voice. Beam and floor event titles at states cut (NJ.com only). The champion is named because the school district and NJ.com both name her for the same public achievement; nothing personal beyond the sporting result. Pin is Manchester Township High School, 121 Route 539, Whiting.",
+     "music": [
+      "The Stars and Stripes Forever by the United States Marine Band (2017), public domain",
+      "https://commons.wikimedia.org/wiki/File:Sousa%27s_%22The_Stars_and_Stripes_Forever%22_-_United_States_Marine_Band_(2017).mp3"
+     ],
+     "ll": [
+      40.0046832,
+      -74.3097266
+     ]
+    },
+    {
      "id": "MCH1",
      "title": "Named for a Mill City an Ocean Away",
      "theme": "Name Origin",
