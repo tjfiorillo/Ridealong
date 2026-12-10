@@ -66686,6 +66686,31 @@
    "r": 3000,
    "stories": [
     {
+     "id": "HBH3",
+     "title": "The Song That Misspelled Hasbrouck Heights",
+     "theme": "Music",
+     "blurb": "Hasbrouck Heights has its own Burt Bacharach song, and the title doesn't spell the town's name right. In nineteen seventy-one, Bacharach and his lyricist Hal David wrote a song called \"Hasbrook Heights\" - that's H-a-s-b-r-o-o-k on the record - and Bacharach recorded it himself on his own album that year. A reference book for Bacharach fans says the composer lived in Hasbrouck Heights for a time, and the New Jersey arts site NJArts calls the song an idyllic portrait of the Bergen County town, quoting its invitation to \"come rest up, bring along your swimsuit.\" The Guardian's music blog is more cautious, noting the place in the lyrics might be a fantasy - but the title is the town's name, spelled phonetically. Dionne Warwick recorded her own version for her nineteen seventy-two album \"Dionne,\" keeping the song's spelling on the cover. When the singer Rumer told Bacharach at the White House how much the song moved her, he answered that it \"should've been a hit.\" So the town has a song from one of pop's greatest songwriters - spelled the way it sounds, not the way it's written.",
+     "sources": [
+      [
+       "NJArts.net, 'Hasbrook Heights,' Dionne Warwick (350 Jersey Songs)",
+       "https://www.njarts.net/hasbrook-heights-dionne-warwick/"
+      ],
+      [
+       "The Guardian, Rumer's old music: Burt Bacharach - Hasbrook Heights",
+       "https://www.theguardian.com/music/musicblog/2012/may/22/rumers-old-music-burt-bacharach-hasbrook"
+      ]
+     ],
+     "flag": "Title spelling handled by spelling the record title out in voice (H-a-s-b-r-o-o-k). Town connection vs lyrics depiction kept distinct: Guardian's fantasy caveat in voice, portrait claim attributed to NJArts. Bacharach-lived-there claim attributed to Serene Dominic's reference book via NJArts. Warwick 'recorded her own version' (per tightening note).",
+     "music": [
+      "Sunflower Slow Drag by Scott Joplin and Scott Hayden (c. 1901), performed by the United States Marine Band (1994), public domain",
+      "https://commons.wikimedia.org/wiki/File:%22Sunflower_Slow_Drag%22_performed_by_the_United_States_Marine_Band_in_May_1994.mp3"
+     ],
+     "ll": [
+      40.86495,
+      -74.07472
+     ]
+    },
+    {
      "id": "HBH1",
      "title": "How Hasbrouck Heights Got Its Name",
      "theme": "Name Origin",
