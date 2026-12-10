@@ -70987,6 +70987,39 @@
    "r": 3000,
    "stories": [
     {
+     "id": "EGW2",
+     "title": "The Roadhouse in the Pines",
+     "theme": "Famous Food Stops",
+     "blurb": "On Route 9 in West Creek, a section of Eagleswood, an old roadhouse has come back to life. The Sleepy Hollow Restaurant and Pub sat shuttered for years, until the group behind more than half a dozen of Ocean County's favorite seafood places took it over and spent years remaking it. In February of twenty twenty-six, it reopened as Hollow Pines: five acres in the pines with a raw bar, fire pits, and a duckpin bowling alley. The owners say the place honors the hunters, clammers, farmers, and trappers who shaped the Pine Barrens. The Philadelphia Inquirer's critic called it a funhouse in the woods. Ten months in, the old corner is busy again, this time with duckpins. N J dot com, the Asbury Park Press, and the Philadelphia Inquirer tell the story.",
+     "sources": [
+      [
+       "NJ.com, February 2026 opening",
+       "https://www.nj.com/ocean/2026/02/new-restaurant-celebrating-pine-barrens-heritage-opens-in-nj-town.html"
+      ],
+      [
+       "Asbury Park Press, February 2026",
+       "https://www.app.com/story/entertainment/dining/2026/02/09/hollow-pines-opens-west-creek-tide-table-group/88477143007/"
+      ],
+      [
+       "NJ.com review, November 2026",
+       "https://www.nj.com/food/2026/11/new-nj-tavern-7-years-in-making-is-finally-open-its-unlike-anything-at-the-jersey-shore-review.html"
+      ],
+      [
+       "Philadelphia Inquirer review",
+       "https://www.inquirer.com/food/restaurants/hollow-pines/"
+      ]
+     ],
+     "flag": "Four sources. Cut as single-source: the area's first duckpin alley, the \"Sleepy Larry\" nickname, the exact seven-year build (voiced as \"years\"), and the Tuckerton Seaport partnership. Bocce courts left out of the read. OpenTable shows 4.6 over 102 reviews as of December 2026. Pin is 475 Main St, West Creek.",
+     "music": [
+      "The Washington Post by the United States Marine Band (2017), public domain",
+      "https://commons.wikimedia.org/wiki/File:Sousa%27s_%22The_Washington_Post%22_-_United_States_Marine_Band_(2017).mp3"
+     ],
+     "ll": [
+      39.6550027,
+      -74.2921351
+     ]
+    },
+    {
      "id": "EGW1",
      "title": "The Garvey Boat and West Creek",
      "theme": "Inventions and Firsts",
