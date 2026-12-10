@@ -72039,6 +72039,43 @@
    "r": 3000,
    "stories": [
     {
+     "id": "ALX2",
+     "title": "One Pole, Seven Towns",
+     "theme": "Revolutionary War",
+     "blurb": "In colonial New Jersey, a plain wooden pole was an act of defiance. Towns raised liberty poles topped with a liberty cap, and the Sons of Liberty gathered at them. Local tradition in Hunterdon calls the pole a secret marker, a place where patriots knew they could safely talk revolution. The British answered with axes. Soldiers cut down New York's pole more than once, and sawed down Concord's just before the battle there. Hunterdon County had seven original townships in seventeen seventy-six. Alexandria was one, and it stretched over what is now Holland Township, Milford, and part of Frenchtown. For America's two hundred fiftieth, the county's tricentennial committee brought the poles back. Alexandria Township says the committee commissioned one portable pole and carried it to each of the seven towns for a raising, with the flag salute, colonial songs, huzzahs, and cake. Alexandria's turn came on June sixth at the township park. The tour closed in October with the seventh and final raising in Readington. But the symbol never really left. New Jersey's state seal, drawn up in seventeen seventy-seven, still shows Liberty holding a staff with the liberty cap on top. Alexandria Township, Holland Township, TAPinto, and the New-York Historical Society tell the story.",
+     "sources": [
+      [
+       "Alexandria Township, event page and June 11, 2026 committee minutes",
+       "https://www.alexandrianj.gov/resident/calendar/liberty-pole-raising-250th-celebration-at-alexandria-park"
+      ],
+      [
+       "Holland Township news, May 2026",
+       "https://www.hollandtownshipnj.gov/News/View/69/saturday-june-6th-raising-of-liberty-pole-in-alexandria-township"
+      ],
+      [
+       "TAPinto, Readington hosts seventh and final raising",
+       "https://www.tapinto.net/towns/flemington-and-raritan-and-readington/sections/government/articles/readington-township-marks-final-liberty-pole-raising-in-hunterdon-county"
+      ],
+      [
+       "New-York Historical Society, Battle of the Liberty Poles",
+       "https://www.nyhistory.org/blogs/the-battle-of-golden-hill-new-yorks-opening-act-of-revolutionary-bloodshed"
+      ],
+      [
+       "NJ.gov, state symbols (the 1777 seal)",
+       "https://www.nj.gov/nj/about/symbols/"
+      ]
+     ],
+     "flag": "Five sources. The portable-pole detail is Alexandria Township's own account, attributed in voice. The secret-marker framing is committee tradition, attributed in voice. Boy Scout Troop 108's role cut (single source). Yankee Doodle generalized to colonial songs (single source). The committee's name is the Hunterdon County 300th (tricentennial) Committee, organizer of the county's America 250 events, per the township, its minutes, and the committee's own posts. ASR renders Readington as \"Reddington\"; the take says the correct RED-ing-ton. Pin is Alexandria Park, 242 Little York-Mt. Pleasant Road.",
+     "music": [
+      "Yankee Doodle by the United States Air Force Heritage of America Band (2005), public domain",
+      "https://commons.wikimedia.org/wiki/File:Yankee_Doodle_-_Concert_Band_-_United_States_Air_Force_Heritage_of_America_Band.mp3"
+     ],
+     "ll": [
+      40.5894398,
+      -75.0559638
+     ]
+    },
+    {
      "id": "ALX1",
      "title": "How Alexandria Township Got Its Name",
      "theme": "Name Origins",
