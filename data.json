@@ -66435,6 +66435,35 @@
    "r": 3000,
    "stories": [
     {
+     "id": "GRAV1",
+     "title": "Gravity Road",
+     "theme": "Local Quirks",
+     "blurb": "Just off Route two oh eight in Franklin Lakes, there's a stretch of road where gravity seems to work backward. Locals call it Gravity Road. Stop at the bottom of the Ewing Avenue exit ramp, put your car in neutral, and, so the story goes, you'll roll uphill. Local legend blames a helpful ghost, gently pushing cars back up the ramp and out of danger. The writers at Weird N J went to test it, and their car did seem to roll the wrong way. Then a police officer pulled in behind them. The state of New Jersey, he explained, prohibits any vehicle from backing up on an off-ramp, and he wrote them a seventy-six dollar ticket on the spot. Franklin Lakes police give everyone the same advice: don't try it. So what's really going on? Researchers who study these mystery hills say it's an optical illusion. With the horizon hidden, your eyes judge the slope from the tilt of the embankments, and downhill reads as up. Levels and maps confirm it. The ghost gets the glory. The embankments do the work.",
+     "sources": [
+      [
+       "Wyckoff Patch, What's Behind Gravity Road in Franklin Lakes (2011)",
+       "https://patch.com/new-jersey/wyckoff/whats-behind-gravity-road-in-franklin-lakes"
+      ],
+      [
+       "Weird NJ, Gravity Roads and Hills",
+       "https://weirdnj.com/stories/gravity-roads/"
+      ],
+      [
+       "Sharon A. Hill, Gravity Roads, Magnetic Hills, and Mystery Spots",
+       "https://sharonahill.com/gravity-roads-magnetic-hills-and-mystery-spots/"
+      ]
+     ],
+     "flag": "The legend, the Ewing Avenue ramp location, Weird NJ's test and the seventy-six dollar ticket, and the police advice not to try it are each confirmed by both Patch and Weird NJ. The optical-illusion explanation is confirmed by Patch and by science writer Sharon A. Hill's mystery-hills research. The ghost is carried as attributed local legend with no death detail in voice. Pin: Ewing Avenue at Route 208.",
+     "music": [
+      "Sunflower Slow Drag by Scott Joplin (c. 1901), played by the United States Marine Band in a 1994 recording, public domain",
+      "https://commons.wikimedia.org/wiki/File:Scott_Joplin%27s_%22Sunflower_Slow_Drag%22_performed_by_the_United_States_Marine_Band.oga"
+     ],
+     "ll": [
+      40.9961786,
+      -74.1978379
+     ]
+    },
+    {
      "id": "FLK1",
      "title": "The Many Names of Franklin Lake",
      "theme": "Name Origin",
