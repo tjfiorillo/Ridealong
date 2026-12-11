@@ -67280,6 +67280,39 @@
    "r": 3000,
    "stories": [
     {
+     "id": "MAY3",
+     "title": "The Maywood Plant That Puts the Coca in Coca-Cola",
+     "theme": "Local Quirks and Known-For",
+     "blurb": "For well over a century, Maywood has been linked to one of Coca-Cola's best-kept secrets: an extract made from coca leaves. In twenty twenty-three, news outlets described the plant on West Hunter Avenue as the only facility in the country licensed by the Drug Enforcement Administration to import coca leaves, the same leaves cocaine comes from. The New York Post reports that when Congress banned coca-leaf imports in nineteen twenty-one, the law carved out an exemption for the Maywood Chemical Works, and that the Stepan Company, which bought the plant in nineteen fifty-nine, has held the license ever since. The government renewed that license in twenty twenty-three, and a federal filing shows Stepan applying to import the leaves again this past February. At the plant, workers remove the cocaine from the leaves. What remains is a decocainized extract that goes into Coke's secret flavoring, while the cocaine itself goes to the drugmaker Mallinckrodt for medical use. So the next time someone hands you a Coke, remember: a little piece of Maywood may be in the bottle.",
+     "sources": [
+      [
+       "Federal Register: Importer of Controlled Substances Application - Stepan Company (DEA, March 2026)",
+       "https://www.federalregister.gov/documents/2026/03/04/2026-04303/importer-of-controlled-substances-application-stepan-company"
+      ],
+      [
+       "NJ factory imports cocaine plant for Coca-Cola due to DEA arrangement (New York Post, 2023)",
+       "https://nypost.com/2023/04/01/nj-factory-imports-cocaine-plant-for-coca-cola-due-to-dea-arrangement/"
+      ],
+      [
+       "Coca-Cola's cocaine connection (National Post, 2023)",
+       "https://nationalpost.com/news/coca-colas-cocaine-connection-is-worth-over-billions"
+      ],
+      [
+       "A New Jersey Company puts the coca in Coca-Cola (NJ 101.5, 2023)",
+       "https://nj1015.com/jersey-puts-the-coca-in-coca-cola/"
+      ]
+     ],
+     "flag": "Current-status claims dated in voice: exclusivity and ingredient description attributed to 2023 news reports; the 2026 Federal Register item is an application notice, stated as such. 1921 exemption and 1959 Stepan purchase are single-outlet (NY Post) and attributed in voice.",
+     "music": [
+      "National Emblem by Edwin Eugene Bagley (1902), performed by the U.S. Army Band, public domain",
+      "https://commons.wikimedia.org/wiki/File:National_Emblem_-_U.S._Army_Band.ogg"
+     ],
+     "ll": [
+      40.89734,
+      -74.07017
+     ]
+    },
+    {
      "id": "MAY1",
      "title": "The Station That Gave Maywood Its Name",
      "theme": "Name Origin",
