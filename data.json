@@ -11235,6 +11235,35 @@
    "r": 3000,
    "stories": [
     {
+     "id": "WO22",
+     "title": "The Toll Gate on Mount Pleasant Avenue",
+     "theme": "Bygone Places",
+     "blurb": "The Toll Gate on Mount Pleasant Avenue. The drive over the First Mountain on Mount Pleasant Avenue follows a road that began as a toll road, chartered in eighteen oh-six. David Pierson's history of Newark traces it: the Mount Pleasant Turnpike Company was incorporated on February twenty-seventh of that year, and its road began at Gifford's tavern in Newark, ran out Market Street and the old Crane Road to Orange, branched northwest at St. Mark's Church, and climbed Mount Pleasant Avenue across the mountains to Morristown. One of its toll gates stood on the avenue just east of the mountain top, and Pierson writes that it was the delight of the small boys of the period to watch the keeper swing the gate open when travelers appeared. Stephen Wickes's history of the Oranges carries the road's working life. Much of the turnpike was laid over a highway first surveyed in seventeen oh-five. From Morristown it continued by the Washington Turnpike to the Delaware River, which made it the main road from Easton, Pennsylvania, and from Warren, Sussex, and Morris counties down to tidewater. In fall and winter, the first three days of every week belonged to heavy Jersey wagons hauling butter, grain, flour, and pork to market, and the last three days brought the same teams home loaded with sugar, molasses, Jamaica rum, and merchandise. Old residents remembered seeing as many as thirty teams in line. A shilling at a wayside inn bought a night's stabling, lodging, and a meal, and the evenings ran on hot toddy, songs, and stories. Then the railroad won. Once the Morris and Essex Railroad reached Phillipsburg, the wagon caravans disappeared, the turnpike charters were surrendered, and the gates came down for good. The climb the wagons paid to make is free now.",
+     "ll": [
+      40.7788447,
+      -74.2386955
+     ],
+     "sources": [
+      [
+       "David L. Pierson, Narratives of Newark (1917), ldsgenealogy.com transcription",
+       "https://ldsgenealogy.com/NJ/books/Narratives-of-Newark-in-New-Jersey-from-the-days-of-its-founding-part-17.htm"
+      ],
+      [
+       "Stephen Wickes, History of the Oranges (1892), ldsgenealogy.com transcription",
+       "https://ldsgenealogy.com/NJ/books/History-of-the-Oranges-in-Essex-County-NJ-from-1666-to-1806-part-20.htm"
+      ],
+      [
+       "AARoads: Interstate 280 East New Jersey",
+       "https://www.aaroads.com/guides/i-280-east-nj"
+      ]
+     ],
+     "music": [
+      "Americana by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "flag": "Take whisper-verified end to end (full pass + 4 language-forced beam-5 window passes, complete coverage, no skipped chunks). Flags adjudicated acoustically: 'keepers' ruled out for KEEPER (no /z/ frication in tail: hi3-8k share 0.015 vs /s/ ref 0.609); 'East in/eastern' = EASTON (0.38s word, 0.12s final syllable, no r-colored low F3 in LPC); 'Morrist' = MORRIS (single closure+burst before counties = its /k/); 'to make a' = JAMAICA (onset frication 2-6kHz with 3kHz cluster = palato-alveolar affricate, vs take's /t/ ref low-band diffuse); 'out of' = AT A (F2 flat ~1600Hz, no /aU/ fall, no /v/ friction); 'In' = AND (near-schwa F1 461; parallel first-three-days/last-three-days structure). Pearson/Wix homophone spelling class; flour, won/one homophones; branched confirmed by window pass. Two-source claims: 1806 charter (Pierson incorporation Feb 27, 1806 + Wickes charter same year Orange set off); Newark-Orange-St. Mark's-Mount Pleasant Ave-Morristown corridor (both); road now public corridor (Wickes + AARoads). Single-source folds (ARC1): Feb 27 date, Gifford's tavern, Market St/Crane Rd, toll gate east of mountain top + small-boys detail under 'David Pierson's history of Newark traces it'; 1705 survey, Washington Turnpike/Delaware continuation, Easton PA + Warren/Sussex/Morris main road, wagon rhythm/cargos/30 teams, shilling inns/toddy, Morris & Essex ending/charters surrendered/gates down under 'Stephen Wickes's history of the Oranges carries the road's working life'. Pin: Main St & Mt Pleasant Ave (St. Mark's triangle, where the turnpike branched to the mountain)."
+    },
+    {
      "id": "WO21",
      "title": "The Devils' Other Home Ice",
      "theme": "Famous Places",
