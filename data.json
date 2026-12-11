@@ -57864,6 +57864,47 @@
    "r": 2500,
    "stories": [
     {
+     "id": "BGF5",
+     "title": "The Song Named on Washington Avenue",
+     "theme": "Famous People",
+     "blurb": "The Song Named on Washington Avenue. One summer afternoon in nineteen fifty-seven, two teenage boys from Bergenfield were driving up Washington Avenue, stuck on what to call a song they had just written. As the band tells it, they were cruising in a red and white Ford Fairlane when two girls came strutting out of Luhmann's, the local sweet shop, in cutoff jeans cut so short they were almost illegal. The boys looked at each other and knew on the spot: the song would be called Short Shorts. Those boys were Bob Gaudio and Tom Austin, and their band, the Royal Teens, was a bunch of actual Bergenfield High School kids. The sax player was fourteen. They cut the record, a tiny local label put it out, and when demand exploded, ABC-Paramount bought the master. By February of nineteen fifty-eight, Short Shorts was a top-five Billboard hit, and the Royal Teens were touring the country with Buddy Holly, Chuck Berry, and the Everly Brothers. Gaudio, the piano player, was fifteen, and his parents wanted him in school. So Bergenfield High's principal, Paul Hoffmeister, sat down with the family and argued for letting the boy go, telling them he could always come back for his education. Gaudio never quite did. Instead, through his friend Joe Pesci, yes, that Joe Pesci, he linked up with a singer named Frankie Valli and joined the group that became the Four Seasons. Gaudio wrote Sherry, Big Girls Don't Cry, and Walk Like a Man, three straight number ones, and later Can't Take My Eyes Off You. He went into the Rock and Roll Hall of Fame with the Seasons, and decades later he turned their story into the Broadway musical Jersey Boys. But Bergenfield never forgot the kid who left. Fifty-one years after he dropped out, the borough declared Bob Gaudio Day, and Bergenfield High finally handed him his diploma, an honorary member of the Class of nineteen fifty-eight.",
+     "sources": [
+      [
+       "The Royal Teens official band history",
+       "https://theroyalteens.com/the-royal-teens-history/"
+      ],
+      [
+       "The Record (2007), via Bergenfield Alumni",
+       "https://bergenfieldalumni.com/news-archive/Gaudio.shtml"
+      ],
+      [
+       "AllMusic, Bob Gaudio biography",
+       "https://www.allmusic.com/artist/bob-gaudio-mn0000052264"
+      ],
+      [
+       "Twin-Boro News (2009), via Jersey Boys Blog",
+       "https://jerseyboysblog.com/bob-gaudio-day-in-bergenfield/3389"
+      ],
+      [
+       "RetroNewser, Billboard chart note",
+       "https://retronewser.com/2018/02/10/short-shorts-by-royal-teens-peaks-at-3-in-usa-60-years-ago-onthisday-otd-feb-10-1958/"
+      ],
+      [
+       "HISTORY, Four Seasons earn first No. 1",
+       "https://www.history.com/this-day-in-history/september-15/the-four-seasons-earn-their-first-1-hit-with-sherry"
+      ]
+     ],
+     "music": [
+      "Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.9276,
+      -74.002
+     ],
+     "flag": "Origin moment (Luhmann's, Fairlane) is the band's own telling, attributed on air. Twin-Boro calls Short Shorts a Number One; AllMusic and RetroNewser say top-five/#3, so the voice says top-five. BE6 (Belleville) owns the Four Seasons founding; this story only covers Gaudio joining via Pesci. Take adjudications FOR the take: ASR 'Loman's' = Luhmann's (steady F2 ~850-900, no diphthong); ASR 'girl' = borough (two syllabic nuclei, b-onset decodes); ASR 'and cut off' = in cutoff (no /d/ closure)."
+    },
+    {
      "id": "BGF1",
      "title": "Bergen Fields on a Ticket",
      "theme": "Name Origin",
