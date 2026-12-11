@@ -66907,6 +66907,35 @@
    "r": 3000,
    "stories": [
     {
+     "id": "EMR3",
+     "title": "The Safety Lessons Painted on the Jail Walls",
+     "theme": "Quirky History",
+     "blurb": "In Emerson's borough hall, the walls talk. The Works Progress Administration built the hall in nineteen thirty-eight and thirty-nine, and New Deal artists covered its basement with murals. The state's historic certification for the building describes a former firemen's lounge holding scenes called Pepe's Gang and Firefighters of the Gay Nineties, one untitled mural of a giant octopus, and a patrolman saying, quote, All right you guys, break it up. But here's the part I love. The certification says the old jail cells, used by then as part of the police evidence locker, carried safety lessons painted right on the cell walls: The World's Meanest: the hit-and-run driver, and Don't Mix Alcohol and Gas, each in two versions. Imagine sleeping it off under that. The local paper admits the murals were not always valued as art or history. But in twenty twenty, facing a possible wrecking ball, the council opted to renovate and expand the hall instead of replacing it, and the mayor promised the murals would stay untouched. Eleven works of New Deal art in one small-town borough hall, warnings and all.",
+     "sources": [
+      [
+       "Borough Hall Murals - Emerson NJ (Living New Deal)",
+       "https://livingnewdeal.org/sites/borough-hall-murals-emerson-nj/"
+      ],
+      [
+       "Emerson Borough Hall, and its quirky murals, to be spared from demolition (NorthJersey, 2020)",
+       "https://www.northjersey.com/story/news/bergen/emerson/2020/02/21/emerson-borough-hall-to-be-spared-from-demolition/4823465002/"
+      ],
+      [
+       "Borough Hall $12M renovation, addition moves forward (Pascack Press, 2020)",
+       "https://thepressgroup.net/borough-hall-12m-renovation-addition-moves-forward/"
+      ]
+     ],
+     "flag": "WPA build years triple-sourced (Living New Deal, NorthJersey, Pascack Press). Mural inventory and the jail-cell safety lessons are from the state's Certification of Eligibility as quoted by the Living New Deal registry - attributed in voice; the certification PDF is a scan with no text layer. The 2020 decision is 'opted' (NorthJersey called it a straw poll; the Press reports the Feb 4 decision to renovate over demolition). Murals' current state unconfirmed after the renovation, so all mural wording is anchored to the 2018 certification. Pin: Emerson Borough Hall, Linwood Ave.",
+     "music": [
+      "The Invincible Eagle by John Philip Sousa (1901), performed by the United States Marine Band, public domain",
+      "https://commons.wikimedia.org/wiki/File:Sousa%27s_%22The_Invincible_Eagle%22_-_United_States_Marine_Band_(2018).ogg"
+     ],
+     "ll": [
+      40.9751066,
+      -74.0261843
+     ]
+    },
+    {
      "id": "EMR1",
      "title": "How Emerson Got Its Name",
      "theme": "Name Origin",
