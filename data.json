@@ -58139,6 +58139,43 @@
    "r": 6000,
    "stories": [
     {
+     "id": "BW5",
+     "title": "The Team That Got Called Up",
+     "theme": "Sports",
+     "blurb": "The Team That Got Called Up. In nineteen ninety-eight, the Somerset Patriots took the field as a charter member of the independent Atlantic League, and they spent that entire first season on the road, because their ballpark in Bridgewater was still being built. It opened on June seventh, nineteen ninety-nine, as Somerset Ballpark, a sixty-one-hundred-seat gem that is now TD Bank Ballpark. NJ dot com tells the club's next chapter this way: the owner, a North Jersey car dealer named Steve Kalafer, counted Yankees like Joe Torre and Sparky Lyle among his friends and customers, and he hired Lyle as the Patriots' first manager. Lyle, the nineteen seventy-seven American League Cy Young winner, stayed for fifteen seasons, and the Patriots won six league championships. The team became one of independent baseball's best draws. Minor League Baseball's site reports about fifty-two hundred fans a game and more than eight million in all, with Raritan Valley Line trains rolling past the outfield wall, a Jersey burger topped with pork roll and French fries, and a broadcaster, Marc Schwartz, who once went viral for gleefully calling his own catch of a foul ball. Then came twenty twenty. The minor-league season was wiped out, and as Major League Baseball reshuffled the farm system and cut ties with dozens of teams, Bridgewater went the other way: the Yankees dropped the Trenton Thunder and made the Somerset Patriots their Double-A club. In twenty twenty-one, twenty-three years after spending a whole season with no home at all, the little independent team from Bridgewater got called up.",
+     "sources": [
+      [
+       "Ballpark Digest, \"TD Bank Ballpark Celebrates Major Anniversary\" (June 4, 2018)",
+       "https://ballparkdigest.com/2018/06/04/td-bank-ballpark-celebrates-major-anniversary/"
+      ],
+      [
+       "MiLB.com, \"Bridgewater to Bronx: Meet the Somerset Patriots\" (February 25, 2021)",
+       "https://www.milb.com/charleston/news/meet-the-somerset-patriots-new-york-yankees-double-a-affiliate"
+      ],
+      [
+       "MiLB.com, \"2023 Marks TD Bank Ballpark's 25th Season Anniversary\" (March 15, 2023)",
+       "https://www.milb.com/news/2023-marks-td-bank-ballpark-s-25th-season-anniversary"
+      ],
+      [
+       "NJ.com, \"How Somerset Patriots became Yankees' Double-A affiliate: Q&A with owner Steve Kalafer\" (February 6, 2021)",
+       "https://www.nj.com/yankees/2021/02/how-somerset-patriots-became-yankees-double-a-affiliate-q-a-with-owner-steve-kalafer.html"
+      ],
+      [
+       "Baseball-Reference Bullpen, \"Sparky Lyle\"",
+       "https://www.baseball-reference.com/bullpen/Sparky_Lyle"
+      ]
+     ],
+     "music": [
+      "Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.5612472,
+      -74.5536376
+     ],
+     "flag": "Take whisper-verified end to end (full pass + beam-5 window passes); adjudications resolved for the take: 'Baseball's site' (possessive frication present on baseball tail, separate from site's /s/) and 'The Yankees dropped the Trenton Thunder' spoken once (ASR boundary duplication). Pin is TD Bank Ballpark (venue-centered)."
+    },
+    {
      "id": "BW1",
      "title": "The First Flag at Middlebrook",
      "theme": "Revolutionary War",
