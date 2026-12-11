@@ -11235,6 +11235,47 @@
    "r": 3000,
    "stories": [
     {
+     "id": "WO20",
+     "title": "The Twin Astronauts of West Orange",
+     "theme": "Famous People",
+     "blurb": "The Twin Astronauts of West Orange. West Orange holds a record no other town in America can claim. The only siblings who have both traveled in space are identical twins, and they grew up right here. Mark and Scott Kelly were born in Orange on February twenty-first, nineteen sixty-four, the sons of two police officers, and raised in West Orange. The Star-Ledger's interviews with the brothers record that they shared a bedroom on Greenwood Avenue until they were twelve, that as teenagers they made pizzas in West Orange and volunteered with an ambulance crew in Orange, that they graduated from Mountain High School in nineteen eighty-two, and that their local favorites include Jimmy Buff's hot dogs and Pals Cabin. The boys fought constantly, and then they followed each other everywhere else. Both became Navy pilots, both trained in the same nineteen ninety-three test pilot school class, and at times they shared jet cockpits. In nineteen ninety-six, NASA selected both of them as astronauts. For a while, the odds seemed to conspire against a reunion, and then they aligned. In two thousand eleven, Scott took command of the International Space Station while Mark commanded the shuttle Endeavour on what was scheduled as the last flight of the space shuttle program. For eight days, the twins worked together in orbit, the first blood relatives ever to meet up in space. Then came the experiment only they could run. In two thousand fifteen, Scott returned to the station for nearly a year while Mark stayed on the ground as the control subject, so ten research teams could compare two identical bodies, one in space and one on Earth. NASA counts that during that year, Scott came into contact with only twelve humans. One bedroom in West Orange produced two Navy captains, two space commanders, and the landmark study that needed two of the same person.",
+     "ll": [
+      40.7987,
+      -74.2391
+     ],
+     "sources": [
+      [
+       "The Star-Ledger/nj.com: Twin brothers from West Orange are headed to space (2010)",
+       "https://www.nj.com/news/local/2010/10/west_orange_natives_reach_for.html"
+      ],
+      [
+       "New Jersey Hall of Fame: Scott & Mark Kelly, 2017 inductees",
+       "https://njhalloffame.org/2017-inductees/scott-kelly/"
+      ],
+      [
+       "NASA: Mark Kelly biographical data",
+       "https://www.nasa.gov/wp-content/uploads/2016/01/kelly_mark_0.pdf"
+      ],
+      [
+       "NASA: Twins Study",
+       "https://www.nasa.gov/humans-in-space/twins-study/"
+      ],
+      [
+       "NASA: Kelly brothers scheduled to be in space together (2010)",
+       "https://www.nasa.gov/news-release/nasa-tv-airs-interview-with-twin-astronauts-kelly-brothers-scheduled-to-be-in-space-together/"
+      ],
+      [
+       "NBC News/AP: Space double, astronaut twins to join up in orbit (2010)",
+       "https://www.nbcnews.com/id/wbna39593229"
+      ]
+     ],
+     "music": [
+      "Inspired by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "flag": "Take whisper-verified end to end (window passes 0-108.1s; full-pass skip of the final 33s covered by offset windows). Flags adjudicated acoustically: 'pieces' shows an 80ms full closure + release burst = /ts/ = PIZZAS; 'favors' shows a devoiced closure + sibilant-heavy second syllable with abrupt unvoiced ending = FAY-vrits = FAVORITES; 'Oz' and 'Orpid' read odds/orbit in clean beam-5 window passes; 'Pous' vowel F1 dominant at 620-800Hz = PALS (spelling only); 'commanders commands' duplication cleared by small-model pass and envelope (single word + 0.3s emphasis pause). Two-source claims: only siblings to fly in space, born Orange Feb 21 1964, two-police-officer parents, raised in WO (NJHoF+NASA bio); 1993 test pilot class together + shared cockpits (NJHoF+NBC); NASA picked both 1996 (all sources); 2011 Scott ISS commander + Mark Endeavour commander on scheduled last shuttle flight + 8 days in orbit (nj.com+NASA release); first blood relatives to meet in space (nj.com via NASA spokeswoman + NBC/AP); Twins Study 2015, Scott nearly a year, Mark ground control, ten research teams (NASA+NJHoF); two Navy captains (NJHoF+NASA release); both shuttle commanders (NASA release+NJHoF). Single-source folds (ARC1): Greenwood Ave bedroom-until-12, pizza jobs, ambulance crew, Mountain High 1982, Jimmy Buff's/Pals Cabin favorites under one 'The Star-Ledger's interviews with the brothers record' phrase; 'only 12 humans' under 'NASA counts'. Mark Kelly's senate career and the Giffords shooting deliberately excluded (politics-free). Pin: West Orange town pin (person story, standing rule)."
+    },
+    {
      "id": "WO19",
      "title": "How Seton Hall Prep Landed in West Orange",
      "theme": "Local History",
