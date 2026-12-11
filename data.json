@@ -8612,6 +8612,40 @@
    "r": 2000,
    "stories": [
     {
+     "id": "MC21",
+     "title": "The Family That Knew",
+     "theme": "Heavier Story",
+     "blurb": "Listener discretion advised. On a Monday afternoon in May 1973, in a twenty-room white shingle colonial on Upper Mountain Avenue in Upper Montclair, Jonna Cali, twenty-one, came home and found her mother and her sister dead in the basement. Renee Cali was forty-five. Her daughter Leslie Grant was twenty-four and two months pregnant. The police at first said the deaths were suicides. The family's answer came the same day and never changed: these were two stable, outgoing people with everything to look forward to. \"Leslie was looking forward to becoming a mother,\" John Cali told the New York Times that August, \"and her mother was looking forward to becoming a grandmother. From the very beginning, we knew that it was murder and not suicide.\" John Cali was fifty-five, a real estate developer, and he did not simply insist. He gave investigators a list of everyone who had recently been in the house, consulted outside experts, and pressed the family's case for months. The Times's own headline that summer recorded whose reading of the scene proved right: \"The Calis, From Beginning, Called It a Double Murder.\" That August, nearly three months after the deaths, police charged Robert Del Petrarca, a twenty-six-year-old window washer from Newark, with both murders. He had washed the windows of the Cali home the day before. He was later convicted of both murders. John Cali lived to ninety-five. He had picked up the saxophone at fourteen and played gigs to put himself through Indiana University, and in 2008 he and his wife Rose endowed the music school at Montclair State University, which the family surprised him by naming the John J. Cali School of Music.",
+     "flag": "Non-graphic; public record. Written at T.J.'s request and published with his approval. Conviction per the 2014 NYT obituary; exact trial and sentencing dates uncorroborated in primary sources and left out. The 1976 and 1984 NJ Supreme Court certification denials omitted (not confirmed to review this case). The clip opens with the warning and title; page text omits the title lead.",
+     "sensitive": "Heavier story: this one covers the 1973 murders of a mother and daughter. Listener discretion advised.",
+     "sources": [
+      [
+       "New York Times, \"Man Held in Two Montclair Murders,\" Aug. 5, 1973",
+       "https://www.nytimes.com/1973/08/05/archives/man-held-in-two-montclair-murders-2-other-charges-made.html"
+      ],
+      [
+       "New York Times, \"The Calis, From Beginning, Called It a Double Murder,\" Aug. 8, 1973",
+       "https://www.nytimes.com/1973/08/08/archives/the-calis-from-beginning-called-it-a-double-murder-calis-insisted.html"
+      ],
+      [
+       "New York Times, \"John J. Cali, a Leader in New Jersey Real Estate, Dies at 95,\" Feb. 11, 2014",
+       "https://www.nytimes.com/2014/02/11/business/john-j-cali-a-leader-in-new-jersey-real-estate-dies-at-95.html"
+      ],
+      [
+       "Montclair State University, \"Rose Cali '80\" donor story",
+       "https://www.montclair.edu/giving/2019/10/08/rose-cali-80/"
+      ],
+      [
+       "Montclair Local, \"Memorial Service for John J. Cali, Montclair Resident,\" Apr. 24, 2014",
+       "https://montclairlocal.news/2014/04/memorial-service-john-j-cali-montclair-resident/"
+      ]
+     ],
+     "music": [
+      "Nocturne Op. 72 no. 1 in E minor, Frederic Chopin, Musopen recording, CC0, via Internet Archive",
+      "https://archive.org/details/musopen-chopin"
+     ]
+    },
+    {
      "id": "M1",
      "title": "Cranetown, the Frontier Village",
      "theme": "Settlers",
