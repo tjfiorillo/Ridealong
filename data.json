@@ -62990,6 +62990,35 @@
    "r": 3000,
    "stories": [
     {
+     "id": "WSD3",
+     "title": "The Fourth of July It Rained Cobblestones",
+     "theme": "Storms",
+     "blurb": "On the Fourth of July in eighteen seventy-four, Westwood threw the biggest party in its young life. A local history tells us the village of about two hundred people raised four hundred dollars for its first town-wide Independence Day: sack races, a greased-pig chase, a greased pole, speeches, and fireworks. Wagons rolled in from all over Bergen and Rockland counties. Then, late that afternoon, the sky went dark as dusk. What fell was hail. Newspapers of the day said the stones averaged the size of turkey eggs, some two and a half inches wide, quote, as hard and heavy as cobblestones. Crowds dove under wagons and into sheds. Chickens were killed, windows smashed, slate roofs punched through. In one nearby factory alone, more than a thousand panes of glass broke. The storm lasted barely half an hour, and incredibly, nobody was killed. But it was many years before Westwood attempted another Fourth of July. And when rain fell on the Fourth in nineteen twenty-two, you could hear it around the valley: Remember seventy-four?",
+     "sources": [
+      [
+       "Fury from above: The summer when ice wreaked havoc at Pascack (Pascack Press, 2026)",
+       "https://thepressgroup.net/fury-from-above-the-summer-when-ice-wreaked-havoc-at-pascack/"
+      ],
+      [
+       "1874 Major Hailstorm, from The Sullivan County Union, July 15, 1874 (Genealogy Trails transcription)",
+       "https://www.genealogytrails.com/njer/bergen/newspapers.html"
+      ],
+      [
+       "Disasters in Mahwah History (Mahwah Museum)",
+       "https://mahwahmuseum.org/researcht/local-history/john-bristows-corner/disasters-in-mahwah-history/"
+      ]
+     ],
+     "flag": "No deaths: Press column and Mahwah Museum agree. Storm color (stone sizes, cobblestones quote, 30 minutes, factory panes) is from 1874 newspaper accounts - attributed in voice to newspapers of the day. The celebration framing and the 1922 'Remember '74?' close are single-source (Pascack Press local history) - attributed in voice to a local history. Accounts conflict on the factory's location and the storm's hour, so neither is stated.",
+     "music": [
+      "Columbia, the Gem of the Ocean (1843), performed by the United States Navy Band, public domain",
+      "https://commons.wikimedia.org/wiki/File:Columbia,_the_gem_of_the_ocean.ogg"
+     ],
+     "ll": [
+      40.9912693,
+      -74.0328271
+     ]
+    },
+    {
      "id": "WSD1",
      "title": "The Westwood Railroad Station",
      "theme": "Landmarks and Bygone Places",
