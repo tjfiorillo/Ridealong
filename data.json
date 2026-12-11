@@ -63437,6 +63437,35 @@
    "r": 3000,
    "stories": [
     {
+     "id": "GLR5",
+     "title": "The Bet That Put a Mayor in a Panthers Sweatshirt",
+     "theme": "Sports",
+     "blurb": "In December of nineteen eighty, the mayors of Glen Rock and Park Ridge shook on a bet. A Pascack Valley history column tells the tale: their high schools were about to meet for the North One, Group One sectional football championship, and the losing mayor would wear the winner's sweatshirt - first at the rival town's council meeting, then again while running his own. Park Ridge led by two touchdowns at the half. But Glen Rock's quarterback, Pat Buehler, led two long second-half drives, threw for one touchdown, ran for another, and a two-point conversion made it Panthers twenty-two, Owls twenty-one. It was Glen Rock's first sectional title since nineteen sixty-three, capping a school-record scoring season. Mayor Donald Gelnaw of Park Ridge paid up like a sport. On December ninth, he sat through Glen Rock's council meeting in a Panthers sweatshirt. And the next night, he presided over his own borough's business wearing it again. A local reporter compared the scene to a Roman triumph.",
+     "sources": [
+      [
+       "Two mayors, one wager, and an embarrassing sweatshirt (Pascack Press, 2025)",
+       "https://thepressgroup.net/two-mayors-one-wager-and-an-embarrassing-sweatshirt/"
+      ],
+      [
+       "Pat Buehler ('81), Glen Rock High School Hall of Fame",
+       "https://grhshf.org/pat-buehler/"
+      ],
+      [
+       "Glen Rock football scores and honors (Bergen-Passaic football history)",
+       "http://bergenpassaicfootball.com/?page_id=1330"
+      ]
+     ],
+     "flag": "The wager's terms, the two sweatshirt appearances and the Roman triumph comparison are the Pascack Valley history column's account (with a December 10, 1980 photo), attributed in voice. Game facts double-sourced: Glen Rock HS Hall of Fame (22-21 final, two-TD halftime deficit, Buehler's drives, first sectional title since 1963 - explicitly a sectional, not league, title) and the Bergen-Passaic football history site (1980 sectional champs, 9-2). Halftime 21-7 and the season point total (325 vs 326 across sources) deliberately left out. Pin: Glen Rock High School, the champions' school; the game itself was played at Park Ridge.",
+     "music": [
+      "The Thunderer by John Philip Sousa (1889), performed by the United States Marine Band, public domain",
+      "https://commons.wikimedia.org/wiki/File:Sousa%27s_%22The_Thunderer%22_-_United_States_Marine_Band_(2017).ogg"
+     ],
+     "ll": [
+      40.9555707,
+      -74.1223164
+     ]
+    },
+    {
      "id": "GLR1",
      "title": "The Glen Rock Main Line Station",
      "theme": "Landmarks and Bygone Places",
