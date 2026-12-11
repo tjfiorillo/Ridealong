@@ -12,6 +12,7 @@ function hl(){const p=$('player');if(!sents.length||!p.duration)return;const tot
  const sp=$('nowBlurb').children;for(let i=0;i<sp.length;i++)sp[i].classList.toggle('on',i===k)}
 const rd=s=>`<details class="rd"><summary>Read</summary><p>${esc(s.blurb)}</p></details>`;
 const srcs=s=>s.sources.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(', ');
+const vid=s=>s.video?`<video class="storyvid" controls playsinline preload="none" poster="${esc(s.video.replace(/\.mp4$/,'.jpg'))}" src="${esc(s.video)}"></video>`:'';
 function town(k){return D.towns.find(t=>t.key===k)}
 let heavyOn=false;try{heavyOn=localStorage.getItem('ra_heavy')==='1'}catch(e){}
 const okS=s=>heavyOn||!s.sensitive;
@@ -20,10 +21,10 @@ const plb=s=>s.sensitive?`<button class="pl" data-id="${s.id}">Play (heavier sto
 function renderQueue(t){$('queueSec').hidden=!t;if(!t)return;$('qTown').textContent=t.name;
  const hv=t.stories.filter(s=>s.sensitive&&!heavyOn&&!(playing&&playing.id===s.id));
  const hd=t.stories.filter(s=>okS(s)&&played.has(s.id)&&!queue.includes(s)&&!(playing&&playing.id===s.id));
- $('heard').innerHTML=hd.length?'<details><summary>Heard already ('+hd.length+'), tap to replay</summary><ul>'+hd.map(s=>`<li>${esc(s.title)} ${plb(s)}</li>`).join('')+'</ul></details>':'';
- $('queue').innerHTML=(queue.length?queue.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join(''):'<li>You have heard every story here. Stories will replay now, or tap one below.</li>')+hv.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join('')}
+ $('heard').innerHTML=hd.length?'<details><summary>Heard already ('+hd.length+'), tap to replay</summary><ul>'+hd.map(s=>`<li>${esc(s.title)} ${plb(s)}${vid(s)}</li>`).join('')+'</ul></details>':'';
+ $('queue').innerHTML=(queue.length?queue.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}${vid(s)}</li>`).join(''):'<li>You have heard every story here. Stories will replay now, or tap one below.</li>')+hv.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}${vid(s)}</li>`).join('')}
 function play(s,t,manual){if(s.sensitive&&!manual&&!heavyOn)return;playing=s;const p=$('player');p.src=au(s.id);userPaused=false;$('status').textContent=$('status').textContent.replace(' Its stories start after this one.','');p.play().then(()=>{needPlay=false}).catch(()=>{needPlay=true;$('status').textContent='Tap play on the player to start the next story.'});
- const again=played.has(s.id);$('now').hidden=false;$('nowTown').textContent=t.name+(again?' (replay)':'');$('nowTitle').textContent=s.title;setBlurb(s);
+ const again=played.has(s.id);$('now').hidden=false;$('nowVid').innerHTML=s.video?vid(s):'';$('nowTown').textContent=t.name+(again?' (replay)':'');$('nowTitle').textContent=s.title;setBlurb(s);
  $('nowCredit').innerHTML=(s.sensitive?'<b>'+esc(s.sensitive)+'</b> ':'')+(s.flag?esc(s.flag)+' ':'')+'Sources: '+s.sources.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(', ')+(s.music?`. Music: <a href="${esc(s.music[1])}" target="_blank" rel="noopener">${esc(s.music[0])}</a>`:'');
  if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:t.name+', NJ',album:'Ridealong'})}
  mark(s.id);if(cur&&cur.key===t.key)buildQueue(t)}
@@ -65,11 +66,12 @@ $('back10').onclick=()=>seekBy(-10);$('fwd10').onclick=()=>seekBy(10);
 if('mediaSession' in navigator){const ms=navigator.mediaSession;
  const sa=(a,f)=>{try{ms.setActionHandler(a,f)}catch(e){}};
  sa('seekbackward',d=>seekBy(-((d&&d.seekOffset)||10)));sa('seekforward',d=>seekBy((d&&d.seekOffset)||10));sa('previoustrack',()=>seekBy(-10));sa('nexttrack',()=>{if(cur)next()});sa('play',()=>{$('player').play().catch(()=>{})});sa('pause',()=>{$('player').pause()});sa('stop',()=>{$('player').pause()});sa('seekto',d=>{const p=$('player');if(d&&isFinite(d.seekTime))p.currentTime=d.seekTime});const ps=()=>{try{ms.playbackState=$('player').paused?'paused':'playing'}catch(e){}};['play','pause','ended','playing'].forEach(ev=>$('player').addEventListener(ev,ps))}
+document.addEventListener('play',e=>{if(e.target&&e.target.classList&&e.target.classList.contains('storyvid')){const p=$('player');if(!p.paused){userPaused=true;p.pause()}}},true);
 document.addEventListener('click',e=>{const b=e.target.closest('button.pl');if(!b)return;const id=b.dataset.id;
  for(const t of D.towns){const s=t.stories.find(x=>x.id===id);if(s){let s1=s;if(s.after&&!played.has(s.after)){const f=t.stories.find(x=>x.id===s.after);if(f)s1=f}if(s1.sensitive&&!confirm(s1.sensitive+' Play it anyway?'))return;if(!cur||cur.key!==t.key){cur=t;$('pick').value=t.key}play(s1,t,true);if(s1!==s)$('status').textContent='Part one plays first, then part two.';break}}});
 fetch('bounds.json').then(r=>r.json()).then(b=>{B=b}).catch(()=>{});fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;
  $('pick').innerHTML+=[...D.towns].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<option value="${t.key}">${esc(t.name)}</option>`).join('');
- $('towns').innerHTML=[...D.towns].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<details><summary>${esc(t.name)} (${t.stories.length})</summary><button class="pl sv" data-k="${t.key}">Save this town offline</button><ul>${t.stories.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}</li>`).join('')}</ul></details>`).join('')});
+ $('towns').innerHTML=[...D.towns].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<details><summary>${esc(t.name)} (${t.stories.length})</summary><button class="pl sv" data-k="${t.key}">Save this town offline</button><ul>${t.stories.map(s=>`<li>${esc(s.title)} ${plb(s)}<div class="small src">Sources: ${srcs(s)}</div>${rd(s)}${vid(s)}</li>`).join('')}</ul></details>`).join('')});
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update());let rl=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{const pl=document.getElementById('player');if(rl&&!window.__rl&&!(pl&&!pl.paused&&!pl.ended)){window.__rl=1;location.reload()}rl=true})}
 
 async function saveIds(ids,label){const c=await caches.open('ra-audio');let n=0,fail=0;$('dlstat').textContent=label+': 0/'+ids.length;
