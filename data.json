@@ -11235,6 +11235,31 @@
    "r": 3000,
    "stories": [
     {
+     "id": "WO19",
+     "title": "How Seton Hall Prep Landed in West Orange",
+     "theme": "Local History",
+     "blurb": "How Seton Hall Prep Landed in West Orange. Seton Hall Prep has been part of West Orange for more than forty years, but the school itself is older than the town it lives in. It opened in eighteen fifty-six, and not in South Orange, as most people assume. It started in Madison, one school that was meant to grow into a college, a seminary, and a prep school all at once. The university's own archives keep the roll from the first day of classes: five students, Leo Thebaud, the brothers Louis and Alfred Boisaubin, Peter Meehan, and John Moore. The archives also record the motto on the school's eighteen sixty-four seal, borrowed from the Seton family: Hazard Zit Forward. No matter what the hazard, yet forward. Within four years the school had outgrown Madison, and in eighteen sixty it bought an estate in South Orange for thirty-five thousand dollars. The Prep would spend the next hundred and twenty-five years there, sharing the campus with the college. The school's own timeline tells the rest. In the early decades, students boarded right on campus, and the last boarders graduated in the mid-fifties. In nineteen eighty-five the Prep left South Orange for a campus of its own on Northfield Avenue in West Orange, bought for one point six million dollars, and a year later it was separately incorporated. Then in nineteen ninety-three it bought forty-four acres on Prospect Avenue, the same Prospect Avenue as the old Manor, and built the Kelly Athletic Complex on the ridge there, overlooking the New York skyline. Along the way it became, by its own account, the oldest Catholic college prep school in New Jersey. So the little school that started with five students in Madison got to West Orange the long way: Madison to South Orange to Northfield Avenue, a hundred and twenty-nine years after it opened. Whatever the hazard, yet forward.",
+     "sources": [
+      [
+       "Seton Hall Prep: Our History",
+       "https://www.shp.org/about/history"
+      ],
+      [
+       "Seton Hall University Archives: A History in Brief (Alan Delozier)",
+       "https://web.archive.org/web/20130601173928/http:/www.shu.edu/academics/libraries/archives/shu-history.cfm"
+      ]
+     ],
+     "flag": "Take whisper-verified end to end (window passes; no skipped chunks). Flags adjudicated acoustically: 'Louis' ends in a clear sibilant = LOO-iss (American reading, Lewis is ASR spelling only); 'Zit' vowel F1 lower than the 'yet' two seconds later (minimal pair in-script) = ZIT. Two-source claims: Madison 1856 start, five first-day students, 1860 South Orange move for $35,000, 125 years there (SHP history + SHU archives). SHU-only (five names, 1864 seal motto) fold under one 'The university's own archives' attribution; SHP-only (boarding era, 1985 move + $1.6M, 1986 incorporation, 1993 Kelly complex, oldest-Catholic-prep claim) under one 'The school's own timeline' attribution (ARC1). Conflicts kept out of voice: first-day date (Sept 1 vs Dec 1), acreage (9 vs 11), move year (1985/86 vs SHU 1987), SO estate buyer. SO1 owns the founding/saint beats and is deliberately not re-tread; this script corrects SO1's 'opened in South Orange' compression. Pin: Seton Hall Prep, 120 Northfield Ave.",
+     "music": [
+      "Private Reflection by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.7748605,
+      -74.2474319
+     ]
+    },
+    {
      "id": "WO18",
      "title": "The Bow and Arrow That Became The Manor",
      "theme": "Local Quirks and Known-For",
