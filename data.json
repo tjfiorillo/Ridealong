@@ -58886,6 +58886,35 @@
    "r": 5000,
    "stories": [
     {
+     "id": "ELE1",
+     "title": "The House the Elephant Kicked Over",
+     "theme": "Local Quirks",
+     "blurb": "Sometime in the eighteen hundreds, an elephant knocked down a house in Allendale. At least, that's the tale. In those days the Franklin Turnpike was a toll road, chartered in eighteen oh six and once part of the Albany Post Road. At the corner of Crescent Avenue stood a little toll gate house, with a chain across the road to stop travelers until they paid. According to a story retold by the Allendale Historical Society, a traveling circus came up the turnpike one day, and an elephant from the circus got tangled in that toll chain. The elephant pulled, and down came a section of the house. For years afterward, people called it the house the elephant kicked over. The tale came down from Mrs. Gary Storm, who lived in that toll house from the late eighteen hundreds until her death about nineteen thirty. The elephant story is unconfirmed, but traveling animal shows did come through the area. In November of eighteen thirty-three, Martha Ann Zabriskie of Saddle River wrote in her diary: a great show of animals has been at New Prospect, just up the road. The society's account says the house survived two fires in nineteen thirty-three before it was torn down. The nickname outlasted the chain.",
+     "sources": [
+      [
+       "Allendale Historical Society, Allendale History and Heritage newsletter (November 1975)",
+       "http://www.njallendalehistoricalsociety.com/wp-content/uploads/2018/10/Allendale-1975-11-00-HS-NL-Allendale-History-and-Heritage.pdf"
+      ],
+      [
+       "Borough of Allendale, History and Heritage",
+       "https://www.allendalenj.gov/recreation-culture/history-and-heritage/"
+      ],
+      [
+       "Allendale Historical Society, Allendale: Background of a Borough, Chapter 3",
+       "https://www.johnfellhouse.com/wp-content/uploads/2014/09/Chapter3.pdf"
+      ]
+     ],
+     "flag": "The elephant tale, the toll-chain mechanism, the nickname, Mrs. Gary Storm's residency, the 1833 Zabriskie diary quote, and the 1933 fires and demolition are the Allendale Historical Society's November 1975 account, carried in voice as an attributed, unconfirmed local legend; the narration says so explicitly. The turnpike's 1806 charter, its Albany Post Road lineage, and the toll gate house at Franklin Turnpike and Crescent Avenue are confirmed independently by the Borough of Allendale's history page. Pin: Franklin Turnpike at Crescent Avenue.",
+     "music": [
+      "Entrance of the Gladiators by Julius Fucik (1897), played by the United States Marine Band, public domain",
+      "https://commons.wikimedia.org/wiki/File:Julius_Fu%C4%8D%C3%ADk%27s_%22Entrance_of_the_Gladiators%22,_performed_by_the_U.S._Marine_Band.oga"
+     ],
+     "ll": [
+      41.0341032,
+      -74.1273366
+     ]
+    },
+    {
      "id": "CEL1",
      "title": "The Celery Farm at the Center of Town",
      "theme": "Landmarks",
