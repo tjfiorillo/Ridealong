@@ -42937,6 +42937,39 @@
    "r": 8000,
    "stories": [
     {
+     "id": "OBH1",
+     "title": "The Wire Room on Raritan Bay",
+     "theme": "Crime",
+     "blurb": "The Wire Room on Raritan Bay. Long before Route Thirty-Five was lined with shopping plazas, the shore of Laurence Harbor, on the Old Bridge side of Raritan Bay, was a summer escape. The local history blog Hidden New Jersey traces the arc: the spot started as an oystering shore, became the country estate of a New York wit named William Travers, and then, in eighteen ninety-nine, the Laurence Harbor Country Club, founded by a businessman named Laurence Lamb, where guests golfed in the morning and dined on bay oysters at night. Developers bought the club grounds in nineteen twenty-two and carved them into bungalow lots, some of which went for as little as seventy-five dollars, and the summer colony that rose up grew a boardwalk with a merry-go-round, a dance hall, and a bandshell. The South Amboy Citizen watched it all happen. In nineteen twenty-two it announced the sale under the headline Syndicate Buys Laurence Harbor, marveling at the mile and a half of white-sand beachfront looking out toward Staten Island. Seventeen years later it had stranger news. On a Wednesday afternoon in April nineteen thirty-nine, thirty state troopers descended on the Laurence Harbor Inn, which had quietly spent two years running as a gambling resort. Inside, the Citizen reported, they found seventy-nine men, slot machines, craps and blackjack tables, and a wire room where a loudspeaker called the horse races for the players. Or as the paper put it, a bunch of the boys were whooping it up, and then came the cops. The colony's luck ran out in the fifties. Hurricanes battered the boardwalks along Raritan Bay, and when the Garden State Parkway opened the road to the ocean beaches farther south, the summer crowds followed it. Laurence Harbor's resort days were done, and the wire room, the dance hall, and the bandshell lived on only in the little newspaper that had watched them come and go.",
+     "sources": [
+      [
+       "Hidden New Jersey, \"Oysters to country club to bungalows: Laurence Harbor and Raritan Bay\" (2015)",
+       "http://www.hiddennj.com/2015/02/oysters-to-country-club-to-bungalows.html"
+      ],
+      [
+       "South Amboy Citizen, \"Syndicate Buys Laurence Harbor\" (April 1, 1922), via dowdell.org",
+       "http://dowdell.org/wordpress/?wpfb_dl=619"
+      ],
+      [
+       "South Amboy Citizen, \"Conduct Raid at Laurence Harbor\" (April 14, 1939), via dowdell.org",
+       "http://dowdell.org/wordpress/?wpfb_dl=1318"
+      ],
+      [
+       "Greater Media Newspapers, \"A town's history as seen through the camera's eye\" (June 6, 2002), via web.archive.org",
+       "https://web.archive.org/web/20180119060623/http:/www1.gmnews.com/2002/06/06/a-towns-history-as-seen-through-the-cameras-eye/"
+      ]
+     ],
+     "music": [
+      "Private Reflection by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.459558,
+      -74.2478706
+     ],
+     "flag": "Take whisper-verified end to end (full pass + beam-5 window passes incl. recovery of full-pass skipped sentence); two acoustic adjudications resolved for the take: 'toward' (no sibilant tail, hi3-8k 0.000 vs 0.753 on Staten /s/) and 'craps' (closure-burst-frication-voiced = /ps \u00e6nd/). Pin is Old Bridge Waterfront Park, Laurence Harbor (venue-centered on the old resort beachfront)."
+    },
+    {
      "id": "PST1",
      "title": "The Pasta in the Woods",
      "theme": "Local Mysteries",
