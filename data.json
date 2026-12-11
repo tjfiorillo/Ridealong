@@ -63489,6 +63489,35 @@
    "r": 3000,
    "stories": [
     {
+     "id": "PKR3",
+     "title": "The One-Vote Mayor and the Cannon",
+     "theme": "Local Quirks and Known-For",
+     "blurb": "Park Ridge's first election for mayor, in June of eighteen ninety-four, came down to the last ballot: the local doctor, Henry Neer, beat the bobbin manufacturer James Wield by a single vote. The town had only voted itself into existence the month before, ninety-five to forty-nine, splitting the old farming families, who wanted things left alone, from the commuters, who wanted better schools. The Pascack Press, quoting New York's Evening World from that day, tells what happened next: Neer's friends were so jubilant that they crossed into Rockland County, hauled home an old Revolutionary War cannon, and fired it off again and again in downtown Park Ridge. But the story has a second act. The commuters contested the result, and the election was overturned. In the rematch that August, Wield won, and his side celebrated with a torchlight parade and a serenade at his front door. And the epilogue: the very next year, voters put Doctor Neer in the mayor's chair anyway. So the town's first mayor's race came with a cannon salute, a do-over, a torchlight parade, and, in the end, a happy ending for both men.",
+     "sources": [
+      [
+       "An Explosive Start for Park Ridge (Pascack Press, 2019)",
+       "https://thepressgroup.net/this-week-in-history-an-explosive-start-for-park-ridge/"
+      ],
+      [
+       "Pascack's Political Past (Pascack Press, 2024)",
+       "https://thepressgroup.net/pascacks-political-past-phs-exhibit-highlights-election-relics/"
+      ],
+      [
+       "A Centennial Review of Bergen County Borough Fever 1894-95, Kevin W. Wright (Bergen County history)",
+       "https://www.bergencountyhistory.org/_files/ugd/6adfb1_18d4a34a0e174a21a9756a4b22f14d06.pdf"
+      ]
+     ],
+     "flag": "Referendum count and the farmer-commuter split are double-sourced (Press + Wright). The one-vote finish, cannon, overturned result, rematch, and torchlight parade come from the Press quoting 1894 New York papers and the historical society exhibit - attributed in voice. Two existing one-vote stories (Mine Hill, HIN3) are loss-framed; this is the inverse plus a do-over twist.",
+     "music": [
+      "El Capitan by John Philip Sousa (1896), performed by the United States Marine Band, public domain",
+      "https://commons.wikimedia.org/wiki/File:Sousa%27s_%22El_Capitan%22_-_United_States_Marine_Band_(2017).ogg"
+     ],
+     "ll": [
+      41.03189,
+      -74.03502
+     ]
+    },
+    {
      "id": "PKR1",
      "title": "The Park Ridge Train Depot",
      "theme": "Landmarks and Bygone Places",
