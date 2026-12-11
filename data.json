@@ -26324,6 +26324,31 @@
    "r": 5000,
    "stories": [
     {
+     "id": "MJ6",
+     "title": "The Church That Kept Its Scars",
+     "theme": "Landmarks",
+     "blurb": "The Church That Kept Its Scars. On Tennent Road in Manalapan stands a white wooden church that has been there since seventeen fifty-one: Old Tennent Presbyterian. The Asbury Park Press calls it Monmouth County's oldest house of worship, and says the congregation goes back even further, to sixteen ninety-two, when Presbyterians who had fled persecution in Scotland built a log cabin on the spot. In June of seventeen seventy-eight, the Battle of Monmouth was fought just down the road, and when the fighting ended, the wounded were carried inside. Old Tennent became a field hospital, its pews turned into sickbeds and operating tables. Cannonballs from that day kept turning up on the church grounds for years. Here is the part that raises the hair on your arms. The church kept its scars. In the pews, the evidence is still there: a faded, fist-sized bloodstain on one seat, and on another, a deep nick in the wood where, the pastor says, a surgeon's saw took off part of the bench along with a soldier's arm or leg. The Asbury Park Press fills in the rest. It says Alexander Hamilton himself came to comfort the wounded men. It says a forensics expert tested the bloodstain for a television documentary in two thousand four, and the science could not prove whose blood it was. And it says the church's wartime pastor, William Tennent the younger, asked to be buried where the British would never find him, so he lies today six feet under the center aisle. Nobody ever covered any of it up. The cushions lift, the stain is there, and the church that became a hospital is still telling the story.",
+     "sources": [
+      [
+       "Jerry Carino, Asbury Park Press, Old Tennent Church feature (Apr 2019)",
+       "https://eu.nwfdailynews.com/story/news/history/2019/04/18/old-tennent-church-battle-of-monmouth/3482697002/"
+      ],
+      [
+       "Revolutionary War New Jersey, Manalapan historic sites",
+       "https://www.revolutionarywarnewjersey.com/new_jersey_revolutionary_war_sites/towns/manalapan_nj_revolutionary_war_sites.htm"
+      ]
+     ],
+     "music": [
+      "Private Reflection by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.2806,
+      -74.32
+     ],
+     "flag": "Battle of Monmouth itself is MNL4's and is not re-told. APP-only items (Hamilton visit, 2004 inconclusive DNA test, Tennent Jr. buried under the center aisle, oldest-in-county, 1692 origin) ride the in-voice Asbury Park Press attribution. revolutionarywarnewjersey independently corroborates 1751, cannonballs, hospital use and the marked/bloodstained pews. Raceway Park was rejected as a subject because englishtown ERP1 already owns it. No deaths voiced; the stain's origin is left unproven, as the sources do."
+    },
+    {
      "id": "MJ1",
      "title": "Land of Good Bread",
      "theme": "Town Culture",
