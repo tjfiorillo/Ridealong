@@ -11235,6 +11235,43 @@
    "r": 3000,
    "stories": [
     {
+     "id": "WO16",
+     "title": "When Superman Came to West Orange",
+     "theme": "Famous People and Places",
+     "blurb": "When Superman came to West Orange. On a Wednesday in late June of nineteen ninety-five, the most famous patient in the world arrived at a small hospital in West Orange, New Jersey. Christopher Reeve, the actor who had played Superman, was thrown from his horse at a riding competition in Virginia a month before, and his neck was broken in two places. The wire service U-P-I reported that his wife, Dana, had picked the Kessler Institute for Rehabilitation for one reason: its expertise with spinal cord injuries. \"We're eager to move onto the next step,\" she told reporters. She had picked a hospital built on one man's idea. The Rutgers medical-school archives tell it: Henry Kessler was a Newark-born orthopedic surgeon who spent the Second World War as a Navy captain, chief of orthopedics at naval hospitals. The institute's own history says those war years gave him a new vision, and after the war he founded a new kind of hospital in West Orange: the founding is dated to nineteen forty-eight, a single sixteen-bed ward, where rehabilitation would treat the whole person, body, mind, social life, and a job to go back to. Rutgers calls it the first institute anywhere to put all of that under one roof. Kessler had already made his name as a surgeon, developing a technique that let an amputee operate an artificial arm with his own muscle. He still called the institute his greatest achievement. The New Yorker told what that idea met in Reeve. Every new spinal-cord patient at Kessler was given an instruction manual for their new life, and Reeve read his cover to cover. There was nothing in it about an injury like his. Patients like him were not expected to live long. Reeve began therapy at Kessler that October, and he spent the rest of his life proving the manual wrong. And the idea traveled. The Rutgers archives record Kessler centers opening in Yugoslavia, India, Greece, Indonesia and Japan. The sixteen-bed ward in West Orange is now four hospitals and more than a hundred outpatient centers across New Jersey, still treating the whole person.",
+     "sources": [
+      [
+       "UPI Archives: Paralyzed Reeve arrives at NJ rehab (June 28, 1995)",
+       "https://www.upi.com/Archives/1995/06/28/Paralyzed-Reeve-arrives-at-NJ-rehab/3406804312000/"
+      ],
+      [
+       "The New Yorker: The Reeve Effect (Nov. 10, 2003)",
+       "https://www.newyorker.com/magazine/2003/11/10/the-reeve-effect"
+      ],
+      [
+       "Rutgers Archives and Special Collections: Henry Howard Kessler, M.D., Ph.D. (1896-1978) Papers",
+       "https://archives.libraries.rutgers.edu/repositories/9/resources/448"
+      ],
+      [
+       "Kessler Institute for Rehabilitation: Our history",
+       "https://www.kessler-rehab.com/about-us/"
+      ],
+      [
+       "The Oslerian (American Osler Society), June 2012",
+       "https://www.americanosler.org/uploads/content_files/files/Pub_V_13_1_JUNE_2012.pdf"
+      ]
+     ],
+     "flag": "Take whisper-verified: 'met in Reeve' confirmed acoustically (30ms stop closure to 4.6% of peak + release burst, no nasal murmur; wide-window 'meant' readings are common-construction language-model bias). Full-pass skip of the Dana/UPI chunk cleared by offset window (all words present); 'what' (not 'with'), 'let an amputee operate' and 'cover to cover' confirmed by window/small-model passes. Founding year: institute's own history dates it to 1948 (Rutgers and the Osler Society say 1949, first patients Jan 1949) - script uses the institute's own dating, attributed in-voice. Single-source items fold under one attribution per source (UPI, Rutgers, Kessler own history, New Yorker). Pin is the West Orange town pin.",
+     "music": [
+      "Heartwarming by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.7987,
+      -74.2391
+     ]
+    },
+    {
      "id": "WO1",
      "title": "Edison's Black Maria Studio",
      "theme": "Famous Places",
