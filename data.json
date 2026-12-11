@@ -58811,6 +58811,39 @@
    "r": 4000,
    "stories": [
     {
+     "id": "GRF1",
+     "title": "The Goldfish Farm of Saddle River",
+     "theme": "Local Quirks",
+     "blurb": "The Goldfish Farm of Saddle River. If you won a goldfish at a fair or brought one home from Woolworth's in the middle of the last century, there is a decent chance it passed through Saddle River. The fish came from Grassyfork Fisheries, an Indiana farm that started in eighteen ninety-nine, when Eugene Shireman inherited land too swampy for crops and filled it with goldfish instead. It worked beyond anyone's dreams. By the late nineteen thirties, one history estimates, the farm was turning out seventy-five percent of America's commercial goldfish, shipping to Woolworth's and Kresge's, and its Indiana hometown called itself the Goldfish Capital of the World. To serve the East Coast, Grassyfork opened a branch water garden right here in Saddle River. The borough's history dates it to nineteen twenty-six, on West Saddle River Road, and says the Grassyfork sign still stands in that front yard. The farm is gone, but that sign is a reminder that this quiet town once helped stock America's goldfish bowls.",
+     "sources": [
+      [
+       "Borough of Saddle River, condensed history by the borough historian",
+       "https://saddleriver.gov/history"
+      ],
+      [
+       "WFIU/IPM, The Goldfish Capital of the World might be closer than you think (May 2022)",
+       "https://www.ipm.org/2022-05-13/farming-fish-in-indiana-this-92-year-old-remembers-when-martinsville-was-the-goldfish-capital-of-the-world"
+      ],
+      [
+       "Ozark Fisheries, Grassyfork Fisheries history",
+       "https://www.ozarkfisheries.com/pages/grassyfork-fisheries"
+      ],
+      [
+       "Ramapo Valley Independent, June 24, 1938 (HRVH Historical Newspapers)",
+       "https://news.hrvh.org/veridian/?a=d&d=larcindependent19380624.1.6"
+      ]
+     ],
+     "flag": "Founding (1899, Eugene Shireman, swampy inherited land) confirmed by Ozark Fisheries and WFIU/IPM. The seventy-five percent estimate and the Woolworth's and Kresge's accounts are WFIU/IPM's, attributed in voice. The Saddle River branch and its West Saddle River Road location are confirmed by the borough historian and the contemporaneous Ramapo Valley Independent (June 24, 1938); WFIU/IPM says the New Jersey shipping operation was in Saddlebrook, and the borough plus the 1938 paper are followed here. The 1926 date and the still-standing sign are the borough's, attributed in voice. Pin: West Saddle River Road (geocoded road midpoint; exact branch address not recorded).",
+     "music": [
+      "King Cotton by John Philip Sousa (1895), played by the United States Marine Band in a 2017 recording, public domain",
+      "https://commons.wikimedia.org/wiki/File:Sousa%27s_%22King_Cotton%22_-_United_States_Marine_Band_(2017).ogg"
+     ],
+     "ll": [
+      41.0293396,
+      -74.1023461
+     ]
+    },
+    {
      "id": "NIX1",
      "title": "When Nixon Lived in Saddle River",
      "theme": "Famous People",
