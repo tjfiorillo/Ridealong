@@ -11235,6 +11235,35 @@
    "r": 3000,
    "stories": [
     {
+     "id": "WO17",
+     "title": "The Casino That Never Dealt a Card",
+     "theme": "Local Quirks and Known-For",
+     "blurb": "The Casino That Never Dealt a Card. For most of a hundred years, the fanciest address in West Orange has been a casino. Not one hand of cards was ever dealt there. Essex County's own park history explains the name: in the old Italian sense, a casino was a country dwelling, a summer house. The county built it in nineteen eleven on the crest of the First Watchung Mountain, an open-air refreshment stop with a row of arches, where the first floor had no windows at all. The view was the attraction: the whole New York skyline, from a cliff above the coastal plain. Then the government borrowed the building. The New Jersey State Library's archive records that during the First World War, the casino was turned over to Thomas Edison and his staff, who used it to develop secret equipment for the war effort. The restaurant's own history page lists the work: sound-travel experiments to aid submarines, early sonar, turbine engines, and a non-corrosive gunpowder. After the war, the crowds came back. But the building's luck ran out. The venue's own history tells the rest: it fell into disrepair and was abandoned in the nineteen fifties, its upper stairway sealed behind a cement-block wall. By the nineteen eighties the county decided to tear it down, until the demolition estimate came back so expensive that tearing it down was the one thing the county could not afford to do. So the freeholders offered the ruin to anyone willing to restore it and run a business there. The family that stepped forward, the Knowles family, brought six generations of restaurant experience. The restoration had to install gas, electric and water from scratch, because the building's entire plumbing had been one half-inch water line feeding a single drinking fountain. In December of nineteen eighty-five, Harry and Wade Knowles flew to northern Italy to gather design ideas for the Florentine dining rooms, and modeled the open kitchen on one of the oldest restaurants in Milan. The casino never dealt a card. It just outlasted everything.",
+     "sources": [
+      [
+       "Essex County Parks: Eagle Rock Reservation, historic profile",
+       "https://essexcountyparks.org/parks/eagle-rock-reservation/about"
+      ],
+      [
+       "The Highlawn: Our History",
+       "https://www.thehighlawn.com/about"
+      ],
+      [
+       "New Jersey State Library: The Highlawn Pavilion on the Eagle Rock Reservation (photo record)",
+       "https://dspace.njstatelib.org/items/1f4a1336-f7da-44c4-9cd0-5953b5c960ec"
+      ]
+     ],
+     "flag": "Take whisper-verified clean end to end; 'Watchung'/'aid submarines'/'its upper' are transcript spellings only. Two-source claims: casino etymology (county+venue+state library), 1911 open-air construction (county+venue), WWI Edison secret work (state library+venue). Venue-only items (sonar/gunpowder details, 1950s abandonment, sealed stairway, demolition-cost reversal, Knowles family, half-inch water line, 1985 Milan trip) fold under one in-voice attribution to the venue's own history page (ARC1 single-phrase). WO4 owns the mountain/park story; this is the building's arc. Pin: Highlawn Pavilion, 1 Crest Dr.",
+     "music": [
+      "Deliberate Thought by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.8043344,
+      -74.2374251
+     ]
+    },
+    {
      "id": "WO16",
      "title": "When Superman Came to West Orange",
      "theme": "Famous People and Places",
