@@ -64135,6 +64135,35 @@
    "r": 3000,
    "stories": [
     {
+     "id": "MVL2",
+     "title": "The Town That Built Two of the Same Schoolhouse",
+     "theme": "School History",
+     "blurb": "Montvale once settled a school fight by building two of everything. A Pascack Valley history column tells the tale. When the borough was young, the east side was growing around the new railroad depot, while Upper Montvale stayed farm country, and each side wanted the new schoolhouse. The fight dragged on for three years. The compromise? Voters approved three thousand dollars for two identical one-room schoolhouses, less than two miles apart, and both opened in September of eighteen ninety-nine. One teacher each, every grade through eighth. Nine years later, the railroad side had outgrown its little school, so the building was auctioned off. The winning bidder, at five hundred dollars, was Montvale's own mayor, who had it moved across the street and attached to his carriage salesroom. The bigger brick school that replaced it still stands on East Grand Avenue. It later became the town library. School Number One served Upper Montvale until nineteen thirty-one, then ended its days as a practice fire for the fire department.",
+     "sources": [
+      [
+       "Montvale's tale of two schoolhouses (Pascack Press/Northern Valley Press)",
+       "https://thepressgroup.net/montvales-tale-of-two-schoolhouses/"
+      ],
+      [
+       "History of the Montvale Free Public Library (library's own site)",
+       "https://www.montvalelibrarynj.org/historyoflibrary"
+      ],
+      [
+       "Montvale 1899 and 1900 (borough historian's centennial page)",
+       "https://homepages.rootsweb.com/~reetrees/mon.htm"
+      ]
+     ],
+     "flag": "Core tale (three-year fight, $3,000, two identical one-room schoolhouses, both opened September 1899, mayor's $500 auction buy and carriage-salesroom move, School No. 1's 1931 close and practice-fire end) is the Pascack Valley history column's account, attributed in voice. The brick replacement becoming the town library is corroborated by the library's own history page (doors unlocked October 20, 1975) and the borough historian's centennial page, which also independently records the School #2 site coming from John Male's farm and east-side classes over Ackerman's grocery 1895-1899. Conflicting years across sources (brick school 1908 vs 1909; library 1975-2003 vs 2004) deliberately omitted. Pin: 11 E Grand Ave, the surviving brick school.",
+     "music": [
+      "School Days by Gus Edwards and Will D. Cobb (1907), sung by Albert Campbell (1908), public domain",
+      "https://commons.wikimedia.org/wiki/File:School_days_(1908_sound_recording).mp3"
+     ],
+     "ll": [
+      41.0408664,
+      -74.0268808
+     ]
+    },
+    {
      "id": "MVL1",
      "title": "Montvale: From Strawberries to Corporate Campuses",
      "theme": "Local History",
