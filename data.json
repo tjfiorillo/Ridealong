@@ -63018,6 +63018,47 @@
    "r": 3000,
    "stories": [
     {
+     "id": "RDG5",
+     "title": "The Six Foot Eight Kid From Ridgewood",
+     "theme": "Sports",
+     "blurb": "The Six Foot Eight Kid From Ridgewood. In the late nineteen seventies, the most wanted basketball player in America was a girl from Ridgewood. New Jersey's Hall of Fame says more than two hundred fifty schools offered Anne Donovan a scholarship. She stood six foot eight, and when she picked Old Dominion, she did not disappoint. As a freshman, she led the Lady Monarchs to a thirty-seven-and-one record and the nineteen eighty A I A W national championship, and she left college holding the record for blocked shots. In nineteen eighty, Donovan made the United States Olympic team, and never got to play. That was the year America boycotted the Moscow Games. So she waited. In nineteen eighty-four and nineteen eighty-eight, she came home with two gold medals. Then she did it all again as a coach. In two thousand four, Donovan guided the Seattle Storm to the W N B A championship, becoming the first woman ever to coach a team to that title. And in two thousand eight, in Beijing, she was the head coach of the Olympic team, and won gold again. Think about that arc. A kid from Ridgewood becomes an Olympic champion as a player, then the first woman to coach a champion in the pros, then an Olympic champion as a coach. The Naismith Memorial Basketball Hall of Fame called in nineteen ninety-five, and in nineteen ninety-nine she was in the inaugural class of the Women's Basketball Hall of Fame. Later she came home to Jersey and coached Seton Hall. So when N J dot com picked every North Jersey town's sports claim to fame, Ridgewood's was never in doubt. It is the six foot eight kid who waited out a boycott, and came back for everything.",
+     "sources": [
+      [
+       "Naismith Basketball Hall of Fame, Anne Donovan profile",
+       "https://www.hoophall.com/hall-of-famers/anne-donovan"
+      ],
+      [
+       "New Jersey Hall of Fame, Anne Donovan (Class of 2018)",
+       "https://njhalloffame.org/hall-of-famers/2018-inductees/anne-donovan/"
+      ],
+      [
+       "ESPN, Anne Donovan obituary and career retrospective",
+       "https://www.espn.com/wnba/story/_/id/23785373"
+      ],
+      [
+       "USA Today, Anne Donovan career retrospective",
+       "https://www.usatoday.com/story/sports/ncaaw/2018/06/13/anne-donovan-dies-olympics-odu-wnba/700395002/"
+      ],
+      [
+       "Women's Basketball Hall of Fame, Anne Donovan (Class of 1999)",
+       "https://www.wbhof.com/member/anne-donovan"
+      ],
+      [
+       "NJ Advance Media, nj.com, Every North Jersey town's sports claim to fame (Oct 2025)",
+       "https://www.nj.com/sports/2025/10/every-single-north-jersey-towns-sports-claim-to-fame-part-1.html"
+      ]
+     ],
+     "music": [
+      "Inspired by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.9793,
+      -74.1165
+     ],
+     "flag": "250+ scholarship offers is single-source (NJ Hall of Fame), attributed on air. hoophall labels the AIAW title 1979; ESPN, USA Today, NJ HoF and the Women's HoF all say 1980, so the voice says nineteen eighty. Donovan's 2018 death is kept out of the voice. She is voiced as Ridgewood-born (every source states it); her high school was Paramus Catholic, not voiced."
+    },
+    {
      "id": "RDG3",
      "title": "The Last Picture Show at the Warner",
      "theme": "Landmarks and Bygone Places",
