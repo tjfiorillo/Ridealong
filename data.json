@@ -49662,6 +49662,51 @@
    "r": 5000,
    "stories": [
     {
+     "id": "PW6",
+     "title": "The Town That Quibbled",
+     "theme": "Name Origin",
+     "blurb": "The Town That Quibbled. Drive through the New Market section of Piscataway today and it looks like any other stretch of central New Jersey. But for more than a century, this little village on the Bound Brook answered to one of the strangest names in American history: Quibbletown. And the name is exactly what it sounds like. A quibble. An argument. According to Middlesex County's own records, Baptist neighbors here argued over a serious question: which day is the true Sabbath, Saturday or Sunday? The denomination's own history tells the story behind it. Around seventeen oh two, a deacon of the local Baptist church named Edmund Dunham scolded a neighbor for working on Sunday. The neighbor pushed back: prove that working on Sunday is actually a sin. So Dunham studied the question, and came out the other side convinced that the real Sabbath was Saturday. The debate spread through the whole community, and feelings ran so hot that the only way to keep the peace was to split the church. In seventeen oh five, Dunham and sixteen others formed the First Seventh Day Baptist Church of Piscataway, and Dunham traveled to Rhode Island to be ordained as its pastor. The village itself kept a grist mill, a tavern, an inn, and a stage depot on the old road between New York and Philadelphia, and the local library's history says the whole settlement was maybe a dozen homes. Some maps hedged their bets and called it Squabbletown, which tells you the same thing. As the fire company's history tells it, by eighteen oh four the village had settled on a calmer name: New Market. But the old quarrel never fully disappeared. The library still lists a Seventh Day Baptist cemetery on Stelton Road, and Piscataway's own middle school carries the name the argument left behind: Quibbletown.",
+     "sources": [
+      [
+       "New Market Fire Company, \"History\"",
+       "https://newmarketfd.com/history"
+      ],
+      [
+       "Piscataway Public Library, \"Piscataway Local History\"",
+       "https://main.piscatawaylibrary.org/localhistory/local-history/"
+      ],
+      [
+       "Middlesex County, \"What's in a Name\" (archived)",
+       "https://web.archive.org/web/20131203011052/http:/co.middlesex.nj.us/name.asp"
+      ],
+      [
+       "\"Seventh Day Baptists in America\" (Seventh Day Baptist history)",
+       "https://www.friendsofsabbath.org/G&S/www.giveshare.org/churchhistory/sdb/sdbhist5.html"
+      ],
+      [
+       "Dunham-Singletary Family Connections, \"Edmund Dunham\"",
+       "http://dunham-singletary.org/mw/index.php/DJD-52-Edmund-3"
+      ],
+      [
+       "New Jersey Archive, \"New Market\" place record",
+       "https://www.njarchive.org/places/gnis%3A878746"
+      ],
+      [
+       "Quibbletown Middle School",
+       "https://quibbletown.piscatawayschools.org/"
+      ]
+     ],
+     "music": [
+      "Americana by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.57427,
+      -74.45237
+     ],
+     "flag": "Take whisper-verified end to end (full pass + beam-5 window passes + LPC formant and envelope checks). Adjudications resolved for the take: 'Stelton Road' (ASR wrote 'Stilton Roll'; prompted decode recovered scripted words, vowel F1 matches same-speaker 'cemetery' epsilon, stop-burst tail for Road) and 'hedged their bets' (ASR wrote 'hatched/hashed their bits'; prompted decode recovered scripted idiom exactly). 'its pastor' confirmed voiceless /ts/ tail, no /h/. Pin is the New Market village center (GNIS 40.57427,-74.45237)."
+    },
+    {
      "id": "PW1",
      "title": "Rebirth at the Birthplace",
      "theme": "Sports",
