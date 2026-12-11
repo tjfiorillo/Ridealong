@@ -14808,6 +14808,47 @@
    "r": 3500,
    "stories": [
     {
+     "id": "LN5",
+     "title": "The Secret Weapon in Linden",
+     "theme": "Inventions and Firsts",
+     "blurb": "The Secret Weapon in Linden. The biggest thing in Linden is a city of steel: the Bayway Refinery, spread along the harbor. Standard Oil, John D. Rockefeller's company, built it in nineteen oh nine, and it has been running ever since. But Bayway's biggest moment came during World War Two. When Time magazine came to Linden for the dedication, in January of nineteen forty-three, it called what it saw a new and partly secret weapon of war: a catalytic cracking plant twenty stories tall, a skyscraper without walls. Bayway's cat cracker was one of the first three in the world, built to run without ever pausing. Its job was cracking crude oil into the makings of one-hundred-octane aviation gasoline, the fuel that kept Allied fighters and bombers in the air, along with ingredients for T N T and synthetic rubber. According to the Oil and Gas Journal's history of the cat cracker, those first three units, Baton Rouge, Baytown, and little old Bayway in Linden, ran on aviation gasoline duty for the entire war. That chemistry changed refining forever. And the refinery outlived the war, outlived Standard Oil, and outlived nearly every other refinery in the state. A twenty twenty-five industry report puts Bayway at about a quarter of a million barrels of crude oil a day, more than sixty percent of all the refining capacity left in New Jersey. So the next time you drive through Linden and the skyline turns to steel towers and tanks, that is no ordinary factory. That is the secret weapon, still on duty.",
+     "sources": [
+      [
+       "Phillips 66, Bayway Refinery official page",
+       "https://www.phillips66.com/refining/bayway-refinery/"
+      ],
+      [
+       "Raechel Lutz, Crude Conservation: Nature, Pollution, and Technology at Standard Oil's New Jersey Refineries (Rutgers dissertation)",
+       "https://rucore.libraries.rutgers.edu/rutgers-lib/57652/PDF/1/play/"
+      ],
+      [
+       "Time magazine, Axis Cracker (Feb 1, 1943)",
+       "https://content.time.com/time/subscriber/article/0,33009,790763-1,00.html"
+      ],
+      [
+       "Oil & Gas Journal, Fluid catalytic cracking hits 50-year mark (May 18, 1992)",
+       "https://www.ogj.com/home/article/17219161/fluid-catalytic-cracking-hits-50-year-mark-on-the-run"
+      ],
+      [
+       "NJBIA, Economic Impact Analysis Report for Bayway Industrial Complex (2025)",
+       "https://njbia.org/wp-content/uploads/2025/11/2025-Bayway-Project-FINAL.pdf"
+      ],
+      [
+       "Historical Society of Elizabeth, Bayway: The Classic Industrial Neighborhood (Forum 2010)",
+       "https://visithistoricalelizabethnj.org/forum/forum2010/"
+      ]
+     ],
+     "music": [
+      "Americana by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.6372,
+      -74.2144
+     ],
+     "flag": "Baton Rouge was the world's first commercial cat cracker; the script voices Bayway as one of the first three (OGJ is explicit). Jan 1943 dedication and the 20-story/secret-weapon wording are Time's, attributed on air; the three-units-on-avgas-all-war line is OGJ's, attributed. njbia's 258k bpd and Phillips' 275 MBD are consistent with 'about a quarter of a million barrels a day'; the 62.5% share is njbia's, attributed. No explosions or casualties voiced."
+    },
+    {
      "id": "LN1",
      "title": "The Car Plant That Built Fighter Planes",
      "theme": "Famous Places",
