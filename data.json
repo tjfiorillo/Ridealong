@@ -60642,6 +60642,39 @@
    "r": 15000,
    "stories": [
     {
+     "id": "CRB4",
+     "title": "The Clock Cranbury Winds by Hand",
+     "theme": "Local Quirks",
+     "blurb": "The Clock Cranbury Winds by Hand. In Cranbury, there is a town committee whose job is to wind a clock by hand. The clock sits above Cranbury's Town Hall, which used to be a school. In nineteen oh six, Cranbury's high school alumni bought an E Howard tower clock with money raised around town. It wasn't just for the students. If you wanted to know the time on Main Street, you could look up. When the new school opened in the nineteen sixties, the old building was in danger of being torn down. Residents organized to save it. The building eventually became Town Hall, and when it reopened in two thousand one, the clock and bell had been restored. But fixing an old clock is one thing. Finding somebody to keep it running is another. Cranbury's answer was to appoint twelve people. When Town Topics visited in twenty twenty-six, it found a waiting list to join. The job? Every three days, a team goes up two flights of stairs and a twelve-step ladder to wind the clock. When storms have stopped it, volunteers have walked over to start it again. From Main Street, all you see are the hands moving. But if that clock tells you it's time to get home, it's because somebody in Cranbury remembered it was their turn to climb a ladder.",
+     "sources": [
+      [
+       "Cranbury Township, History of Town Hall",
+       "https://www.cranburytownship.org/1195/History-of-Town-Hall"
+      ],
+      [
+       "Cranbury Township, Clock Winding Committee",
+       "https://www.cranburytownship.org/1218/Clock-Winding-Committee"
+      ],
+      [
+       "Town Topics, Historic Cranbury Clock Takes Dedication (March 2026)",
+       "https://www.towntopics.com/2026/03/18/historic-cranbury-clock-takes-dedication-yet-it-is-still-ticking/"
+      ],
+      [
+       "Cranbury Press reporting on the 2001 restoration, via Paul Mullen",
+       "https://mullenpj.wixsite.com/clockwinding/history-the-2001-restoration"
+      ]
+     ],
+     "music": [
+      "Maple Leaf Rag by Scott Joplin (1899), performed by the United States Marine Band (1906), public domain",
+      "https://commons.wikimedia.org/wiki/File:1906_-_Scott_Joplin%27s_Maple_Leaf_Rag_(1899)_played_by_the_United_States_Marine_Band.ogg"
+     ],
+     "ll": [
+      40.31167,
+      -74.51722
+     ],
+     "flag": "Waiting-list and winding routine details attributed to Town Topics, March 2026."
+    },
+    {
      "id": "CRB1",
      "title": "The Orders Written in Cranbury",
      "theme": "Battles and History",
