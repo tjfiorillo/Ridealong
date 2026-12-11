@@ -26216,6 +26216,43 @@
    "r": 4000,
    "stories": [
     {
+     "id": "MB6",
+     "title": "The Brook Full of Shark Teeth",
+     "theme": "Local Quirks",
+     "blurb": "The Brook Full of Shark Teeth. Seventy million years ago, the spot that is now Marlboro sat at the bottom of a shallow sea, and sharks patrolled it. They are gone. Their teeth are not. They are lying in the gravel of a little stream called Big Brook, and anyone with a sifter and a pair of sneakers can find one. Big Brook cuts down through layers of Cretaceous sediment on the line between Marlboro and Colts Neck, and as the water wears the banks away, it concentrates what the banks were hiding: teeth from extinct sharks, belemnites, ammonites, pieces of sawfish and ray, even the occasional scrap of dinosaur that washed out to sea. The Star-Ledger called Big Brook one of the most prolific fossil-hunting sites in the mid-Atlantic, and the Monmouth County Park System officially welcomes hunters. There is no permit and no fee; the county just asks that you keep your tools small. The stream even has a branch named for its biggest fan. The Star-Ledger tells the story of Paul Kovalski, a Marlboro man everybody calls Doctor Dinosaur, who spent years marching kids down to the brook on Dinosaur Day, telling them there were treasures lying right there in the stream bed, waiting to be found. In two thousand ten, the township named a stretch of the stream the Doctor Paul Kovalski Tributary. So the sea left Marlboro seventy million years ago, and it never took its teeth. They are still down there in the gravel, one sifter-full at a time.",
+     "sources": [
+      [
+       "Star-Ledger, nj.com, Marlboro native's passion for fossils (Jul 2011)",
+       "https://www.nj.com/entertainment/arts/2011/07/marlboro_natives_passion_for_f.html"
+      ],
+      [
+       "Monmouth County Park System, Big Brook Park",
+       "https://www.monmouthcountyparks.com/page.aspx?ID=2549"
+      ],
+      [
+       "Monmouth County, Supplemental Rules for Fossiling at Big Brook Park",
+       "https://www.co.monmouth.nj.us/documents/132/Supplemental_Rules_Fossils_at_Big_Brook.pdf"
+      ],
+      [
+       "FossilGuy.com, Big Brook Fossil Hunting Guide",
+       "https://www.fossilguy.com/sites/bbrook/"
+      ],
+      [
+       "News 12 New Jersey, Big Brook Park shark teeth (Aug 2023)",
+       "https://newjersey.news12.com/2023/08/03/looking-for-a-road-trip-head-to-big-brook-park-to-look-for-shark-teeth/6nEee84YO4fkxkuN0DwPno"
+      ]
+     ],
+     "music": [
+      "Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "ll": [
+      40.3292,
+      -74.2704
+     ],
+     "flag": "Kovalski/Dr. Dinosaur/2010 tributary naming ride the in-voice Star-Ledger attribution. Mosasaur was dropped from the voice (fossilguy only); dinosaurs are voiced, double-sourced. The close avoids the 'place you can still go' pattern. ll is the Big Brook Park main entrance geocode."
+    },
+    {
      "id": "MK1",
      "title": "The Hospital on the Hill",
      "theme": "Local Quirks",
