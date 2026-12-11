@@ -11235,6 +11235,47 @@
    "r": 3000,
    "stories": [
     {
+     "id": "WO21",
+     "title": "The Devils' Other Home Ice",
+     "theme": "Famous Places",
+     "blurb": "The Devils' Other Home Ice. For twenty-one years, the New Jersey Devils played their games at the Meadowlands, but they laced up their skates in West Orange. South Mountain Arena opened in nineteen fifty-eight as Essex County's public rink, with about twenty-five hundred seats, and a second rink followed in nineteen eighty-three. Then in nineteen eighty-six the Devils made it their official practice and training facility. The New York Times reported that the team signed a twenty-six-year lease with the county, left its old practice rink in Totowa, and spent six hundred thousand dollars expanding the place. In the two decades that followed, the Devils won the Stanley Cup in nineteen ninety-five, two thousand, and two thousand three, and every one of those championship teams practiced on this ice. When the Devils finally left for Newark and the Prudential Center in November of two thousand seven, the New York Post's account of the farewell says the last practice never happened: a transformer blew outside the arena, the power went out, and a small fire started in the parking lot. The county's own history carries the rest. After renovations in two thousand four and two thousand five, the rink was renamed Codey Arena, for former governor Richard Codey. The Jersey Rockhoppers made it home in two thousand eight. The New Jersey Daredevils, a special-needs hockey team, have played here since two thousand two, and every October since two thousand nine they have hosted a Halloween tournament called Frankenfest. Today's tenants run from Seton Hall's club hockey team to the New York Sirens of the Professional Women's Hockey League. The banners went to Newark. But the ice that made them never emptied. It just went back to belonging to everybody.",
+     "ll": [
+      40.7694123,
+      -74.2819612
+     ],
+     "sources": [
+      [
+       "West Orange Township: Codey Arena at South Mountain (facilities page)",
+       "https://westorange.org/Facilities/Facility/Details/Codey-Arena-at-South-Mountain-6"
+      ],
+      [
+       "Essex County Parks: Essex County Codey Arena, Historic Profile",
+       "https://essexcountyparks.org/south-mountain/codey-arena/about"
+      ],
+      [
+       "The New York Times: Devil Shifts Include New Practice Site (Sept. 17, 1986)",
+       "https://www.nytimes.com/1986/09/17/sports/devil-shifts-include-new-practice-site.html"
+      ],
+      [
+       "New York Post: Devils Leave S. Mountain With a Bang (Nov. 16, 2007)",
+       "https://nypost.com/2007/11/16/devils-leave-s-mountain-with-a-bang/"
+      ],
+      [
+       "NHL Records: New Jersey Devils Team Awards",
+       "https://records.nhl.com/njd/awards/team"
+      ],
+      [
+       "Encyclopaedia Britannica: New Jersey Devils",
+       "https://kids.britannica.com/students/article/New-Jersey-Devils/574175"
+      ]
+     ],
+     "music": [
+      "Prelude and Action by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "flag": "Take whisper-verified end to end (full pass + language-forced beam-5 pass both complete, no skipped chunks). Flags adjudicated acoustically: 'rank' ruled out for 'rink' (vowel F1 peak 500-620Hz, /ae/ band 620-800 nearly empty = RINK); 'Devils, a special needs' = DAREDEVILS (three voiced nuclei 75.71/75.94/76.09 vs two for Devils); metallands/Totoa/Cody/Seaton/Rock Hoppers are spelling class. Two-source claims: 1958 opening + ~2,500 seats + county public rink, second rink 1983 (township facilities page + Essex County Parks); 1986 Devils official practice facility (township + county + NYT); Cups 1995/2000/2003 all within 1986-2007 practice tenure (NHL records + Britannica); Nov 2007 move to Newark/Prudential Center (NY Post + county). Single-source folds (ARC1): 26-year lease, Ice World Totowa, $600k expansion under 'The New York Times reported'; transformer/blackout/parking-lot fire farewell under 'the New York Post's account of the farewell'; Codey rename, Rockhoppers 2008, Daredevils 2002, Frankenfest 2009, Seton Hall club + NY Sirens tenants under 'The county's own history carries the rest'. getoutsidenj.com is derivative of the county page, not counted. Pin: Codey Arena, 560 Northfield Ave."
+    },
+    {
      "id": "WO20",
      "title": "The Twin Astronauts of West Orange",
      "theme": "Famous People",
