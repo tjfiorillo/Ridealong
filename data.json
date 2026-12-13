@@ -7377,7 +7377,9 @@
      "id": "TOM1",
      "title": "Tommy's Italian Hot Dogs in Elizabeth",
      "theme": "Famous Places",
-     "blurb": "Tommy's Italian Hot Dogs in Elizabeth. Elizabeth is known for Tommy's Italian Sausage and Hot Dogs, a takeout stand at 900 Second Avenue in the Peterstown section. Tommy Peronello opened it on July 5th, 1969, first selling only sausage. The Italian hot dog comes in a wedge of pizza bread with an all-beef hot dog, peppers, onions, and thin-sliced potatoes that are cooked in a deep fryer. In 2018, nj.com named Tommy's the best hot dog joint in New Jersey, ahead of nine other finalists.",
+     "blurb": "Elizabeth is known for Tommy's Italian Sausage and Hot Dogs, the orange-and-white takeout stand at 900 Second Avenue in the Peterstown section. The first Tommy Parrinello opened it on July fifth, nineteen sixty-nine, selling only sausage, until Jerry's Famous Frankfurters, steps away, started selling sausage too, and Tommy's answered by adding hot dogs. His son Tommy grew up in the stand, cleaning sausage casings from the age of ten, and followed the Grateful Dead through a hundred shows before coming home to run it. The Italian hot dog comes in a wedge of pizza bread with an all-beef hot dog, peppers, onions, and thin-sliced potatoes, finished in the deep fryer, and the potatoes are so loved they are sold by the cup. In twenty eighteen, NJ.com named Tommy's the best hot dog joint in New Jersey, ahead of nine other finalists. The stand's own story got harder. In March of twenty twenty-four, Parrinello told NJ.com that rising costs had forced price hike after price hike, fifty cents at a time, and that he had come close to closing the stand. But asked if Tommy's would be open that summer, he was defiant: \"Yes, absolutely, we'll be here.\" And it was. In July of twenty twenty-six, NJ.com's statewide ranking put Tommy's at number three in New Jersey and called its potatoes the most perfect in the state. Two months later, the stand went dark. NJ.com reported in September of twenty twenty-six that the state Division of Taxation had seized the property over unpaid taxes, ending, at least for then, a run that began in nineteen sixty-nine. The family said the closure was temporary and that they planned to reopen; we could not verify that a reopening has happened.",
+     "flag": "",
+     "sensitive": "",
      "sources": [
       [
        "NJ.com, Neighborhood legend wins N.J.'s best hot dog joint showdown, Aug. 7, 2018",
@@ -7392,14 +7394,17 @@
        "https://www.nj.com/entertainment/2024/03/iconic-nj-hot-dog-stand-is-on-brink-of-closure-as-profits-plummet.html"
       ],
       [
-       "Elizabeth Avenue Partnership listing, Tommy's Italian Sausage and Hot Dogs",
-       "https://www.elizabethavenue.org/pub/listing/profile/107/market_flavors/Tommy+s+Italian+Sausage+++Hot+Dogs"
+       "hoodline.com",
+       "https://hoodline.com/2026/09/elizabeth-s-tommy-s-italian-hot-dogs-seized-by-state-after-57-years/"
+      ],
+      [
+       "nj.com",
+       "https://www.nj.com/food/2026/07/new-jerseys-59-best-hot-dog-joints-ranked-2026-update.html"
       ]
      ],
-     "flag": "The clip says Peronello; the sourced spelling is Parrinello. Current operating status is unconfirmed: a March 2024 article said the stand was struggling.",
      "music": [
-      "Our Story Begins by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "https://creativecommons.org/licenses/by/4.0/"
+      "The Minnesota March, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://commons.wikimedia.org/wiki/File:The_Minnesota_March_by_John_Philip_Sousa_(1927)_performed_by_the_U.S._Marine_Band.ogg"
      ]
     },
     {
@@ -22489,6 +22494,32 @@
    "r": 4500,
    "stories": [
     {
+     "id": "LH6",
+     "title": "The Owl in the Bathroom",
+     "theme": "Local History",
+     "blurb": "In the late nineteen sixties, the Daily Record tells it, Len and Diane Soucy found a red-tailed hawk with a broken wing near their home in Denville. No veterinarian would take a raptor, so they tried to save it themselves. The hawk died, but people kept bringing them birds. In 1968 the Soucys bought fourteen acres in Millington, on the edge of the Great Swamp, and the backyard slowly became a bird hospital. The timing mattered. The Raptor Trust's own history says New Jersey then paid bounties on some birds of prey, and raptors were treated as vermin until the Migratory Bird Treaty Act protected them in 1972. The Soucys learned by trial and error. After a barn owl spent a year living in their upstairs bathroom, Diane declared enough, and the aviaries moved outside. Len got a federal banding license and ran a raptor-banding station on the Kittatinny ridge, all while working days as an engraver. For over a decade the couple financed everything themselves, until the operation outgrew their wallets: in 1982 it was named The Raptor Trust and incorporated as a nonprofit, winning tax-exempt status the following year. The Record says that by 2014 the Trust had treated some ninety thousand wild birds, and that in 2013 it handled nearly half of all the birds brought for rehabilitation anywhere in New Jersey. And the Trust's own site says it still cares for injured and orphaned wild birds on those same Millington acres.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "dailyrecord.com",
+       "https://www.dailyrecord.com/story/news/local/grassroots/2014/06/26/remembering-len-soucy-founder-raptor-trust/11391903/"
+      ],
+      [
+       "njmonthly.com",
+       "https://njmonthly.com/articles/news/raptor-trust-millington/"
+      ],
+      [
+       "theraptortrust.org",
+       "https://www.theraptortrust.org/about"
+      ]
+     ],
+     "music": [
+      "Sesquicentennial Exposition March, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.106"
+     ]
+    },
+    {
      "id": "LH1",
      "title": "Passaic Township Becomes Long Hill",
      "theme": "Local Quirks",
@@ -30817,6 +30848,24 @@
    "r": 1500,
    "stories": [
     {
+     "id": "BRB6",
+     "title": "The Little Daisy Loom",
+     "theme": "Local History",
+     "blurb": "The New Jersey Herald told his story through his grandson, Branchville's historian: Bill Bathgate Senior spent eight years as a loom fixer in the Valentine and Bentley silk mills in Newton, learning everything about weaving. When the Depression came, he put it to use. He built a small shop in Branchville, bought a rug loom from the Newcomb Loom Company of Davenport, Iowa - a model with a little badge that called it the Little Daisy - and went into business weaving carpets out of rags. There was no shortage of raw material. For most of the eighteen hundreds, the account explains, the rag carpet was the floor covering of farm and town homes: cheaper than parlor carpet and nearly indestructible. Many households kept a bag of rags, and after canning season, the cutting began. The trick was to cut each piece into inch-wide strips without cutting all the way across, then turn the cloth and cut back, so one piece became one long ribbon, wound into a ball for the weaver. And it wasn't all drudgery. Farm wives turned the cutting into carpet rag parties, meeting at one another's homes several times a month to cut and sew together. Bathgate's grandson could still picture the shop decades later: the pot-bellied stove, his father's carpenter tool chest against the wall, and a little white-haired man behind the Little Daisy, just slamming that power bar.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "njherald.com",
+       "https://www.njherald.com/story/lifestyle/around-town/2018/12/30/bill-bathgate-sr-wove-rags/2812922007/"
+      ]
+     ],
+     "music": [
+      "“The Occidental” (1887), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.30"
+     ]
+    },
+    {
      "id": "BRB1",
      "title": "The Turntable at the End of the Line",
      "theme": "Famous Places",
@@ -32190,6 +32239,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "HWK6",
+     "title": "The Pond a Supreme Court Justice Hiked to Save",
+     "theme": "Local History",
+     "blurb": "Sunfish Pond sits at 1,379 feet on the Kittatinny Ridge, a forty-four-acre glacial lake with the Appalachian Trail along its shore, in what was then Pahaquarry Township, now part of Hardwick. The land once belonged to Charles C. Worthington, who kept the forest as a deer-hunting preserve. Then, in the early nineteen sixties, New Jersey sold the pond to power companies, which planned to use it as the upper reservoir of a pumped-storage hydroelectric system. The fight to save it made local organizers famous. The Express-Times recounts that Casey Kays of Hackettstown, a co-founder of the Lenni Lenape League, drove the campaign with thousands of letters to the press and to state and national leaders. And in 1967, the National Park Service records, Supreme Court Justice William O. Douglas, the Court's great conservationist, hiked to Sunfish Pond with more than a thousand people to protest expanding the pond for water storage. The pond won. The Park Service says the utilities sold it back to New Jersey in 1969, and the federal government designated it a National Natural Landmark on January 22, 1970. The trail up from Old Mine Road now carries the justice's name: the Douglas Trail. And in 1972, Douglas mentioned Sunfish Pond in his famous dissent in Sierra Club v. Morton, arguing that the people who hike into such places should have standing to defend them in court.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "takethelongwalk.com",
+       "https://takethelongwalk.com/field-guide/kittatinny-ridge-delaware-water-gap-to-vernon/the-hike-that-helped-save-sunfish-pond/"
+      ],
+      [
+       "nps.gov",
+       "https://www.nps.gov/people/justice-william-o-douglas.htm"
+      ]
+     ],
+     "music": [
+      "The Lambs March (1914), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.71"
+     ]
+    },
+    {
      "id": "MLB1",
      "title": "The Mill Town That Was Moved Back Together",
      "theme": "Famous Places",
@@ -32866,6 +32937,28 @@
    "lon": -74.8,
    "r": 4000,
    "stories": [
+    {
+     "id": "SND5",
+     "title": "The House With the Artichoke Door",
+     "theme": "Local History",
+     "blurb": "In the woods of Sandyston, New Jersey Monthly reports, artist Ricky Boscarino has spent decades turning his home into a life-size cabinet of curiosities he calls Luna Parc, after an amusement park outside Rome. The fence is made entirely of crutches. The entrance resembles an artichoke. The walls outside carry bright mosaics and carved wooden gingerbread. Boscarino trained at the Rhode Island School of Design, and the magazine says his inspiration runs to Gaudi's Park Guell and Vienna's Hundertwasser House. Inside, it reports, there is a Nature Lab with a two-hundred-year-old human skeleton, a Hall of Hats full of mannequins, a single spectacular bathroom covered in mosaics and old hospital bedpans, and a crypt where he plans to have his ashes interred. Weird NJ's co-creator says that of all the places they've seen, Luna Parc might be the strangest. He works constantly, the magazine says: jewelry shaped like insects, ceramic face pots, big wind sculptures for lawns. And he has thought about what comes after him. He has created a foundation to inherit Luna Parc, and he told the magazine his ambition is for it to stand one day among the great homes of America, like Monticello, which happens to be his favorite American house.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "njmonthly.com",
+       "https://njmonthly.com/articles/arts-entertainment/welcome-to-the-quirkiest-home-in-new-jersey/"
+      ],
+      [
+       "nj.com",
+       "https://www.nj.com/entertainment/2015/09/njs_wildest_houses_a_madcap_castle_in_sussex_count.html"
+      ]
+     ],
+     "music": [
+      "“The Gridiron Club” (1926), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.103"
+     ]
+    },
     {
      "id": "SND1",
      "title": "The Craft Village in the Water Gap",
@@ -33776,6 +33869,28 @@
    "lon": -74.74,
    "r": 5000,
    "stories": [
+    {
+     "id": "FRK5",
+     "title": "The Electrician Who Brought Louisiana North",
+     "theme": "Local History",
+     "blurb": "Michael Arnone was a long way from Baton Rouge. In nineteen eighty-five, he came to New Jersey to work as an electrician, and what he missed most was the food and the music of Louisiana. So in nineteen eighty-nine, instead of going home for it, he brought it north. He rented a little pavilion at Suntan Lake in Riverdale and threw a crawfish boil for about seventy homesick people. Everybody had a great time, so he did it again. Arnone remembers that it doubled every year after that, until it outgrew the pavilion and landed at the Sussex County Fairgrounds in Augusta, where it became Michael Arnone's Crawfish Fest. By its thirtieth year, Arnone told NorthJersey.com, he was boiling ten thousand pounds of live crawfish, plus three hundred pounds of Louisiana tails, for fifteen to twenty thousand people over three days. The music comes north too: Cajun and zydeco bands, New Orleans R&B, Delta blues, gospel, and brass bands, with a wooden dance floor at the pavilion. And the jambalaya is the family recipe, made for years in forty-five-gallon cast-iron pots, first by Arnone's father, Vince, and later by his nephew Justin. Three decades on, the pots still come out in the Sussex hills every summer.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "northjersey.com",
+       "https://www.northjersey.com/story/entertainment/2019/05/23/mike-arnones-crawfish-fest-returns-sussex-county-may-31-june-2/3744648002/"
+      ],
+      [
+       "njherald.com",
+       "https://www.njherald.com/story/entertainment/events/2018/06/03/crawfish-fest-crowd-braves-rain/4144704007/"
+      ]
+     ],
+     "music": [
+      "“The Directorate” (1894), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.50"
+     ]
+    },
     {
      "id": "FRK1",
      "title": "The Lake That Used to Be Round Pond",
@@ -37611,6 +37726,28 @@
    "lon": -74.733,
    "r": 4500,
    "stories": [
+    {
+     "id": "MNB5",
+     "title": "The Market That Rebuilt After Three Fires",
+     "theme": "Local History",
+     "blurb": "In nineteen nineteen, farmers drove cattle and horses into the center of Columbus, in Burlington County, for auction. Ten years later the market moved out to thirty acres on Route 206, run by three brothers named Tallman and a partner, and the auctioneer's chant sold chicks and ducks, calves and hogs, machinery and fresh eggs. The market's own history remembers what the place became: a little town with a diner, a bank, even a carnival with a ferris wheel, a merry-go-round and a train. And it remembers the fires. In nineteen sixty-eight, a serious fire devastated several buildings. In nineteen seventy-two, it happened again. The Tallmans rebuilt, kept adding tables and stalls, and by the time the family sold in nineteen eighty-eight, the livestock auction had become one of the biggest flea markets in the region. The third fire made the news. In November of twenty fourteen, a four-alarm blaze fanned by the wind gutted a retail barn and destroyed ten stores, according to NBC's reporting. Nobody was hurt, and two days later, on the Thursday, the outdoor flea market was back open, with NJ.com reporting thousands of shoppers while crews cleaned up the indoor sections. The auction barns are long gone. But the market's history says the business that started with cattle in nineteen nineteen now covers two hundred acres, rebuilt piece by piece after every fire.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "columbusfarmersmarket.com",
+       "https://www.columbusfarmersmarket.com/history"
+      ],
+      [
+       "inquirer.com",
+       "https://www.inquirer.com/philly/news/local/20141120_Columbus_Farmers_Market__damaged_by_fire__to_open_as_scheduled.html"
+      ]
+     ],
+     "music": [
+      "“Sound Off” (1885), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.26"
+     ]
+    },
     {
      "id": "MNB1",
      "title": "The First Quaker Meeting in the County",
@@ -52733,6 +52870,28 @@
    "r": 4000,
    "stories": [
     {
+     "id": "MLV7",
+     "title": "The Fair the Law Shut Down",
+     "theme": "Local History",
+     "blurb": "The Cumberland County Fair's own history says it began around 1695, when the county's agricultural society held its first fair in the village of Greenwich: farmers, craftsmen, and neighbors showing livestock, crops, and handmade goods. The Vineland Voice calls it New Jersey's oldest county fair. The twist comes in 1765. The fair association's own account says the fair was outlawed that year, and admits the reason is lost to history. Whatever the reason, the fair stayed gone for decades. The account says it returned by 1823, and then spent the next century and a half as a wanderer, setting up in different spots around Cumberland County. Its permanent home came late. The account says Cumberland County bought land on Carmel Road in 1967, and the fair has been held at those fairgrounds, in Millville, since the late 1960s. At the 2025 fair, the Vineland Voice reported, just eleven volunteers ran a week of livestock shows, 4-H exhibits, fireworks, and a demolition derby that closed out Saturday night, all for a five-dollar admission. Three centuries on, the fair the law once shut down is still going.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "cumberlandcofair.com",
+       "https://cumberlandcofair.com/about-us/"
+      ],
+      [
+       "cumberlandcountynj.gov",
+       "https://www.cumberlandcountynj.gov/filestorage/22641/22643/22956/22971/45625/FINAL_DRAFT_Mid-County_Park_Master_Plan_3-12-2024_with_appendices.pdf"
+      ]
+     ],
+     "music": [
+      "“Imperial Edward” (1902), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.61"
+     ]
+    },
+    {
      "id": "WAC1",
      "title": "Where Millville Made Glass",
      "theme": "Famous Places",
@@ -59448,6 +59607,28 @@
    "r": 5000,
    "stories": [
     {
+     "id": "PEW1",
+     "title": "The Pewter Under the Plow",
+     "theme": "Local History",
+     "blurb": "In June of eighteen sixty-one, Aaron Ackerman was plowing his farm in Allendale, near where the town meets Waldwick along the Franklin Turnpike, when the plow tore up a piece of metal. The Allendale Historical Society reprints how the Paterson Daily Guardian told it: a search turned up a very large bowl, torn by the plow, then two large platters underneath, and lower still eight smaller plates, all pewter, all carefully arranged in the earth upside down. The account said the smaller plates must have been new when they went into the ground: still remarkably bright, and bearing the stamp of a crown with the word London underneath. How and when they came there, the Guardian wrote, is a mystery, though it was supposed they were hidden during the Revolutionary War, probably to save them from being converted into bullets. Then came the eerie part. Mr. Ackerman remembered being told years before by a Mr. Folly that such things had been buried on the farm by someone, he had forgotten who, who went off to serve as a soldier and never returned. The story received no more attention than such stories usually deserve, the paper said, and would never have been thought of again, but for the discovery. So the pewter came up out of an Allendale field: good dishes stamped with a crown and London, stacked upside down in the dirt. Who buried them, and when, the paper could not say.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "Allendale Historical Society, local history and newspaper account",
+       "https://www.njallendalehistoricalsociety.com/wp-content/uploads/2018/11/Chapter-4-pgs.-18-27.pdf"
+      ],
+      [
+       "johnfellhouse.com",
+       "https://johnfellhouse.com/wp-content/uploads/2014/09/FamiliesA.pdf"
+      ]
+     ],
+     "music": [
+      "“The Loyal Legion” (1890), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.41"
+     ]
+    },
+    {
      "id": "ELE1",
      "title": "The House the Elephant Kicked Over",
      "theme": "Local Quirks",
@@ -60216,6 +60397,28 @@
    "r": 4000,
    "stories": [
     {
+     "id": "LBV4",
+     "title": "The Hairpin Factory the Bob Killed",
+     "theme": "Local History",
+     "blurb": "In nineteen oh one, William Smith opened a factory in Lambertville to make hairpins. Smith was a pioneer of the trade, and his plant turned out fifteen tons of hairpins a week. The flood of nineteen oh three - the worst in the city's history, the Delaware River running nearly twenty-five feet above normal - carried off the Lambertville-New Hope bridge. It did not carry off the hairpin factory. The factory outlasted the flood, and the railroad shops' move to Trenton, and the war. What it could not outlast was the bob. When women began cutting their hair short in the nineteen twenties, the new style had no use for hairpins, and by nineteen twenty-two, the factory that made them by the ton was gone. Lambertville's own history gives the factory two sentences: the fifteen tons a week, and the reason it ended.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "npshistory.com",
+       "https://npshistory.com/publications/lode/nr-lambertville-hd.pdf"
+      ],
+      [
+       "lambertvillehistoricalsociety.org",
+       "https://lambertvillehistoricalsociety.org/history"
+      ]
+     ],
+     "music": [
+      "March of the Mitten Men (1923), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.97"
+     ]
+    },
+    {
      "id": "GLD1",
      "title": "The Carpenter Who Started the Gold Rush",
      "theme": "Famous People",
@@ -60880,6 +61083,32 @@
    "lon": -74.6151551,
    "r": 12000,
    "stories": [
+    {
+     "id": "KGS4",
+     "title": "The Line Between the Two Jerseys",
+     "theme": "Local History",
+     "blurb": "For its first forty years, New Jersey was two provinces - East Jersey and West Jersey - and in sixteen eighty-seven, their commissioners met to settle where one ended and the other began. According to the National Register records of the Kingston Mill Historic District, they met in a tavern at the crossing of the Millstone River, where Kingston would grow: the house of accommodation that Henry Greenland had opened in sixteen eighty-three, the first tavern on the path between New York and Philadelphia. On January eighth, sixteen eighty-seven, in that house, the representatives of the two provinces formally agreed to run the line of division. That spring, the surveyor George Keith walked it out, and the result has been called the Keith Line ever since. The line was surveyed again in seventeen forty-three, but it never left the map. The state archives say it became the permanent boundary between certain counties, and the National Register nomination says it still forms the western boundary of Princeton Township. As for the tavern: the records say the original structure of Greenland's house is believed to survive, inside the farmhouse that grew around it on the Princeton-Kingston Road - the room where New Jersey agreed on the shape it would keep.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "npgallery.nps.gov",
+       "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/86000707_text"
+      ],
+      [
+       "khsnj.org",
+       "https://www.khsnj.org/about-kingston-new-jersey/"
+      ],
+      [
+       "nj.gov",
+       "https://www.nj.gov/state/archives/pdf/proprietors.pdf"
+      ]
+     ],
+     "music": [
+      "“Ancient and Honorable Artillery Company” (1924), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.99"
+     ]
+    },
     {
      "id": "KGS1",
      "title": "The Village in Three Counties",
@@ -61840,6 +62069,28 @@
    "lon": -74.49921,
    "r": 3000,
    "stories": [
+    {
+     "id": "MDX3",
+     "title": "The Cleanup That Won a National Award",
+     "theme": "Local History",
+     "blurb": "On Mountain Avenue in Middlesex, nine and a half acres carry an unlikely story: a Superfund site that won a national award. During World War Two, the property was the Middlesex Sampling Plant, where the Manhattan Project sampled uranium ore for the atomic bomb program. The plant later stored thorium residues, and in nineteen sixty-seven the site was decontaminated, to the standards of that time. The standards did not hold. Contaminated soil had been used as fill around the neighborhood, stormwater had carried waste toward nearby properties, and radioactive waste turned up at the borough landfill half a mile away. The Army Corps of Engineers took over the cleanup. In the nineteen eighties, according to the Corps, crews dug more than sixty-eight thousand cubic yards of contaminated soil out of the surrounding properties and the landfill, and stored it in a pile on the site for years. Between two thousand six and two thousand eight, the Corps demolished the remaining buildings and hauled away sixty thousand cubic yards more. In twenty twenty-three, the Environmental Protection Agency gave the site a national award for excellence in site reuse. The federal government transferred the property to the borough, which announced that the nine acres would become its public works facility. That was the borough's stated plan at the time. What is already settled is the arc: the acres that once held the uranium plant belong to Middlesex again.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "epa.gov",
+       "https://www.epa.gov/newsreleases/formerly-contaminated-middlesex-sampling-plant-site-recognized-nationally-outstanding"
+      ],
+      [
+       "nan.usace.army.mil",
+       "https://www.nan.usace.army.mil/Missions/Environmental/Environmental-Remediation/FUSRAP/Middlesex-Sampling-Plant/"
+      ]
+     ],
+     "music": [
+      "“The White Rose” (1917), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.79"
+     ]
+    },
     {
      "id": "MDX1",
      "title": "The Borough That Broke Away From Piscataway",
@@ -63632,6 +63883,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "BHV4",
+     "title": "The Gift Shop That Was a Ship",
+     "theme": "Local History",
+     "blurb": "The three-masted schooner Lucy Evelyn was built in Harrington, Maine, in nineteen seventeen, named for the ship captain's two daughters. Her years at sea were hard ones, by the family's telling: frozen into the harbor on her maiden voyage, nearly sunk off Cape Cod, aground more than once. In nineteen forty-eight, her owner put her up for auction in New Bedford, and a Beach Haven shopkeeper named Nat Ewer bought her. Ewer had already lost one gift shop to the nineteen forty-four hurricane, and another to fire and flood at the Baldwin Hotel. He had a theory: his next store would be inside something that floats. He had the schooner towed down the coast to Beach Haven, where she sat offshore for months, too deep for the shallows, until a dredged channel and the right high tide brought her in. For more than twenty years, the beached Lucy Evelyn was what the family called the World's Most Unusual Gift Shop and Marine Museum, packed with visitors summer after summer. When the Ash Wednesday storm of nineteen sixty-two drowned the island, the water rose three feet above the broken sidewalk - and the Lucy Evelyn floated one last time. On a gale night in February of nineteen seventy-two, an old heater set her timbers smoldering between the hulls, where the hoses could not reach. She burned for three days. The fire chief's verdict, as the family remembers it: we might as well let it burn. The Ewers rebuilt around the ashes, and the shopping village that grew there became Schooner's Wharf, built where the schooner once stood, with a replica ship at its center to remember her. Nat Ewer liked to say that in those years Long Beach Island had two attractions: the lighthouse at Barnegat, and his ship in the sand.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "echoesoflbi.com",
+       "https://echoesoflbi.com/when-hope-floated/"
+      ],
+      [
+       "echoesoflbi.com",
+       "https://echoesoflbi.com/sixty-years-later/"
+      ]
+     ],
+     "music": [
+      "“Nobles of the Mystic Shrine” (1923), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.98"
+     ]
+    },
+    {
      "id": "BHV1",
      "title": "The Baldwin Hotel of Beach Haven",
      "theme": "Landmarks and Bygone Places",
@@ -64389,6 +64662,28 @@
    "lon": -74.036,
    "r": 3000,
    "stories": [
+    {
+     "id": "PRK4",
+     "title": "Electric Lake",
+     "theme": "Local History",
+     "blurb": "Park Ridge got into the power business with a fifteen-thousand-dollar bond. On December 7, 1903, the borough's own history of its electric department says, the mayor and council approved the money to light the streets and build a plant. The next year the borough bought twenty-two acres, dammed the Pascack Brook, and flooded twelve acres of meadow behind a thirteen-foot dam. The hydro plant went into service in November 1906, and Park Ridge became the first community in that part of Bergen County to make its own electricity. Its first customer was the Mittag and Volger factory on Park Avenue, which made typewriter accessories. By 1907, the system had eighteen customers. Demand grew. In 1908 the dam was raised to eighteen feet, and the reservoir spread to twenty acres. On the maps it is Silver Lake, but the Pascack Historical Society says older residents still call it Electric Lake, for what it was built to do. The plant made power until 1919, when the borough started buying from Rockland Light and Power. The water wheel got one last job in 1926, pumping from a well on the site, before an electric motor took over in 1928, and the lake settled into its second life as a recreation spot. But the borough never left the power business. In December 2024, the Pascack Press reported, the borough council was still setting electric rates for Park Ridge's own utility, with a councilman arguing they still beat the commercial companies'.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "parkridgeboro.com",
+       "https://parkridgeboro.com/engineering-page-list/248-history-of-the-borough-of-park-ridge-electric-department"
+      ],
+      [
+       "pascackhistoricalsociety.org",
+       "https://pascackhistoricalsociety.org/trails/mill-pond-63-mill-road/"
+      ]
+     ],
+     "music": [
+      "“Bullets and Bayonets” (1918), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.82"
+     ]
+    },
     {
      "id": "PKR3",
      "title": "The One-Vote Mayor and the Cannon",
@@ -65809,6 +66104,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "FOL3",
+     "title": "The Cranberry Bogs That Became Lakes",
+     "theme": "Local History",
+     "blurb": "Folsom's own brief history of Collings Lakes says the story starts with cranberries. In 1879, Edward Collings turned the marshes along the streams into bogs, and the borough says they paid off until the 1930s. When the cranberry years ended, the land waited. In the 1950s, the history says, a developer named David Miller bought the former bogs and brought in a planner named Earl Rehman to lay out a community. The bogs were flooded to make a chain of lakes. The first two took the names Charlotte Cushman and Elwood Braddock; lakes Jay, Robin, George, and Albert followed, and the whole development took the name Collings Lakes. The New York Times described the same change in 1975, writing that developers had flooded Folsom's cranberry bogs and put up homes around the lakes that formed. The borough's history says about 350 acres of the development lie in Folsom, with the rest in Buena Vista and Monroe townships - a cranberry farm that ended up as waterfront.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "collingslakes.org",
+       "https://collingslakes.org/wp-content/uploads/2022/06/lake-history-folso.pdf"
+      ],
+      [
+       "rucore.libraries.rutgers.edu",
+       "https://rucore.libraries.rutgers.edu/rutgers-lib/31774/PDF/1"
+      ]
+     ],
+     "music": [
+      "“Comrades of the Legion” (1920), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.91"
+     ]
+    },
+    {
      "id": "FLS1",
      "title": "Folsom Once Called New Germany",
      "theme": "Name Origin",
@@ -66129,6 +66446,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "MLC4",
+     "title": "The Wooden Speedway in the Pines",
+     "theme": "Sports",
+     "blurb": "On May 1, 1926, a racetrack opened in the Pine Barrens, in what is now Mullica Township, about twenty-five miles west of Atlantic City - and it was made of wood. The Atlantic City Speedway - locals called it the Amatol track, after the wartime munitions plant whose land it reused - was a mile and a half of wooden boards, fifty feet wide, banked at forty-five degrees. The track's histories say it took four and a half million board feet of lumber to build, enough to fill two hundred and fifty-three railroad cars. And it had its own railroad: the Pennsylvania Railroad built a station called Speedway, New Jersey, and ran special trains for the crowds. The histories put the opening-day crowd at between forty and eighty thousand. Harry Hartz won the first race; they put his average at better than a hundred and thirty-four miles an hour, and the track was billed as the fastest board track in the country. The racing histories credit Frank Lockhart with a lap at a hundred and forty-seven point seven miles an hour in 1927. But the board-track era was already ending. The wooden surface needed constant repair, and after the last race on September 16, 1928, the speedway sat empty. Studebaker used it as a proving ground for a while. Then, in 1933, the great oval was torn down and its lumber sold, and the Hammonton Fire Department burned what was left. Four and a half million board feet of racing, gone back to lumber in seven years.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "mrlocalhistory.org",
+       "https://mrlocalhistory.org/atlantic-city-speedway/"
+      ],
+      [
+       "losthistory.net",
+       "https://losthistory.net/amatol/speedway_menu.html"
+      ]
+     ],
+     "music": [
+      "The Picador, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sousa%27s_%22The_Picador%22_-_United_States_Marine_Band_%282016%29.ogg"
+     ]
+    },
+    {
      "id": "MLC1",
      "title": "Pleasant Mills, a Pine Barrens Mill Site",
      "theme": "Bygone Places",
@@ -66346,6 +66685,28 @@
    "lon": -74.1243,
    "r": 3000,
    "stories": [
+    {
+     "id": "LYD4",
+     "title": "The Park Built on Soda Bottles",
+     "theme": "Local History",
+     "blurb": "At Kingsland Overlook in Lyndhurst, there are birds in the trees and the Manhattan skyline beyond the marsh. The surprising part is what's under your feet. This corner of DeKorte Park used to be part of the Kingsland Landfill. The Meadowlands commission wanted to turn six acres of the dump into a park. But you can't plant a park straight into a pile of garbage. The waste needed to be sealed off from the soil above it, and the soil needed to stay put on a steep slope. That's where the soda bottles came in. The New Jersey Sports and Exposition Authority says it took four hundred thousand recycled soda bottles to make the liner. The bottles weren't stacked like bricks. They were turned into fibers, bonded to the liner to help hold the layers in place. Then came soil and plants chosen to bring wildlife back. The project was called the Experimental Park on a Landfill. Which sounds like a place you might visit once, just to see whether it worked. Now it's called Kingsland Overlook, and there's a trail through the trees where that garbage used to be. They took a hill made of what people threw away, and used something else people threw away to give the hill a second life.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "njsea.com",
+       "https://www.njsea.com/parks-and-trails/"
+      ],
+      [
+       "thefreelibrary.com",
+       "https://www.thefreelibrary.com/Experimental+park+grows+on+a+landfill.-a017190898"
+      ]
+     ],
+     "music": [
+      "“The Washington Post” (1889), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.38"
+     ]
+    },
     {
      "id": "LYD1",
      "title": "Lyndhurst's River Road School",
@@ -66707,6 +67068,28 @@
    "lon": -74.1699,
    "r": 3000,
    "stories": [
+    {
+     "id": "PNB2",
+     "title": "The Town Sold Off a Train",
+     "theme": "Town Origins",
+     "blurb": "In 1908, a Philadelphia merchant named Horter heard about a wooded tract for sale on the Toms River, across from Island Heights, in what was then Berkeley Township. With backing from George Kelly, a Philadelphia store owner, he formed the Pine Beach Improvement Company, surveyed the land, mapped the streets, and named them after the streets of Philadelphia. Then he went looking for buyers, and the way he found them was the train. The National Park Service's history of the Jersey shore resorts tells it: the company loaded prospective customers onto trains and brought them down to see the property. It worked. By the end of the first year, a hundred and nine lots had sold, and twenty-two homes were going up. A seventy-five-room hotel, the Pine Beach Inn, soon followed. For its first years the colony stayed part of Berkeley Township. Then, in 1925, came the vote. The legislature passed the incorporation act that February, and on March 25 the residents decided: sixty-three yes, fifteen no, and one spoiled ballot. The borough's own historical committee dug that tally out of the archives, and Pine Beach now marks March 25 as its Founders Day. In March of 2025, a hundred years after that vote, the town that a train ride sold celebrated its centennial, and the occasion made it into the Congressional Record.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "congress.gov",
+       "https://www.congress.gov/congressional-record/volume-171/issue-52/extensions-of-remarks-section/article/E237-2"
+      ],
+      [
+       "npshistory.com",
+       "https://npshistory.com/publications/new-jersey/resorts-recreation/chap6.htm"
+      ]
+     ],
+     "music": [
+      "The New York Hippodrome, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://upload.wikimedia.org/wikipedia/commons/6/69/Sousa%27s_%22The_New_York_Hippodrome%22_-_United_States_Marine_Band_%282018%29.mp3"
+     ]
+    },
     {
      "id": "PNB1",
      "title": "The Admiral Farragut Academy",
@@ -68088,6 +68471,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "RGE4",
+     "title": "The Mail That Changed a Borough's Name",
+     "theme": "Local History",
+     "blurb": "The mail that changed a borough's name. River Edge has not always been River Edge. For its first thirty-six years, this borough answered to the name Riverside, and the borough's own history says it changed because the mail kept going to the wrong town. The borough began as two neighborhoods along the Hackensack River, separated by a mile and a half of farmland: River Edge, around the railroad depot at Old Bridge, and Cherry Hill. The borough's own histories say the two incorporated as the Borough of Riverside in eighteen ninety-four, date the vote to June twenty-ninth of that year, thirty-seven to three, and name John G. Webb the first mayor of a town of about a hundred and fifty people. Those histories tell the rest. The railroad had already renamed the Old Bridge depot River Edge, and residents had been calling their town that for years. But New Jersey had another Riverside, and mail and even telephone calls meant for the other town kept arriving here, still getting mixed up as late as nineteen thirty. So the borough took the question to its voters. Petitions praying for the change of name, signed by at least thirty percent of the borough's legal voters, were filed with the borough clerk, and on September second, nineteen thirty, the mayor and council voted unanimously to put it on the November ballot: shall the name of the Borough of Riverside be changed to the Borough of River Edge? On November fourth, the anniversary history records, the answer came back five hundred twenty-three to ninety-seven. Yes. Thirty-six years as Riverside ended at the ballot box. As for Cherry Hill, the other founding neighborhood? That same history says it is the area now called North Hackensack.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "rucore.libraries.rutgers.edu",
+       "https://rucore.libraries.rutgers.edu/rutgers-lib/47986/PDF/1"
+      ],
+      [
+       "riveredgenj.org",
+       "https://www.riveredgenj.org/media/River%20Edge%20History/History.pdf"
+      ]
+     ],
+     "music": [
+      "“The Fairest of the Fair” (1908), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.66"
+     ]
+    },
+    {
      "id": "RGE1",
      "title": "The Steuben House at New Bridge Landing",
      "theme": "Landmarks",
@@ -68451,6 +68856,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "OLD4",
+     "title": "The Chairs That Crossed the Ocean",
+     "theme": "Local History",
+     "blurb": "The Bergen County Historical Society's marker at Stone Point, on Westwood Avenue in Old Tappan, says a grist mill ground the town's grain there as early as 1725. On April 16, 1857, Nicholas Collignon bought that old mill, and with his brother Claudius he turned it into what the Pascack Historical Society calls the largest chair mill in New Jersey. The society's account says the Collignons patented a line of folding wooden chairs, including the country's first folding rocking chair, and that one of their biggest customers was across the ocean: the Cunard Steamship Line put Collignon chairs on its liners. At the mill's peak, about a hundred men worked the floors, while women wove the chair seats and backs at home. The chairs went by wagon to Closter, then by rail to New York, where the firm kept an office and a shipping warehouse on Canal Street. Princeton's Morven Museum counts the Collignon brothers among the three most prominent chair factories in New Jersey after the Civil War. Then a law an ocean away did what no competitor could. The society's account says that after Nicholas died in 1879, England changed its rules to require that furnishings on British ships be made in England, and the steamship orders dried up. The firm slid into foreclosure in 1895, and the property passed to the Hackensack Water Company, which was buying up land along the river. A former Collignon employee, Thomas Jefferson Post, leased the factory and kept making steamer chairs until 1904, when a fire destroyed the buildings, the materials, and the machines. What survived is the chairs. In November 2025, the historical society mounted an exhibit of Collignon chairs dating from 1857 to 1904 - the exact years the factory lived.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "pascackhistoricalsociety.org",
+       "https://pascackhistoricalsociety.org/collignon-chairs/"
+      ],
+      [
+       "morven.org",
+       "https://www.morven.org/exhibitions/19th-century-chairmaking"
+      ]
+     ],
+     "music": [
+      "“Right Forward” (1881), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.14"
+     ]
+    },
+    {
      "id": "OLD1",
      "title": "How Old Tappan Got Its Name",
      "theme": "Name Origin",
@@ -68683,6 +69110,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "RCK3",
+     "title": "The Town That's Mostly a Landmark",
+     "theme": "Local History",
+     "blurb": "The town that's mostly a landmark. In nineteen seventy-seven, the federal government put Rockleigh's historic district on the National Register of Historic Places: not one building, but a district that covers much of the Bergen County borough. The roads through it are lined with the red sandstone farmhouses of the Dutch families who farmed the valley: gambrel-roofed, a story and a half tall, some dating to the mid-seventeen-hundreds. The prize of the district is the John A. Haring House, built in eighteen oh-five, with a small Dutch barn raised beside it a year later. The National Register nomination calls the pair an unparalleled document of a Dutch farm complex, and says only a few barns like it survive in New Jersey. The history runs past the state line. The borough's own history says Rockleigh was part of the Old Rockland Neighborhood, and that its colonial story belonged to New York until the boundary was settled, in their words, after a long and bitter dispute, in seventeen sixty-nine. Twenty-three historic buildings still stand in the old neighborhood. The nomination says the district keeps a way of life that has disappeared from New Jersey: a place settled by a small handful of families, enlarged by intermarriage, and stable by the mid-nineteenth century. The borough agrees in five words on its own website: a National Historic District. And the two districts, one in each state, still share their original link: Rockleigh Road.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "npgallery.nps.gov",
+       "https://npgallery.nps.gov/AssetDetail/NRIS/77000845"
+      ],
+      [
+       "hmvarch.org",
+       "https://www.hmvarch.org/news2/hvvanews7-2pt2.htm"
+      ]
+     ],
+     "music": [
+      "“The Rifle Regiment” (1886), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.29"
+     ]
+    },
+    {
      "id": "RCK1",
      "title": "How Rockleigh Got Its Name",
      "theme": "Name Origin",
@@ -68813,6 +69262,32 @@
    "lon": -73.95143929999999,
    "r": 3000,
    "stories": [
+    {
+     "id": "NOR4",
+     "title": "Two Good Places to Eat",
+     "theme": "Local History",
+     "blurb": "\"There are two good places to eat: home and here.\" That was the motto of Zinke's Restaurant on Tappan Road in Norwood, and the Pascack Press's history column tells the building's story. The National Register nomination, citing Bergen County stone-house historian Howard Durie, says blacksmith Christian Campbell probably built the original house in 1767 and was taxed for a tavern there in 1785. The Press says Campbell served in a patriot company during the war, then sold the house in 1789 to Captain Thomas Blanch for a hundred and twelve pounds, and the extension the Blanch family added became a stagecoach stop. Blanch Avenue is named for that family. Benjamin and Anna Zinke bought the old house in 1924 and opened their restaurant downstairs, living upstairs with the family. The Press says Zinke's served seafood and German dishes, hosted wedding receptions, club dinners, and card parties, and in the nineteen thirties offered a Friday-night Shore Dinner for a dollar a plate and a forty-cent lunch. For decades, Northern Valley parents got married there. The building kept changing names: Rainbow's End in the fifties and sixties, Stegemann's Cock 'n' Bull in the seventies, then Brandywine and Timothy's. It was added to the National Register in 1983 as the Captain Thomas Blanch House. On May 26, 1997, a fire destroyed it, and the Press's 2025 column says private homes stand on the site now.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "thepressgroup.net",
+       "https://thepressgroup.net/back-in-time-zinkes-restaurant-on-tappan-road-in-norwood/"
+      ],
+      [
+       "thepressgroup.net",
+       "https://thepressgroup.net/norwood-corner-went-from-stagecoach-stop-to-shore-dinners/"
+      ],
+      [
+       "thepressgroup.net",
+       "https://thepressgroup.net/back-in-time-once-a-colonial-home-later-a-restaurant-now-just-a-memory/"
+      ]
+     ],
+     "music": [
+      "“The Diplomat” (1904), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.63"
+     ]
+    },
     {
      "id": "NOR1",
      "title": "How Norwood Got Its Name",
@@ -69314,6 +69789,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "MLH3",
+     "title": "The Year the Township Was Spicer",
+     "theme": "Local History",
+     "blurb": "The Harrison Township Historical Society's walking tour says the fight started in a tavern. The Eagle Hotel on South Main Street in the village of Mullica Hill had been open since 1772, when Captain John Cozens started serving stagecoach travelers there, four years before the country existed. For three quarters of a century it was the village's public room, and it was at the Eagle that local citizens met to press the state for a township of their own. The petition worked, with a twist. The local account says the Whig party championed the new township and wanted it named Harrison, after William Henry Harrison, the first Whig president, but the Democratic majority in Trenton said no. New Jersey's civil-boundaries record shows the township was created from parts of Greenwich and Woolwich by an act of January 26, 1844, effective that March 13, under the name Spicer Township, after Jacob Spicer, the Quaker settler whose side of the village was called Spicerville. The name Spicer lasted just over a year: the record shows the legislature renamed it Harrison Township by an act of April 1, 1845. The tavern outlasted the argument. The society says the first sessions of the township committee met in the Eagle's rooms, before the township had any hall of its own. The hotel closed before the middle of the twentieth century and became apartments, and when Mullica Hill's historic district was listed in 1991, the National Register described the building simply as the Old Hotel.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "mhwalk.com",
+       "https://mhwalk.com/eagle-hotel/index.html"
+      ],
+      [
+       "votekevinfrench.com",
+       "https://votekevinfrench.com/blog/how-harrison-township-was-formed/"
+      ]
+     ],
+     "music": [
+      "Resumption March (1879), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.07"
+     ]
+    },
+    {
      "id": "MLH1",
      "title": "How Mullica Hill Got Its Name",
      "theme": "Name Origin",
@@ -69498,6 +69995,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "ESM3",
+     "title": "New Jersey's First Woman Mayor",
+     "theme": "Local History",
+     "blurb": "In 1925, Rebecca Estell Bourgeois Winston became the first woman to serve as mayor anywhere in New Jersey, a milestone recorded by Rutgers' Center for American Women and Politics, five years after the Nineteenth Amendment. Her city had just been born: Estell Manor incorporated on March 14, 1925, from parts of Weymouth Township, and the New Jersey League of Municipalities credits Winston as its founder and first mayor. She was born to the town's founding family. The Noyes Museum's history of the Estells says her grandfather Daniel Estell co-owned the Estellville Glassworks, and that Maria's brother Joseph West built the sandstone manor house in 1832 as a wedding present for Daniel and Maria. Rebecca was the last of the family to live in that house, until her death in 1933. The League says Atlantic County bought the house in 1993, and the county's own page says the building now holds the Atlantic County Veterans Museum, next to the county park and the veterans cemetery in Estell Manor.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "noyesmuseum.org",
+       "https://noyesmuseum.org/online-estell-sightseeing-tour"
+      ],
+      [
+       "cawp.rutgers.edu",
+       "https://cawp.rutgers.edu/node/3424"
+      ]
+     ],
+     "music": [
+      "“The Triton” (1892), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.46"
+     ]
+    },
+    {
      "id": "ESM1",
      "title": "How Estell Manor Got Its Name",
      "theme": "Name Origin",
@@ -69649,6 +70168,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "CDV3",
+     "title": "The Button Factory That Issued Its Own Money",
+     "theme": "Industry",
+     "blurb": "In 1834, Thomas Gordon's Gazetteer of New Jersey described Cedarville as a village of about sixty dwellings and three hundred and seventy-five people, sitting at the head of navigation on Cedar Creek, with a store, a tavern, a grist mill, a sawmill, and a sizable button factory. That button factory did something you would not expect from a village of three hundred and seventy-five people: it issued its own money. Not United States currency - private paper money, put out in the factory's own name. The notes still exist, in denominations that sound odd today: six and a quarter cents, twelve and a half cents, one, two, and three dollars. They're cataloged in the standard reference for New Jersey's obsolete currency, and they still surface at auction; Christie's has sold a set of them. What the buttons were made of, and who exactly ran the works, the record doesn't say plainly. When the factory closed, the sources don't settle either. The next gazetteer to describe Cedarville, in 1887, lists four churches, a graded school, two flour mills, a steam sawmill, a sash-and-blind factory, and a canning establishment - and simply omits the button works. What survives is the money: five denominations of private paper, issued by a button factory on Cedar Creek, still trading hands among collectors almost two centuries later.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "christies.com",
+       "https://www.christies.com/zh-cn/lot/lot-1104723"
+      ],
+      [
+       "icollector.com",
+       "https://www.icollector.com/Cedarville-NJ-Cedarville-Button-Factory-12_i7639185"
+      ]
+     ],
+     "music": [
+      "Anchor and Star, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://upload.wikimedia.org/wikipedia/commons/9/93/Sousa%27s_%22Anchor_and_Star%22_-_United_States_Marine_Band_%282019%29.mp3"
+     ]
+    },
+    {
      "id": "CDV1",
      "title": "How Cedarville Got Its Name",
      "theme": "Name Origin",
@@ -69774,6 +70315,28 @@
    "lon": -74.881769,
    "r": 3000,
    "stories": [
+    {
+     "id": "TTV3",
+     "title": "The Tavern That Made the Map",
+     "theme": "Local History",
+     "blurb": "In 1746, Andrew Mershon applied for a tavern license for the house he lived in at Titusville, and Preservation New Jersey says he kept applying, year after year, until 1793. The house itself had been built by Cornelius Anderson, the father of Mershon's wife, Fransinah; the couple had moved in during the 1730s, renting from the Anderson estate. For travelers and drovers on their way to the Trenton Market, Mershon's was a rest stop for nearly fifty years. And then there is the map. Preservation New Jersey says the tavern is marked on a map from the Revolution, now held by the Library of Congress, under the simple label \"Mershons.\" The Mershon Family Association documented the tavern in a 1949 family history. But the building has not been lucky. In 2025, Preservation New Jersey put Mershon's Tavern on its list of the state's ten most endangered historic places, reporting missing siding, a collapsed chimney, loose foundation stones, and signs that people had been sleeping inside. The group says the surrounding land is already protected - what the old tavern needs now is a rescue.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "preservationnj.org",
+       "https://preservationnj.org/10-most-2025-andrew-mershon-tavern-titusville-mercer-county/"
+      ],
+      [
+       "centraljersey.com",
+       "https://centraljersey.com/2025/06/25/washington-well-farm-and-andrew-mershon-tavern-named-on-historic-endangered-list/"
+      ]
+     ],
+     "music": [
+      "The Wolverine March (1881), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.15"
+     ]
+    },
     {
      "id": "TTV1",
      "title": "How Titusville Got Its Name",
@@ -69929,6 +70492,32 @@
    "lon": -74.045823,
    "r": 3000,
    "stories": [
+    {
+     "id": "SHK2",
+     "title": "The Town That Built Its Own Freight Line",
+     "theme": "Railroads",
+     "blurb": "South Hackensack is less than a square mile, and most people who know anything about it know that it comes in three pieces. What fewer people know is that the township built its own freight line. The industrial part of town needed rail service, and the township's answer was to get into the business itself. A 1970 New Jersey appeals court opinion lays it out: the township, through its own Industrial Commission, was running a rail freight line right down the beds of two public streets - Georgia Street and Plorida Street, and Plorida really is the spelling in the opinion - connecting the plants in its industrial park to the railroad. The streets had appeared on a filed map back in 1914, but it was the township that turned their roadbeds into track. The rules are still on the books. The township's code still carries two chapters on the arrangement: chapter twenty-eight creates the Industrial Commission and authorizes it to acquire land for railroad sidings and lease them to industries in town, and chapter one hundred seventy-three requires a permit for any track crossing a public street, sets an annual fee paid to the township treasurer, and makes it a violation, with fines, to ship freight over the township's sidings without a license. The code was amended as recently as 2008. Whether a train still rolls down Georgia Street today, the code doesn't say - but the township has kept the rules ready. Most towns have a public works department. South Hackensack's code has a railroad chapter.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "State v. Township of South Hackensack, 111 N.J. Super. 534 (1970)",
+       "https://hallapproved.com/nj/cases/appeals/1970/7393894/"
+      ],
+      [
+       "ecode360.com",
+       "https://ecode360.com/6494282"
+      ],
+      [
+       "ecode360.com",
+       "https://ecode360.com/6492540"
+      ]
+     ],
+     "music": [
+      "The Naval Reserve, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sousa%27s_%22The_Naval_Reserve%22_-_United_States_Marine_Band_%282019%29.ogg"
+     ]
+    },
     {
      "id": "SHK1",
      "title": "The Town in Three Pieces",
@@ -70228,6 +70817,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "PLV4",
+     "title": "The Pleasantville Bladder",
+     "theme": "Famous People",
+     "blurb": "Twice governor of New Jersey, United States senator, ambassador to France - Walter Edge's career started in Pleasantville, at the age of ten, with a newspaper called the Pleasantville Bladder. Edge moved to the village when he was four, into the small hotel his stepmother's family ran, and his schooling ended at the eighth grade. The accounts of his life say that at ten, he and another boy started a four-page weekly devoted to social news - the Pleasantville Bladder - with a circulation of about a hundred. By fourteen, he was sending news and social notes to the Atlantic Review, at the time Atlantic City's only newspaper. He kept climbing - advertising, then publishing - and the Press of Atlantic City's own history says that in 1895, Edge published the first issue of the Daily Press, the paper it grew from. Then came politics. Edge was elected governor in 1916 and led the state through the First World War. He left the governor's office for the United States Senate, then served as ambassador to France. And then, nearly thirty years after his first term began, New Jersey elected him governor again - and his second term began while the Second World War was still underway. NJ.com's profile of the state's most unusual governors notes that his two terms came in two different world wars. It is a long way from a four-page weekly with a hundred readers to the governor's office, twice. But Edge made the whole trip, and it started with the Bladder.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "nj.com",
+       "https://www.nj.com/politics/2021/10/our-goofy-governors.html"
+      ],
+      [
+       "nga.org",
+       "https://www.nga.org/governor/walter-evans-edge/"
+      ]
+     ],
+     "music": [
+      "The Pathfinder of Panama, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://upload.wikimedia.org/wikipedia/commons/2/24/%22The_Pathfinder_of_Panama%22_%281915%29%2C_performed_by_the_United_States_Marine_Band.oga"
+     ]
+    },
+    {
      "id": "PLV1",
      "title": "How Pleasantville Got Its Name",
      "theme": "Name Origin",
@@ -70512,6 +71123,32 @@
    "r": 3000,
    "stories": [
     {
+     "id": "NPL3",
+     "title": "The Camp That Served Two Wars",
+     "theme": "Military",
+     "blurb": "Some ground gets used by an army once. The Vermeule family's land along the Green Brook, in what is now North Plainfield, got used twice, twenty-three years apart. The first time was the Revolution. In late December of 1776, a militia post went up on Cornelius Vermeule's plantation, and it stood through the forage war, the season of raids and ambushes that raged across New Jersey in the first half of 1777. The camp was established by Colonel William Winds, who quartered his staff at the Vermeule homestead, and the family's two mills on the brook furnished flour, feed, sawed lumber, and firewood. The post guarded the notch in the Watchung mountains where the Old York Road came through. The second time was 1799. The country was raising a new army in case the Quasi-War with France became a land war, and Alexander Hamilton, the army's inspector general, wanted winter quarters for three regiments somewhere between New York and Philadelphia. His scout, Aaron Ogden, picked the Vermeule land again. The sons held out for sixty dollars an acre; Hamilton thought it was too much; Ogden won the argument, and that October the government bought about eighty-eight acres for forty-four hundred and fifty dollars. They called it Union Camp, and three regiments raised for the Quasi-War, about fifteen hundred men, wintered there in log huts. When Washington died that December, the camp held a mock funeral, with a bier and a double sentry posted over it. The land war never came: in the spring of 1800, Congress disbanded the new army, and by mid-June the regiments had gone home. The huts were sold off as lumber, and the camp's sutler bought some of the boards himself. His diary says he covered the back side of his house with them.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "njs.libraries.rutgers.edu",
+       "https://njs.libraries.rutgers.edu/index.php/njs/article/view/309"
+      ],
+      [
+       "njs.libraries.rutgers.edu",
+       "https://njs.libraries.rutgers.edu/index.php/njs/article/view/286"
+      ],
+      [
+       "plainfieldlibrarynj.org",
+       "https://plainfieldlibrarynj.org/pdf/LH/RevolutionaryCampGroundPlainfield-Vermeule1923.pdf"
+      ]
+     ],
+     "music": [
+      "The Man Behind the Gun, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://upload.wikimedia.org/wikipedia/commons/8/84/Sousa%27s_%22The_Man_Behind_the_Gun%22_-_United_States_Marine_Band_%282018%29.ogg"
+     ]
+    },
+    {
      "id": "NPL2",
      "title": "The 800 Cameras in the Mansion",
      "theme": "Museums",
@@ -70583,6 +71220,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "SOP3",
+     "title": "The Curling Club That Isn't in Plainfield",
+     "theme": "Local History",
+     "blurb": "On McKinley Street in South Plainfield, members slide forty-two-pound granite stones down two strips of ice, sweeping like mad in front of them toward a target called the house. This is the Plainfield Curling Club. In South Plainfield. The name is a mystery the club's own history doesn't explain. What the club and NJ.com do tell is how the rink got built: founded in nineteen sixty-three, the members planned, designed and financed their own two-sheet facility, built between nineteen sixty-six and nineteen sixty-seven, with the members doing much of the construction themselves. For decades, it has been the state's only dedicated curling rink, a distinction the club still claims. Curling is the game they call chess on ice, and the club's culture is simpler: members say the winning team buys the losers the first round. New Jersey Monthly notes that one member, Dean Gemmell of Short Hills, went on to become the CEO of USA Curling. So the Plainfield Curling Club plays its Scottish game in South Plainfield, sixty years on, and lets the name be the mystery.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "njcurling.org",
+       "https://njcurling.org/index.php/the-club/about-plainfield-curling-club"
+      ],
+      [
+       "nj.com",
+       "https://www.nj.com/middlesex/2013/01/glimpse_of_history_a_clean_swe.html"
+      ]
+     ],
+     "music": [
+      "“National Fencibles” (1888), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.33"
+     ]
+    },
+    {
      "id": "SOP1",
      "title": "The First Night the Mail Flew",
      "theme": "History",
@@ -70649,6 +71308,32 @@
    "lon": -74.6569312,
    "r": 3000,
    "stories": [
+    {
+     "id": "MGT4",
+     "title": "The Farm Village That Became Skillman Park",
+     "theme": "Local History",
+     "blurb": "At the end of the eighteen hundreds, people with epilepsy in New Jersey were usually sent to the state asylum in Trenton, and a local history of the village, drawing on the Van Harlingen Historical Society, says the belief was that the two populations made each other worse. So the state went looking for farmland: good water, a good climate, and room for a working farm. It found all of that in Montgomery Township. Between 1898 and 1920, the state bought six farms there, nearly eleven hundred acres, and built what it called the State Village for Epileptics. The account describes a working institution. The New York Times says the twenty-room Maplewood farmhouse housed the first eight residents. The Fernwood farm supplied meat, eggs, and milk. There was a power plant with its own railroad spur, bringing in coal and sending farm goods out to market. At its peak, the account says, a hundred and ten buildings stood on the property, with more than six hundred residents. The village changed names with the times: the New Jersey Neuropsychiatric Institute in 1952, the North Princeton Developmental Center in 1975. It closed in 1998. Montgomery Township bought the property in 2007, and Somerset County bought two hundred and forty-seven acres of it in 2011. On April 23, 2015, those acres opened as Skillman Park, with the village's nineteen-oh-one tree-lined road layout preserved inside it. And one farm building is still at work nearby: the account says the Cedar Lodge mansion on Route 601 became an animal shelter, and the shelter is still there.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "somersetcountyparks.org",
+       "https://www.somersetcountyparks.org/skillman-park/pages/grand-opening"
+      ],
+      [
+       "nj.com",
+       "https://www.nj.com/messenger-gazette/2015/04/officials_celebrate_grand_opening_of_skillman_park_in_montgomery.html"
+      ],
+      [
+       "nj.gov",
+       "https://www.nj.gov/dca/njht/funded/sitedetails/skillman_village.shtml"
+      ]
+     ],
+     "music": [
+      "“Flags of Freedom” (1918), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.84"
+     ]
+    },
     {
      "id": "MGT1",
      "title": "The Town That Can't Prove Its Name",
@@ -70863,6 +71548,28 @@
    "lon": -74.5318579,
    "r": 3000,
    "stories": [
+    {
+     "id": "PLM3",
+     "title": "Bog Sweet",
+     "theme": "Famous Food",
+     "blurb": "In 1917, a New Egypt cranberry grower named Elizabeth Lee took the berries that were too bruised to sell fresh, cooked them with sugar, and put the sauce in cans. The National Park Service's history of the cranberry country says she marketed it in a Philadelphia department store under the name Bog Sweet, and it sold well enough that she formed the Cranberry Products Company to make it in quantity. She was not the first to can cranberry sauce. A Massachusetts lawyer turned cranberry grower named Marcus Urann had started in 1912, and John Makepeace was another pioneer of cranberry processing. For a while they were competitors. Then, in 1930, the three of them joined forces and formed a cooperative called Cranberry Canners. It grew through the war years: in 1946 it became the National Cranberry Association, selling under the Ocean Spray label, and in 1957 the company took Ocean Spray as its own name. Lee served as a vice president, and the company still credits her with pioneering canned cranberry sauce. By 1949, the cooperative those three competitors started was canning more than half of the national cranberry crop. And the sauce that helped build it began with bruised berries, sugar, and a canning kettle in New Egypt.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "npshistory.com",
+       "https://npshistory.com/publications/new-jersey/marsh-farm/chap7.htm"
+      ],
+      [
+       "nj.gov",
+       "https://www.nj.gov/pinelands/infor/educational/curriculum/pinecur/tcs.htm"
+      ]
+     ],
+     "music": [
+      "The Charlatan, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://upload.wikimedia.org/wikipedia/commons/1/1d/Sousa%27s_%22The_Charlatan%22_-_United_States_Marine_Band_%282017%29.mp3"
+     ]
+    },
     {
      "id": "EGY1",
      "title": "Going to Egypt for Corn",
@@ -71161,6 +71868,28 @@
    "lon": -75.3430043,
    "r": 3000,
    "stories": [
+    {
+     "id": "LGN3",
+     "title": "The Park Built on Forty-Five Farms",
+     "theme": "Local History",
+     "blurb": "In the early nineteen seventies, the State Mutual Life Assurance Company bought up farmland in Logan Township, along the Delaware in Gloucester County. According to Pureland, the company that runs the industrial park there today, the purchase assembled forty-five farms and some three thousand acres. The park opened in nineteen seventy-five. But here is the part that does not sound like an industrial park. Pureland says that in nineteen seventy-three, the owners recorded a declaration of environmental standards for every site - restrictions on water, sound, air, and stormwater - and placed about twelve hundred acres of the land in a reserve, to protect its woods and wetlands. The farms became warehouses and factories - and, by the company's own account, more than a third of the ground never got built on at all.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "pureland.com",
+       "https://pureland.com/about-us/"
+      ],
+      [
+       "gloucestercountynj.gov",
+       "https://www.gloucestercountynj.gov/DocumentCenter/View/616/Location-Key-to-County-Role-PDF"
+      ]
+     ],
+     "music": [
+      "“Boy Scouts of America” (1916), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.75"
+     ]
+    },
     {
      "id": "LGN1",
      "title": "The Township Named for the Father of Memorial Day",
@@ -72076,6 +72805,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "ANO1",
+     "title": "The Lake That Went Private",
+     "theme": "Local History",
+     "blurb": "The lake that went private. In Upper Saddle River, there is a lake shared by exactly sixty-one homes. For nearly forty years, though, that same lake was open to paying visitors. It was Anona Park, a resort that drew scores of families for a picnic table in the woods by the water. The borough's historical society tells how it began. William H. Yeomans, who ran a sand and gravel business with three big pits climbing what is now Ripplewood Drive, bought up land along the Saddle River in nineteen twenty-four and dammed the river to make a lake. He built a refreshment stand and bathhouses, added a big pavilion a year or two later, and opened Anona Park to the paying public in the late nineteen twenties. Yeomans knew the town well. He served as its mayor from nineteen thirty-two to nineteen thirty-seven. Families came up from the crowded cities of Bergen and Hudson Counties. Kay Yeomans, the founder's granddaughter-in-law and the borough's historian, remembered people renting tables in the grove for the whole summer, the old wooden ice boxes parked beside them. She said the sand-bottom pool, built just before the stock market crash, became one of the longest-surviving of its kind in Bergen. The society's archive adds the gatehouse at the entrance, where a chain was pulled across at night to close the park. In the nineteen sixties, after nearly forty summers, Anona's public run ended and the land went to a developer. Sixty-one homes went up around the water, and the lake itself survived. It is still there, co-owned by those sixty-one homes through the Anona Lake Property Owners Association, which runs the beach privately. The pavilion and the gatehouse are gone. What carries the name now is the lake itself, and the street sign: Anona Drive.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "usrhistoricalsociety.org",
+       "https://www.usrhistoricalsociety.org/lost"
+      ],
+      [
+       "sherylromano.com",
+       "https://sherylromano.com/blog/the-lake-behind-carlough-road-used-to-belong-to-everyone"
+      ]
+     ],
+     "music": [
+      "“Jack Tar” (1903), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.62"
+     ]
+    },
+    {
      "id": "APL1",
      "title": "The Apple Farm That Shipped Around the World",
      "theme": "Farming",
@@ -72556,6 +73307,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "RFD1",
+     "title": "The Day the Mail Came to the Farm",
+     "theme": "Local History",
+     "blurb": "The day the mail came to the farm. In nineteen hundred, no letter carrier came down the farm lanes of Franklin Township. If the mail came at all, it stopped at the village post office. The Postal Service's own history remembers the question farmers kept asking: why should the cities have fancy mail service while the old colonial system prevails in the country districts? Washington had been experimenting since October of eighteen ninety-six, when the first rural free delivery routes opened in West Virginia. New Jersey's first routes came in June of eighteen ninety-eight, at Moorestown and Riverton, both in Burlington County. Franklin Township's turn came two years later. The township's history credits a petition from the Oak Grove Grange, the local chapter of the farmers' association whose national lobbying helped create rural delivery in the first place, and it dates Franklin's first route to November first, nineteen hundred. The Postal Service's route list shows the Pittstown post office's first route on the very same day. Those first carriers worked as traveling post offices, selling stamps and money orders from the wagon. Farmers set out whatever boxes they had, lard pails, syrup cans, old cigar boxes, until the department issued a standard mailbox design in nineteen oh-one and required it a year later. Rural free delivery became a permanent service on July first, nineteen oh-two, and the horses lasted a generation longer; by nineteen twenty-nine, the wagons had almost entirely given way to motor cars. Franklin's villages each kept their own post office in those days. The township's history notes that of all those village post offices, only Pittstown's and Quakertown's are left.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "about.usps.com",
+       "https://about.usps.com/who/profile/history/pdf/first-rfd-newJersey.pdf"
+      ],
+      [
+       "franklin-twp.org",
+       "https://franklin-twp.org/about/"
+      ]
+     ],
+     "music": [
+      "“Hail to the Spirit of Liberty” (1900), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.58"
+     ]
+    },
+    {
      "id": "QKT1",
      "title": "The Quaker Meeting House at Quakertown",
      "theme": "Bygone Places",
@@ -72749,6 +73522,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "JUT1",
+     "title": "The Siege of Jutland",
+     "theme": "Heavier Story",
+     "blurb": "Listener discretion advised. this story covers a deadly shooting by police. On Christmas Eve of nineteen twenty-six, two agents from the Society for the Prevention of Cruelty to Animals came to a farmhouse in Jutland, in Hunterdon County's Union Township, to inspect the Meaney family's cattle. A neighbor who had tried to buy the cattle, and been refused, had complained that the animals were malnourished. The visit went wrong, and then worse. A state trooper named Alfred Larsen, called in to help, shot James Meaney in the back of the knee as James ran, and drove off. That night, Larsen returned with more troopers, and without warning, the lieutenant in charge ordered the farmhouse fired upon. Within hours, thirty-five troopers - about a fifth of the entire state police force, which was only five years old - surrounded the house. More than a hundred rounds were fired into it before the troopers broke in, using a log as a battering ram. Inside they found Timothy Meaney with his shotgun, James with his wounded knee, and Beatrice Meaney, who had been hiding in the kitchen pantry, shot. She died at the hospital. Her family said that at no point during the siege had they seen a uniformed man. A grand jury sent fourteen troopers and the two SPCA agents to trial in Flemington. Trooper Larsen and Lieutenant Daniel Rogers were convicted of manslaughter in Beatrice Meaney's death. The New York Times wrote that the lesson taught the State Police would make the rights of the people it protected one of its first considerations. The force rewrote its own rules. Its commander, Colonel Norman Schwarzkopf - the father of the general who would lead the Gulf War - changed the department's General Orders: the mistreatment of prisoners was forbidden outright, and anything taken from a prisoner had to be witnessed, itemized, and signed for. Mark Falzini, the State Police's own archivist, who wrote the book on Jutland, says the changes showed the public that the department was capable of improving itself. He says he does not like forgotten history to remain forgotten. In his words, there is nothing for anyone involved to be ashamed of - it is history. It happened.",
+     "flag": "",
+     "sensitive": "Heavier story: this account covers a deadly shooting by police. Listener discretion advised.",
+     "sources": [
+      [
+       "njspmuseum.blogspot.com",
+       "http://njspmuseum.blogspot.com/2014/02/the-siege-at-jutland.html"
+      ],
+      [
+       "nj.com",
+       "https://www.nj.com/mercer/2014/06/state_police_archivists_book_explores_the_forgotten_siege_of_jutland_an_early_example_of_government.html"
+      ]
+     ],
+     "music": [
+      "Etude Op. 10 No. 6 in E-flat minor, Frederic Chopin, Musopen recording (CC0)",
+      "https://archive.org/details/musopen-chopin-complete-works-flac"
+     ]
+    },
+    {
      "id": "UNF1",
      "title": "The Furnace That Named Union Township",
      "theme": "Local History",
@@ -72933,6 +73728,28 @@
    "lon": -75.0881,
    "r": 3000,
    "stories": [
+    {
+     "id": "BLB2",
+     "title": "The Army That Marched Through Bloomsbury",
+     "theme": "Revolutionary War",
+     "blurb": "On December 16, 1776, an army marched down the road through Bloomsbury, and part of what we know about that march comes from a diary kept by a sergeant in the column. The borough's own history quotes the account: New England regiments, from Massachusetts, Connecticut, Rhode Island, and New Hampshire, some three thousand men, many of them without shoes. Their general, Charles Lee, had been captured by British dragoons at a Basking Ridge tavern three days before, and General John Sullivan now drove the column west, out of Pluckemin, through Oldwick, Lebanon, and Clinton, over Jugtown Mountain, and through Bloomsbury, where the Easton Turnpike is now Brunswick Avenue. Along the way, the account says, a family by the road fed nearly seventy of the men, saying they would rather the soldiers have it than the enemy. The column crossed the Delaware on ferries at Easton, and on December 20, Sullivan marched into Washington's camp in Pennsylvania with about two thousand exhausted men. Five days later, on Christmas night, the army crossed the same river back the other way, over the ice. Among Sullivan's regiments was John Glover's regiment of Marblehead fishermen, the men who rowed the boats. The next morning, Sullivan's division formed one of the two columns of the attack on Trenton, and by the end of the day, the army had taken nearly a thousand Hessian prisoners, men Glover's Marbleheaders ferried back across the river. So the men who made the famous crossing had already walked through Bloomsbury to get there, ten days earlier, on their way to a river they would cross twice.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "bloomsburyborough.com",
+       "https://bloomsburyborough.com/112-2/"
+      ],
+      [
+       "washingtoncrossingpark.org",
+       "https://www.washingtoncrossingpark.org/marbleheaders-role/"
+      ]
+     ],
+     "music": [
+      "The Dauntless Battalion, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sousa%27s_%22The_Dauntless_Battalion%22_-_United_States_Marine_Band_%282020%29.ogg"
+     ]
+    },
     {
      "id": "BLB1",
      "title": "Two Ways Bloomsbury Got Its Name",
@@ -73217,6 +74034,28 @@
    "lon": -74.75383,
    "r": 3000,
    "stories": [
+    {
+     "id": "COR3",
+     "title": "A City and Its Namesake",
+     "theme": "Local History",
+     "blurb": "Corbin City, in Atlantic County, is named for Austin Corbin, one of the railroad barons of the eighteen hundreds. Corbin consolidated the Long Island Rail Road and built the Manhattan Beach resort in Brooklyn. In eighteen seventy-nine, Corbin announced that Jewish guests would be barred from his Manhattan Beach hotel. He told a New York newspaper that Jewish people were, quote, not wanted at the Beach, and that settles it. The Brooklyn Public Library, which preserves the newspaper record, describes how the exclusion was reported, and debated, in the papers of the day. Why a tiny town in the Pine Barrens of South Jersey took this man's name is a question the city itself cannot answer. Corbin was a New Hampshire banker who worked out of New York, with few ties to the area. On its own website, the city says that few alive today know why the town took on his namesake. What the city does say is plain. It describes Corbin as ruthless, greedy, and a notorious nativist - and it says that Corbin City does not reflect Austin Corbin's beliefs at all. The town incorporated under his name in nineteen twenty-two. A century later, the city keeps the name, and on its own website, rejects what the man stood for.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "sites.google.com",
+       "https://sites.google.com/view/corbincitynj/home/about-corbin-city"
+      ],
+      [
+       "bklynlibrary.org",
+       "https://www.bklynlibrary.org/blog/2011/02/09/ephemera-files-imperfect"
+      ]
+     ],
+     "music": [
+      "Prelude Op. 28 No. 6 in B minor, Frederic Chopin, Musopen recording (CC0)",
+      "https://archive.org/details/musopen-chopin-complete-works-flac"
+     ]
+    },
     {
      "id": "COR2",
      "title": "The Plane in the Nursery Field",
@@ -73641,6 +74480,32 @@
    "r": 3000,
    "stories": [
     {
+     "id": "BTH3",
+     "title": "The Amusement Park the Railroad Built",
+     "theme": "Local History",
+     "blurb": "On July fourth, nineteen oh four, more than ten thousand people rode the train into the hills above Pattenburg, in Hunterdon County, for the opening of Bellewood Park. The Lehigh Valley Railroad had built the park itself - an amusement park at the end of its own line, to fill weekend excursion trains on tracks that hauled coal all week. It worked. Families came from Flemington and Clinton, from Jersey City and New York, from Allentown. The park had a dance pavilion, a German beer garden, a carousel, a Ferris wheel, boat rides, a fun house, and a Tunnel of Love - and a roller coaster that local history calls Hunterdon County's first and only. At the top of the mountain, eight hundred feet up, the Farmhouse Restaurant served dinner. In nineteen oh five, President Theodore Roosevelt stopped at the park and mixed with a crowd of six thousand. Bellewood's run was short. The park closed in October of nineteen sixteen, after twelve seasons. People blamed the automobile, local objections to the Sunday crowds, and the coming war. Then a quarrying operation stripped the hills of every ride and building. What is left is a name on old postcards, and the county's historical marker in Pattenburg, at the foot of the hills where the excursion trains used to stop.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "bethlehemnj.org",
+       "https://bethlehemnj.org/bellewood-park/"
+      ],
+      [
+       "nj.com",
+       "https://www.nj.com/hunterdon-county-democrat/2009/06/bellewood_parks_12year_run.html"
+      ],
+      [
+       "Hunterdon County marker, transcribed by HMdb",
+       "https://www.hmdb.org/m.asp?m=16813"
+      ]
+     ],
+     "music": [
+      "“The Black Horse Troop” (1924), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.100"
+     ]
+    },
+    {
      "id": "BTH1",
      "title": "The Stamp Act Meeting at the Tavern",
      "theme": "Local History",
@@ -73703,6 +74568,28 @@
    "lon": -75.18992,
    "r": 3000,
    "stories": [
+    {
+     "id": "RBB3",
+     "title": "The Discovery at Red Bank Battlefield",
+     "theme": "Heavier Story",
+     "blurb": "Listener discretion advised. this story covers the discovery of soldiers' remains from a Revolutionary War battle. In June of 2022, more than a hundred volunteers joined a public archaeology dig at Red Bank Battlefield Park in National Park, on ground where Fort Mercer stood in 1777. They found musket balls, buttons, and a nearly pristine 1766 gold guinea of King George the Third - about a month's pay for a soldier of the time. Then, Rowan University historian Jennifer Janofsky tells it, one of the volunteers said, I think I have a bone. And, in her words, everything stopped. It was a human femur. Careful excavation uncovered a mass grave - a rarity, the researchers say, for Revolutionary War battlefields. The team has since revised the count to fifteen individuals, and from the artifacts found with them, including that guinea, the researchers concluded they were Hessian soldiers from the October 1777 battle. The work since has been about learning who they were. Forensic specialists determined the soldiers were young to middle-aged men; a State Police artist made a reconstruction of one soldier's face, and as of 2024 it was on exhibit at the battlefield's Whitall House. DNA testing and isotope analysis have continued, and a project historian is combing Hessian military records, hoping to put a name to at least one soldier. As of 2024, where the remains would finally rest was still undecided. The diggers came looking for artifacts. They found the men themselves.",
+     "flag": "",
+     "sensitive": "Heavier story: this account covers the discovery of soldiers’ remains. Listener discretion advised.",
+     "sources": [
+      [
+       "today.rowan.edu",
+       "https://today.rowan.edu/news/2024/07/facing-history.html"
+      ],
+      [
+       "cbsnews.com",
+       "https://www.cbsnews.com/philadelphia/news/red-bank-battlefield-new-jersey-revolutionary-war/"
+      ]
+     ],
+     "music": [
+      "Prelude Op. 28 No. 4 in E minor, Frederic Chopin, Musopen recording (CC0)",
+      "https://archive.org/details/musopen-chopin-complete-works-flac"
+     ]
+    },
     {
      "id": "RBB1",
      "title": "The Battle at Fort Mercer",
@@ -73770,6 +74657,32 @@
    "lon": -74.62004,
    "r": 3000,
    "stories": [
+    {
+     "id": "SBL1",
+     "title": "The Park Born the Same Year as Disneyland",
+     "theme": "Local History",
+     "blurb": "The park born the same year as Disneyland. In nineteen fifty-five, the year Disneyland opened in California, a painter from Vineland named John Fricano was building a smaller magic kingdom in the pines of Egg Harbor Township: a fairy-tale rest stop on the Black Horse Pike, then the main road to Atlantic City before the Expressway. His grandchildren say he and his wife, Esther, paid five thousand dollars for five acres and called it Storybook Land. The New York Times walked the park in twenty twelve and described the world the Fricanos made. At the entrance stood Mother Goose, twenty-five feet tall in concrete, beside a sign reading, \"You are now entering a storybook world.\" Inside: the Three Bears at their kitchen table, with Goldilocks asleep upstairs; a walk into the laughing mouth of Moby-Dick; the Old Woman's Shoe; the cow jumping over the moon; the crooked man's little crooked house. Rides came in the sixties, and the five acres grew to twenty, with deer, ducks, and peacocks on the grounds. The founders' grandchildren, John the third and Jessica, have carried the park on, and its own website listed December 2026 tickets. The little rest stop outlasted the road it was built for.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "nj.com",
+       "https://www.nj.com/inside-jersey/2015/08/storybook_beginning_still_going_strong_in_egg_harbor_township.html"
+      ],
+      [
+       "shorelocalnews.com",
+       "https://shorelocalnews.com/the-story-of-storybook-land/"
+      ],
+      [
+       "Storybook Land holiday schedule",
+       "https://storybookland.com/christmas"
+      ]
+     ],
+     "music": [
+      "“The Beau Ideal” (1893), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.47"
+     ]
+    },
     {
      "id": "CMK1",
      "title": "The Colonel Who Planned McKee City",
@@ -73917,6 +74830,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "WHH3",
+     "title": "The Councilman Who Sent the Boat",
+     "theme": "Local History",
+     "blurb": "In the early nineteen seventies, Woodbury Heights elected a retired Coast Guard officer named Daniel Webster Cluff to its borough council. Twenty years earlier, that councilman had sent the lifeboat that saved thirty-two men. In February of nineteen fifty-two, a nor'easter off Cape Cod broke two tankers in half - the Pendleton and the Fort Mercer. Cluff was the officer in charge of the Chatham Lifeboat Station, on the elbow of the Cape. When word came of the broken Pendleton, he ordered a young boatswain's mate named Bernie Webber to form a crew, and Webber took three men out in a thirty-six-foot lifeboat, over the Chatham bar, into seas that Coast Guard cutters nearby reported at up to sixty feet. Webber's crew found the Pendleton's stern section and brought back thirty-two survivors, taken off only minutes before it capsized. All four crewmen received the Gold Lifesaving Medal. The Coast Guard calls it the greatest small-boat rescue in its history, and Hollywood dramatized it in the film The Finest Hours, where the station chief who sends the boat carries Cluff's name. Cluff retired in nineteen sixty-seven, after thirty years in the Coast Guard, and made his home in Woodbury Heights, where his obituary in the Philadelphia Inquirer remembered him as a longtime resident and a councilman in the early seventies. He died in nineteen eighty-nine and is buried at Arlington National Cemetery.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "en.wikipedia.org",
+       "https://en.wikipedia.org/wiki/Daniel_Webster_Cluff"
+      ],
+      [
+       "history.uscg.mil",
+       "https://www.history.uscg.mil/Research/THE-LONG-BLUE-LINE/Article/3757656/bernard-bernie-webber-and-the-greatest-smallboat-rescue-in-coast-guard-history/"
+      ]
+     ],
+     "music": [
+      "The Chantyman’s March (1918), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.83"
+     ]
+    },
+    {
      "id": "WHH1",
      "title": "The Train Maker That Moved to Woodbury Heights",
      "theme": "Bygone Places",
@@ -74059,6 +74994,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "CML1",
+     "title": "The Synagogue the Colony Built",
+     "theme": "Landmarks",
+     "blurb": "In 1882, a group of Russian Jewish families fleeing the pogroms settled at a South Jersey crossroads, in what is now Deerfield Township. The hamlet had been called Beaver Dam. The newcomers renamed it Carmel, and the National Register nomination for the building they left behind tells their story. Their patron, Michael Heilprin, put sewing machines in the settlers' homes and brought piecework down from Philadelphia. When he died in 1888, the colony might have faded - but a visiting rabbi, Sabato Morais, wrote a report on Carmel that ended up in the Library of Congress, counting thirty homes and two hundred and eighty-six Jews, and on the strength of it the Baron de Hirsch Fund sent five thousand dollars, enough for thirty-six new homes. By the turn of the century, the colony had grown to eighty-nine families, with factories of its own. And they built a synagogue: Beth Hillel. Construction took place in the early 1900s, and the Historic American Buildings Survey says a local architect designed it, that it was dedicated in 1908, and that it was one of the first permanent synagogues in South Jersey. Inside, the nomination describes gilded peacocks carved along the sides of the ark. The factories eventually closed, and many families moved on. But the brick synagogue survived. It went on the National Register in 1978, the congregation merged with Temple Beth Abraham of Bridgeton in 2008, and a 2025 synagogue directory counts nearly ninety families still worshipping in the building the colony built.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "npgallery.nps.gov",
+       "https://npgallery.nps.gov/AssetDetail/NRIS/78001755"
+      ],
+      [
+       "loc.gov",
+       "https://loc.gov/pictures/item/nj1808/"
+      ]
+     ],
+     "music": [
+      "The Golden Star, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://upload.wikimedia.org/wikipedia/commons/9/95/Sousa%27s_%22The_Golden_Star%22_-_United_States_Marine_Band_%282019%29.ogg"
+     ]
+    },
+    {
      "id": "GRS1",
      "title": "The Little Shul on Garton Road",
      "theme": "Local History",
@@ -74096,6 +75053,32 @@
    "lon": -75.26602,
    "r": 3000,
    "stories": [
+    {
+     "id": "HRV2",
+     "title": "The Lake the Mill Left Behind",
+     "theme": "Local History",
+     "blurb": "The village of Harrisonville grew up around water power. Dams on Oldmans Creek made two lakes, and the village's grist and sawmills ran on the falling water. The mills were only part of the economy the water made. In 1854, the Swedesboro Railroad reached the corner of the township, and milk from the dairy farms started riding the cars north to Philadelphia. Both lakes worked in that business too: a Rutgers inventory of the township's natural resources says the two lakes served as ice sources, refrigerating the farm products the railroad carried. Through all of it, a mill kept standing on Harrisonville Lake, rebuilt and passed down over the years. A preservation study of the village tells what finally happened to it: by 1974, the mill belonged to the state, and the state decided the dilapidated building was a safety hazard and ordered it torn down. But the mill didn't entirely leave town. The study records that the frame and the salvageable lumber were used by a man named Earl Urion to build his home. The lake the dam made is still there. Today the state manages the lake and the land around it as the Harrisonville Lake Wildlife Management Area, nearly three hundred acres of woods and water sitting in two counties at once, Gloucester on one side and Salem on the other.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "University of Pennsylvania, Harrisonville preservation study",
+       "https://repository.upenn.edu/hp_theses/519"
+      ],
+      [
+       "Delaware Valley Regional Planning Commission, South Harrison resource inventory",
+       "https://www.dvrpc.org/reports/08035.pdf"
+      ],
+      [
+       "NJ Fish & Wildlife, Harrisonville Lake WMA",
+       "https://www.nj.gov/dep/fgw/pdf/wmamaps/harrisonville_lake.pdf"
+      ]
+     ],
+     "music": [
+      "The Federal, John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.68"
+     ]
+    },
     {
      "id": "HRV1",
      "title": "Coletown Becomes Harrisonville",
@@ -74286,6 +75269,28 @@
    "r": 3000,
    "stories": [
     {
+     "id": "MLD4",
+     "title": "When Mays Landing Built Ships",
+     "theme": "Local History",
+     "blurb": "Mays Landing's story starts at the water. The township's historical society says that in seventeen fifty-six, George May - the May the town is named for - built a shipyard and trading post near Babcock Creek, on the Great Egg Harbor River. The town's National Register records place shipbuilding here at least as early as seventeen sixty-seven. For fifty years, from eighteen thirty to eighteen eighty, more than two hundred wooden vessels were built along the Great Egg Harbor River, framed with lumber cut from the pine forests and iron from the Weymouth furnace. About half of them came from the yards of Mays Landing. The county's history says that in the census of eighteen forty, Atlantic County's shipyards produced more, by value, than those of any other coastal county in New Jersey. The builders left their names on the town. The county's marker at Gaskill Park marks the ground of George Wheaton's shipyard. And the National Register nomination for a Mays Landing sea captain's grave marker tells the story of the Twenty-One Friends, a three-masted schooner that Captain Samuel Gaskill built there in eighteen seventy-two: abandoned after a collision at sea, then found still afloat, and put back to work in Ireland. The timber ran short and iron hulls came in, and by the eighteen nineties the yards were gone. The riverfront is a county park now, and the Great Egg Harbor River is a National Scenic and Recreational River - the water that floated two hundred ships.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "hamiltonhistorical.org",
+       "https://hamiltonhistorical.org/history-in-pictures"
+      ],
+      [
+       "atlanticcountynj.gov",
+       "https://www.atlanticcountynj.gov/government/government-information/history-of-atlantic-county/shipbuilding-in-atlantic-county"
+      ]
+     ],
+     "music": [
+      "“The Pride of the Wolverines” (1926), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.105"
+     ]
+    },
+    {
      "id": "LLT1",
      "title": "The Singing Lighthouse of Mays Landing",
      "theme": "Famous Places",
@@ -74377,6 +75382,28 @@
    "lon": -74.0474755,
    "r": 3000,
    "stories": [
+    {
+     "id": "MNC3",
+     "title": "The Farms the Airport Took",
+     "theme": "Local History",
+     "blurb": "In nineteen thirty, Moonachie was still farm country. More than sixty percent of the borough was farmland, and the farmers shipped their produce down the Hackensack River to the markets of New York, as they had for generations. In nineteen forty-nine, the Port of New York Authority bought Teterboro Airport - four hundred fifty acres spread across Teterboro, Moonachie, and Hasbrouck Heights. Then the airport grew. By nineteen fifty-two, the airport's purchases had roughly doubled the field, to about nine hundred acres, land taken for runway approaches and a buffer against the noise. The borough's own history counts what that cost Moonachie: one hundred three property owners dispossessed, homes abandoned, streets that became only paths. One of the farms that became airport ground belonged to John Strunck, who had grown up on it in Moonachie. A state recovery report says that by nineteen sixty-nine, only a few small truck farms remained in Moonachie. The farms that once shipped produce down the Hackensack to New York are runways and buffer fields now.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "moonachie.us",
+       "https://www.moonachie.us/197/About"
+      ],
+      [
+       "nj.gov",
+       "https://www.nj.gov/dca/dlps/pdf/SRPRs/Moonachie_SRPR.pdf"
+      ]
+     ],
+     "music": [
+      "“The Crusader” (1886), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.32"
+     ]
+    },
     {
      "id": "MNC2",
      "title": "The Green Fire Engine of Moonachie",
@@ -74582,6 +75609,126 @@
      "ll": [
       40.9779464,
       -74.0540665
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kingwood",
+   "name": "Kingwood Township, NJ",
+   "lat": 40.494704,
+   "lon": -75.019461,
+   "r": 3000,
+   "stories": [
+    {
+     "id": "KGW1",
+     "title": "The Devil's Tea Table of Kingwood",
+     "theme": "Local History",
+     "blurb": "The Devil's Tea Table of Kingwood. Three hundred and sixty-five feet above the Delaware River, in Kingwood Township, stands a rock with a name you do not forget: a twenty-foot pillar of reddish siltstone, capped by one massive flat boulder. Drivers on Route 29 pass right underneath it. They call it the Devil's Tea Table. For more than a century, hikers and sightseers made the steep climb to it for the views of the river and its islands. But the same cliff sheds rock on the road below. The Lower Delaware Wild and Scenic council counts thirty-two documented rockfalls in the five years before the state acted, and the federal hazard ranking put the worst stretches of that cliff third and fifteenth in New Jersey. In twenty nineteen, the Department of Transportation unveiled a twenty-eight-million-dollar answer: scale the slopes, take down loose rock, hang mesh netting and catch fences over the road, and secure the rocks of that cliff in place, the Tea Table itself included. Kingwood pushed back anyway. More than seventy people packed a township meeting when the plans were shown, worried the work would change the look of the rock face, and a group calling itself the Devil's Tea Table Alliance formed to defend it. As of March of twenty twenty-four, the Bucks County Herald reported, the alliance was still pressing the state for a pause, and towns on both sides of the Delaware were passing resolutions. That is where the reporting leaves it: the Tea Table still standing above the river road, flat cap and all, watched over by the people who fought to keep it.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "buckscountyherald.com",
+       "https://www.buckscountyherald.com/news/devil-s-tea-table-alliance-seeks-renewed-support-for-pause-in-nj-rockfall-mitigation/article_aadbc965-1048-5831-8438-bcdd617b0dc2.html"
+      ],
+      [
+       "devilsteatablealliance.org",
+       "http://www.devilsteatablealliance.org/2024/01/23/update-on-december-2023-njdot-rt-29-rockfall-mitigation-working-group-meeting/"
+      ]
+     ],
+     "music": [
+      "“Semper Fidelis” (1888), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.34"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "newfield",
+   "name": "Newfield, NJ",
+   "lat": 39.551041,
+   "lon": -75.010217,
+   "r": 1500,
+   "stories": [
+    {
+     "id": "NWF1",
+     "title": "The Pigeon Farm on Church Street",
+     "theme": "Local History",
+     "blurb": "In nineteen fourteen, Dick Dyer started raising pigeons on Church Street in Newfield: squabs, young birds bound for restaurant tables. The borough's history remembers the farm as the largest of its kind in the world, and the family who ran it with him said the same: the Davis family account calls Dyer and Davis the world's largest pigeon farm, with a second operation in Elsmere, Delaware. Newfield was a railroad town then. The borough's history counts up to seventy-two trains a day through the junction, with shore-bound travelers staying the night at the hotel on Pearl Street. But the town's most famous export walked on two feet and cooed. The good years lasted half a century. The Davis account says the squab business faded in the nineteen sixties, and that when the family took the farm over from its founders, they cut it down to a size one man could almost handle alone. By the seventies it was done, and Dyer's big house became a restaurant called the White Dove Farm. The pigeons are gone now. But for sixty years, a little Gloucester County town was home to what the borough and the family both remember as the biggest pigeon farm in the world.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "newfieldborough.org",
+       "https://newfieldborough.org/resources/history/"
+      ],
+      [
+       "adventuresinnewfield.blogspot.com",
+       "http://adventuresinnewfield.blogspot.com/2009/02/tribute-to-my-father.html"
+      ]
+     ],
+     "music": [
+      "“The Free Lance” (1904), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.64"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "southboundbrook",
+   "name": "South Bound Brook, NJ",
+   "lat": 40.553947,
+   "lon": -74.527455,
+   "r": 1500,
+   "stories": [
+    {
+     "id": "SBB1",
+     "title": "The Farmhouse and the Blue Book",
+     "theme": "Local History",
+     "blurb": "In the spring of 1779, George Washington's army was camped around Middlebrook, in what is now Somerset County, and his generals took over farmhouses as their headquarters. Baron von Steuben, the Prussian drillmaster who had drilled the troops at Valley Forge, moved into a Dutch farmhouse built around 1740 on the Staats family farm, in what is now South Bound Brook. From March to June, that farmhouse was his headquarters, and the fields around it were his classroom. Von Steuben had written the Regulations for the Order and Discipline of the Troops of the United States, the manual soldiers called the Blue Book, and Congress approved it that same spring. In early May, he put on a kind of graduation show. For the French ambassador and a visiting Spanish agent, his drilled battalions marched through their formations while Washington and some sixty officers and guests watched. Afterward, von Steuben hosted a formal dinner on the farm. A Staats family account remembers four-year-old Phebe Staats playing with a toy coach and horses that day, and ending up on Mrs. Washington's lap. Von Steuben left the farmhouse that June, and went on to serve through the war's end at Yorktown. The farmhouse still stands in South Bound Brook, on the National Register of Historic Places, at 17 Von Steuben Lane.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "battlefields.org",
+       "https://www.battlefields.org/visit/heritage-sites/abraham-staats-house"
+      ],
+      [
+       "revolutionarynj.org",
+       "https://revolutionarynj.org/sites/abraham-staats-house/"
+      ]
+     ],
+     "music": [
+      "“Guide Right” (1881), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "stowcreek",
+   "name": "Stow Creek Township, NJ",
+   "lat": 39.449381,
+   "lon": -75.359894,
+   "r": 3000,
+   "stories": [
+    {
+     "id": "SCW1",
+     "title": "The Township That Swapped a Letter",
+     "theme": "Local History",
+     "blurb": "Stow Creek is one of Cumberland County's oldest pieces. The township was formed as one of six precincts on January nineteenth, seventeen forty-eight, the day the county itself was created, and it took its name from the creek that winds through it toward the Delaware. But somewhere in the record books, the township swapped a letter. At some point - the state's civil-boundaries record says it is unclear when - official documents stopped saying Stow Creek and started saying Stoe Creek: S-T-O-E. The name just drifted. Fixing it took an act of government. On October first, nineteen twenty-four, the New Jersey Legislature officially changed the township's name from Stoe Creek back to Stow Creek: the E out, the W back in, by law. The township's own website still tells the story of the day the legislature gave the letter back. Stow Creek, S-T-O-W, spelled the way it started in seventeen forty-eight.",
+     "flag": "",
+     "sensitive": "",
+     "sources": [
+      [
+       "stowcreektwp.org",
+       "https://stowcreektwp.org/about-us/"
+      ]
+     ],
+     "music": [
+      "“Our Flirtation” (1880), John Philip Sousa, United States Marine Band recording (public domain)",
+      "https://archive.org/details/InternetJukebox.JPS.09"
      ]
     }
    ]
