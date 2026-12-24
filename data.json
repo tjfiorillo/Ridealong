@@ -15020,6 +15020,39 @@
       "Past Sadness by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/"
      ]
+    },
+    {
+     "title": "The Linden Kid Who Built Eddie Van Halen's Guitar",
+     "theme": "Famous People",
+     "flag": "Pin: Linden High School, 121 West Saint Georges Avenue. The custom Kramer was built at the company's former Green Grove Road plant in Neptune.",
+     "ll": [
+      40.63471,
+      -74.26511
+     ],
+     "sources": [
+      [
+       "Gavin Cohen: Interview and Workshop Profile of Paul Unkert",
+       "https://gavincohenblog.wordpress.com/2016/12/29/paul-unkert-master-luthier/"
+      ],
+      [
+       "Sotheby's: Hot for Teacher Lot and Paul Unkert's Letter",
+       "https://www.sothebys.com/en/buy/auction/2023/rock-roll/eddie-van-halen-hot-for-teacher-guitar"
+      ],
+      [
+       "Guitar World: The Hot for Teacher Kramer",
+       "https://www.guitarworld.com/news/eddie-van-halen-hot-for-teacher-kramer-auction"
+      ],
+      [
+       "Linden Public Schools: Linden High School",
+       "https://www.lindenps.org/o/lhs/page/contact/"
+      ]
+     ],
+     "music": [
+      "Honolulu March, David K. Kaili and Pale K. Lua, 1914 (U.S. public domain)",
+      "https://www.loc.gov/item/jukebox-11881/"
+     ],
+     "blurb": "In a woodshop class at Linden High School, Paul Unkert built his first two guitars. Years later, a guitar he made in New Jersey would sell for almost four million dollars.\n\nUnkert went by Unk. By the early nineteen eighties he was building at Kramer Guitars on Green Grove Road in Neptune. Eddie Van Halen wanted a guitar built for the way he played, right down to the hardware. Unkert fitted it with a Floyd Rose bridge. Eddie could push the sounds way down with the whammy bar and bring the strings back in tune. That was the red, white, and black striped Kramer Eddie played in the Hot for Teacher video.\n\nIn a letter that stayed with the guitar, Unkert told the next owner where to look for his mark. He'd stamped Unk on the neck and body. He called it his last project for Eddie and Kramer. In April of twenty twenty-three, it sold at Sotheby's for three million, nine hundred thirty-two thousand dollars.\n\nThe next time you see that video, look for the stripes. The name you won't see on MTV is the one the kid from Linden stamped into the wood.",
+     "id": "UNK1"
     }
    ]
   },
@@ -50808,29 +50841,33 @@
      "id": "CAN1",
      "title": "The Rutgers Raid on Princeton's Cannon",
      "theme": "Local Quirks",
-     "blurb": "In eighteen seventy-five, Rutgers students stole a Revolutionary War cannon from Princeton. NJ.com says Princeton students answered by taking Revolutionary War muskets from Rutgers and holding them until the cannon came back. Princeton's history site says the feud led to heated letters between two college presidents, and a committee of faculty from both schools to settle it.",
+     "blurb": "Rutgers students slipped into Princeton in eighteen seventy-five and stole a cannon. They picked the one they could actually move.\n\nPrinceton had two old cannons. The big one had been hauled to New Brunswick to guard the city during the War of Eighteen Twelve. The attack never came. The cannon eventually made it back to Princeton, where it was buried muzzle-down behind Nassau Hall. When Rutgers students tried to take it, they dug it up, found it too heavy, and put it back.\n\nThe Little Cannon was another matter. Rutgers took it. Princeton students went looking and came back with twenty-eight Rutgers muskets instead. A faculty committee from both schools settled the dispute, the Little Cannon came home, and it was eventually set in concrete. In nineteen sixty-nine, Princeton students piled dirt over it and had the press convinced Rutgers had struck again. The cannon had never moved.\n\nThere's another piece of history underfoot here. In seventeen seventy-four, student Charles Beatty wrote about burning tea in protest on the college grounds. He called the place the campus. Princeton's archives call it the earliest known written use of the word in that sense. Rochambeau's French troops really did camp in Princeton on their way to Yorktown, but that was seven years later.\n\nWalk behind Nassau Hall and look for the Big Cannon on Cannon Green. The Little Cannon is between Whig and Clio halls. You'll see a bit of iron above the ground. All those years of trouble, and that's what they leave you to look at.",
      "sources": [
       [
-       "Princetoniana (Princeton University), Cannons",
+       "Princeton University Archives: Whose Cannon Is It?",
+       "https://universityarchives.princeton.edu/2015/11/dear-mr-mudd-whose-cannon-is-it/"
+      ],
+      [
+       "Princetoniana: Where to Find the Two Cannons",
        "https://princetoniana.princeton.edu/campus/landmarks/cannons"
       ],
       [
-       "NJ.com, RU prez decries 'childish' behavior after Princeton cannon is painted red (Nov. 2015)",
-       "https://www.nj.com/education/2015/11/a_feud_renewed_princeton_cannon_painted_red_on_rut.html"
+       "Princeton University Archives: Charles Beatty's 1774 Letter",
+       "https://universityarchives.princeton.edu/2015/01/this-week-in-princeton-history-for-january-26-february-1/"
       ],
       [
-       "The Daily Princetonian, Historic pranks (2010)",
-       "https://www.dailyprincetonian.com/article/2010/03/historic-pranks"
+       "Princeton University Library: Berthier's 1781 Map of the French Camp",
+       "https://static-prod.lib.princeton.edu/republic/map-of-princeton-1781/"
       ],
       [
-       "Rutgers University, Students paint historic Princeton cannon Rutgers Scarlet red",
-       "https://www.rutgers.edu/news/student-filmmaker-reenacts-rutgers-princeton-rivalry"
+       "Princeton Alumni Weekly: The Enigma of the Cannon",
+       "https://paw.princeton.edu/article/enigma-cannon"
       ]
      ],
-     "flag": "Pin is Whig Hall, Princeton University (approximate). No closing line.",
+     "flag": "Both cannons are still on Princeton University's grounds. The Big Cannon is on Cannon Green, directly behind Nassau Hall. The Little Cannon is between Whig Hall and Clio Hall.",
      "music": [
-      "Reminiscing by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "https://creativecommons.org/licenses/by/4.0/"
+      "The Presidents March, U.S. Army Old Guard Fife and Drum Corps (Public Domain Mark 1.0)",
+      "https://freemusicarchive.org/music/The_United_States_Army_Old_Guard_Fife_and_Drum_Corps/Celebrating_50_Years/03_1030/"
      ],
      "ll": [
       40.34782,
@@ -50878,6 +50915,35 @@
       "Cattails by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/"
      ]
+    },
+    {
+     "title": "The Sculptor Who Hid His Face on Princeton's Chapel",
+     "theme": "Landmarks",
+     "flag": "Look above the main entrance to Princeton University Chapel, at the small carvings to the left and right of the large central relief.",
+     "ll": [
+      40.34889,
+      -74.65689
+     ],
+     "sources": [
+      [
+       "Princeton University Chapel: Matthew Milliner's Self-Guided Tour",
+       "https://chapel.princeton.edu/chapel/chapel/tour-chapel"
+      ],
+      [
+       "Princeton Alumni Weekly: Campus Myths and Clifford MacKinnon",
+       "https://www.princeton.edu/~paw/archive_old/PAW98-99/14-0421/0421feat.html"
+      ],
+      [
+       "Princeton University Chapel: Hours and Directions",
+       "https://chapel.princeton.edu/chapel/hours-directions"
+      ]
+     ],
+     "music": [
+      "Toccata (BWV 565, selections), J. J. McClellan, 1910 (U.S. public domain)",
+      "https://www.loc.gov/item/jukebox-733632/"
+     ],
+     "blurb": "Stand outside the main doors of Princeton University Chapel and look up. Above the entrance, there's a big carving of Christ. Off to either side of it are two faces small enough to miss. One is the architect's. The other is the man who put them there.\n\nIn nineteen ninety-one, Clifford MacKinnon came forward with a story he'd held on to since the chapel went up in the nineteen twenties. He'd worked on the building and put his own face on the entrance. He also carved a portrait of Ralph Adams Cram, the architect who designed the chapel.\n\nOn the university's self-guided tour, art historian Matthew Milliner points to Cram on the right. Look for his glasses. Then look across to the little face on the left. That's the man who found a spot for himself above the front doors. Once you've seen the two of them, it's hard to walk past without looking up.",
+     "id": "PCH1"
     }
    ]
   },
